@@ -508,6 +508,7 @@ def gallery(browser, site):
 
         # Search ignores accents and capitals, looks inside the category and offers a way out.
         areas.first.click()
+        expect(shown).to_have_count(STYLES)  # The address change arrives after the click.
         search.fill("GRÁFICO" if lang == "pt-BR" else "GREEK")
         some = shown.count()
         assert 0 < some < 60, some
@@ -546,7 +547,7 @@ def gallery(browser, site):
         expect(page.locator("#detail-name")).to_have_text(name)
         page.keyboard.press("Escape")
         expect(dialog).to_be_hidden()
-        assert "#" not in page.url, page.url
+        expect(page).to_have_url(re.compile("^[^#]*$"))
         expect(first.locator("a").first).to_be_focused()
         first.locator("a").first.click()
         expect(dialog).to_be_visible()
