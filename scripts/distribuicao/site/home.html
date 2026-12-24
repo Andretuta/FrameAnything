@@ -1,0 +1,322 @@
+    <section class="hero" aria-labelledby="headline">
+      <div class="lead">
+        <h1 id="headline">{{writeIt}}<span class="cursor" aria-hidden="true"></span> <span>{{watchIt}}</span></h1>
+        <p class="pitch">{{pitch}}</p>
+        <div class="actions">
+          <a class="get" href="{{repository}}/releases/latest">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+            <span>{{download}}</span>
+          </a>
+          <a class="more" href="#styles">{{seeStyles}}</a>
+        </div>
+        <p class="requirements">{{requirements}}</p>
+      </div>
+      <div class="finder" data-reel="wall" data-time="5000">
+        <ul class="wall" aria-hidden="true">
+{{wallList}}
+        </ul>
+        <div class="sight" aria-hidden="true"></div>
+        <div class="finder-bar">
+          {{opening}}
+          <div>
+            <button type="button" class="step" aria-label="{{nextStyle}}" title="{{nextStyle}}" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            {{hush}}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="styles" class="styles" aria-labelledby="eras-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="eras-title">{{erasTitle}}</h2>
+          <p>{{erasText}}</p>
+        </div>
+        <div class="choice eras" data-reel="choice" data-time="4200" role="group" aria-labelledby="eras-title">
+{{eraList}}
+        </div>
+      </div>
+      <div class="wrap wide">
+        <div class="heading">
+          <h2 id="mosaic-title">{{mosaicTitle}}</h2>
+          <p>{{mosaicText}}</p>
+          {{hush}}
+        </div>
+        <div class="mosaic" data-reel="mosaic" data-time="4200">
+          <ul role="list">
+{{mosaicList}}
+          </ul>
+        </div>
+        <a class="more" href="{{gallery}}">{{openGallery}}</a>
+        <h3 class="unseen" id="areas-title">{{areasTitle}}</h3>
+        <ul class="index" role="list" aria-labelledby="areas-title">
+{{areaIndex}}
+        </ul>
+        <p class="fine">{{previewCredit}} <a href="{{gallery}}#credits">{{credits}}</a></p>
+      </div>
+    </section>
+
+    <section id="program" class="program" aria-labelledby="program-title">
+      <div class="wrap wide">
+        <div class="heading">
+          <h2 id="program-title">{{programTitle}}</h2>
+          <p>{{programNote}}</p>
+        </div>
+        <div class="choice window" role="group" aria-label="{{programTabs}}">
+{{tabList}}
+        </div>
+      </div>
+    </section>
+
+    <section id="requests" class="requests" aria-labelledby="requests-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="requests-title">{{requestsTitle}}</h2>
+          <p>{{requestsText}}</p>
+        </div>
+{{requestList}}
+      </div>
+    </section>
+
+    <section id="engines" class="engines" aria-labelledby="engines-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="engines-title">{{enginesTitle}}</h2>
+          {{hush}}
+        </div>
+        <div class="choice stage" data-reel="choice" role="group" aria-label="{{engines}}">
+{{engineList}}
+        </div>
+        <p class="fine">{{enginesNote}}</p>
+      </div>
+    </section>
+
+    <section class="wrap film" id="demo" aria-labelledby="film-title">
+      <div class="split">
+        <div class="lead">
+          <p class="case-kind">{{filmKind}}</p>
+          <h2 id="film-title">Orbit Vinyl Night</h2>
+          <p>{{filmText}}</p>
+          <div class="actions">
+            <button class="watch" type="button" aria-controls="film" data-play="{{watch}}" data-pause="{{pause}}" data-resume="{{resume}}" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="speaker"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="pause"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
+              <span>{{watch}}</span>
+            </button>
+            <noscript><a class="watch" href="{{orbitUrl}}">{{open}}</a></noscript>
+          </div>
+        </div>
+        <div class="monitor" id="monitor" tabindex="-1" role="group" aria-label="{{filmName}}">
+          <div class="screen">
+            <video id="film" width="1920" height="1080" controls muted playsinline preload="none"
+              aria-label="{{filmName}}" poster="{{prefix}}assets/orbit.webp" src="{{orbitUrl}}">
+              <track kind="captions" srclang="{{lang}}" label="{{captions}}">
+              <a href="{{orbitUrl}}">{{open}}</a>
+            </video>
+            <noscript><a href="{{prefix}}assets/FrameAnything.{{lang}}.vtt">{{captions}}</a></noscript>
+            <template id="subtitles">{{vtt}}</template>
+            <span class="loading" role="status" hidden>{{loading}}</span>
+            <div class="failure" hidden>
+              <p role="alert">{{error}}</p>
+              <div>
+                <button id="retry" type="button">{{retry}}</button>
+                <a href="{{orbitUrl}}">{{open}}</a>
+              </div>
+            </div>
+          </div>
+          <div class="deck" hidden>
+            <button id="toggle" type="button" aria-label="{{play}}" data-play="{{play}}" data-pause="{{pause}}">
+              <svg class="play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg>
+              <svg class="pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
+            </button>
+            <div class="clock"><span id="elapsed">0:00</span><span class="duration"> / 0:52</span></div>
+            <div class="soundtrack">
+              <svg class="wave" aria-hidden="true" viewBox="0 0 704 32" preserveAspectRatio="none">
+                <path id="peaks" d="{{wave}}"/><use href="#peaks"/>
+              </svg>
+              <input type="range" min="0" max="52" step="0.1" value="0" aria-label="{{seek}}">
+            </div>
+            <button type="button" id="sound" aria-label="{{unmute}}" data-mute="{{mute}}" data-unmute="{{unmute}}">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="silent" d="m16 9 5 6m0-6-5 6"/><path class="loud" d="M16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg>
+            </button>
+            <button type="button" id="cc" aria-pressed="false" aria-label="{{captions}}" title="{{captions}}">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="M10 10a2.1 2.1 0 0 0-3.8 1v2a2.1 2.1 0 0 0 3.8 1m7.8-4a2.1 2.1 0 0 0-3.8 1v2a2.1 2.1 0 0 0 3.8 1"/></svg>
+            </button>
+            <button type="button" id="zoom" aria-label="{{expand}}" data-expand="{{expand}}" data-shrink="{{shrink}}">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path class="out" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><path class="in" d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <nav class="chapters" aria-labelledby="chapters-title" hidden>
+        <div class="rail-top">
+          <h3 id="chapters-title">{{chapters}}</h3>
+          <div class="rail-nav">
+            <button type="button" aria-label="{{previous}}" id="prev">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <button type="button" aria-label="{{next}}" id="next">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+        <ol role="list">
+{{sceneList}}
+        </ol>
+      </nav>
+    </section>
+
+    <section id="use-cases" aria-label="{{examples}}">
+    <article class="race" id="foilrush" aria-labelledby="race-title">
+      <div class="wrap">
+        <div class="race-copy">
+          <p class="case-kind">{{game}}</p>
+          <h2 id="race-title" aria-label="FOILRUSH">
+            <span class="race-mark" aria-hidden="true">
+              <svg viewBox="0 0 81 86"><path d="M0 86 42 0h12L12 86zM16 86 58 0h12L28 86z"/><path d="M32 86 74 0h7L39 86z"/></svg>
+              FOIL<span>RUSH</span>
+            </span>
+          </h2>
+          <p class="race-text">{{raceText}}</p>
+          <nav class="race-cuts" aria-label="{{raceCuts}}" hidden>
+            <button type="button" data-cut="0" aria-controls="trailer"><time datetime="PT0S">0:00</time>{{pursuit}}</button>
+            <button type="button" data-cut="6" aria-controls="trailer"><time datetime="PT6S">0:06</time>{{overhead}}</button>
+            <button type="button" data-cut="9.5" aria-controls="trailer"><time datetime="PT9.5S">0:09.5</time>{{titleCard}}</button>
+          </nav>
+        </div>
+        <div class="race-player">
+          <div class="screen">
+            <video id="trailer" width="1920" height="1080" controls playsinline preload="none"
+              aria-label="{{trailerName}}" poster="{{prefix}}assets/foilrush.webp" src="{{foilUrl}}">
+              <track kind="captions" srclang="{{lang}}" label="{{captions}}">
+              <a href="{{foilUrl}}">{{open}}</a>
+            </video>
+            <template id="race-subtitles">{{trailerVtt}}</template>
+            <noscript><a href="{{prefix}}assets/FOILRUSH.{{lang}}.vtt">{{captions}}</a></noscript>
+            <button type="button" class="roll" aria-controls="trailer" hidden>
+              <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg>{{playTrailer}} <time datetime="PT12S">0:12</time></span>
+            </button>
+            <div class="failure" role="alert" hidden>
+              <p>{{error}}</p>
+              <div><button type="button">{{retry}}</button><a href="{{foilUrl}}">{{open}}</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="iris" id="iris" aria-labelledby="iris-title">
+      <div class="wrap">
+        <div class="heading">
+          <p class="case-kind">{{irisKind}}</p>
+          <h2 id="iris-title" lang="en">{{irisTitle}}</h2>
+          <p>{{irisText}}</p>
+        </div>
+        <div class="pair">
+          <figure>
+            <div class="screen">
+              <video width="960" height="540" controls playsinline preload="none" aria-label="{{irisWide}}"
+                poster="{{prefix}}assets/iris.webp" src="{{irisUrl}}">
+                <track kind="captions" srclang="{{lang}}" label="{{captions}}">
+                <a href="{{irisUrl}}">{{open}}</a>
+              </video>
+            </div>
+            <figcaption>{{landscape}} <span>16:9</span></figcaption>
+          </figure>
+          <figure>
+            <div class="screen">
+              <video width="720" height="1280" controls playsinline preload="none" aria-label="{{irisTall}}"
+                poster="{{prefix}}assets/iris-9x16.webp" src="{{irisTallUrl}}">
+                <track kind="captions" srclang="{{lang}}" label="{{captions}}">
+                <a href="{{irisTallUrl}}">{{open}}</a>
+              </video>
+            </div>
+            <figcaption>{{portrait}} <span>9:16</span></figcaption>
+          </figure>
+        </div>
+        <template id="iris-subtitles">{{irisVtt}}</template>
+        <noscript><a href="{{prefix}}assets/FrameAnything-IRIS.{{lang}}.vtt">{{captions}}</a></noscript>
+        <p class="fine">{{irisNote}}</p>
+      </div>
+    </article>
+    <article class="formats" id="formats" aria-labelledby="cuts">
+      <div class="wrap">
+        <div class="prints">
+          <figure>
+            <img src="{{prefix}}assets/orbit-9x16.webp" width="648" height="1152" loading="lazy" alt="{{cover}}">
+            <figcaption>{{portrait}} <span>9:16</span></figcaption>
+          </figure>
+          <figure>
+            <img src="{{prefix}}assets/orbit-4x5.webp" width="648" height="810" loading="lazy" alt="{{crop}}">
+            <figcaption>{{feed}} <span>4:5</span></figcaption>
+          </figure>
+        </div>
+        <div class="explanation">
+          <p class="case-kind">{{social}}</p>
+          <h2 id="cuts">{{formats}}</h2>
+          <p>{{result}}</p>
+          <button type="button" class="replay" aria-controls="film" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 4v16L20 12Z" fill="currentColor"/></svg>
+            {{replay}}
+          </button>
+        </div>
+      </div>
+    </article>
+    </section>
+
+    <section id="needs" class="wrap needs">
+      <div>
+        <h2>{{aiTitle}}</h2>
+        <ul class="ais" role="list">
+{{editorList}}
+        </ul>
+        <p>{{aiEditors}}</p>
+        <ul class="ais less" role="list">
+{{writerList}}
+        </ul>
+        <p>{{aiWriters}}</p>
+        <p class="fine">{{aiExtras}} {{aiNone}}</p>
+      </div>
+      <div>
+        <h2>{{needTitle}}</h2>
+        <ul class="must" role="list">
+{{needList}}
+        </ul>
+        <a class="get" href="{{repository}}/releases/latest">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
+          <span>{{download}}</span>
+        </a>
+        <p class="fine">{{needNote}}</p>
+      </div>
+    </section>
+    {{supportSection}}
+    <section id="notes" class="wrap info" aria-labelledby="release">
+      <div>
+        <h2 id="release">{{release}}</h2>
+        <p class="version">v{{version}}</p>
+      </div>
+      <ol role="list">{{items}}</ol>
+    </section>
+    <section id="update" class="wrap info" aria-labelledby="guide">
+      <div>
+        <h2 id="guide">{{how}}</h2>
+        <p class="backup">{{backups}}</p>
+        <p class="availability">{{availability}}</p>
+      </div>
+      <div class="instructions">
+        <details open>
+          <summary>{{supported}}</summary>
+          <p><strong>{{settings}}</strong> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg> <strong>{{panel}}</strong> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg> <strong>{{check}}</strong></p>
+        </details>
+        <details>
+          <summary>{{otherBuilds}}</summary>
+          <p>{{deb}}</p>
+        </details>
+        <details>
+          <summary>{{keep}}</summary>
+          <p>{{after}}</p>
+          <p>{{install}}</p>
+        </details>
+      </div>
+    </section>

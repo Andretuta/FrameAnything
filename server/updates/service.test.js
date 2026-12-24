@@ -9,6 +9,7 @@ import { apiTeste, pastaTemporaria, servir } from "../apoioTeste.js";
 import { criarAdsStore } from "../adsStore.js";
 import { createPackage, initKeys } from "../../scripts/distribuicao/release.mjs";
 import { buildPages } from "../../scripts/distribuicao/pages.mjs";
+import { support } from "../../scripts/distribuicao/site/content.mjs";
 import { notes, version } from "./current.js";
 import { compareVersions, download, fileName, json, openManifest, openPackage, readChannel,
   PAGES_FEED, sha, target } from "./manifest.js";
@@ -138,21 +139,36 @@ test("Pages builder isolates the bilingual site and refuses to publish mismatche
   writeFileSync(file, pair.bytes);
   await buildPages(site, input, channel);
   const files = dir => readdirSync(dir).sort();
-  assert.deepEqual(files(site), [".nojekyll", "assets", "index.html", "mark.svg", "pt-BR", "updates"]);
-  assert.deepEqual(files(join(site, "pt-BR")), ["index.html"]);
+  assert.deepEqual(files(site), [".nojekyll", "assets", "index.html", "mark.svg", "pt-BR", "styles", "updates"]);
+  assert.deepEqual(files(join(site, "pt-BR")), ["estilos", "index.html"]);
+  for (const gallery of ["styles", "pt-BR/estilos"]) assert.deepEqual(files(join(site, gallery)), ["index.html"]);
   const assets = join(site, "assets");
   assert.deepEqual(files(assets), [
     "Apfel-Grotezk.txt", "ApfelGrotezk-Mittel.woff2", "PlusJakartaSans-wght.ttf", "OFL-PlusJakartaSans.txt",
-    "poster.jpg", "FrameAnything.mp4", "FrameAnything.en.vtt", "FrameAnything.pt-BR.vtt",
-    "FOILRUSH.jpg", "FOILRUSH.mp4", "FOILRUSH.en.vtt", "FOILRUSH.pt-BR.vtt",
-    "anton-latin-400-normal.woff2", "anton.txt",
-    "player.js", "site.css", "orbit-4x5.webp", "orbit-9x16.webp",
+    "orbit.webp", "FrameAnything.mp4", "FrameAnything.en.vtt", "FrameAnything.pt-BR.vtt",
+    "foilrush.webp", "FOILRUSH.mp4", "FOILRUSH.en.vtt", "FOILRUSH.pt-BR.vtt",
+    "iris.webp", "iris-9x16.webp", "FrameAnything-IRIS.mp4", "FrameAnything-IRIS-9x16.mp4",
+    "FrameAnything-IRIS.en.vtt", "FrameAnything-IRIS.pt-BR.vtt",
+    "anton-latin-400-normal.woff2", "anton.txt", "share.jpg",
+    "site.js", "player.js", "gallery.js", "site.css", "orbit-4x5.webp", "orbit-9x16.webp",
     "brief.webp", "styles.webp", "chat.webp", "motion.webp", "sound.webp", "compare.webp", "export.webp", "results.webp",
+    "engines", "screens", "styles",
   ].sort());
-  for (const file of ["FrameAnything.mp4", "poster.jpg", "FrameAnything.en.vtt", "FrameAnything.pt-BR.vtt",
-    "FOILRUSH.mp4", "FOILRUSH.jpg", "FOILRUSH.en.vtt", "FOILRUSH.pt-BR.vtt"]) {
-    assert.equal(sha(readFileSync(join(assets, file))), sha(readFileSync(new URL("../../showcase/" + file, import.meta.url))));
-  }
+  const same = (file, source) =>
+    assert.equal(sha(readFileSync(join(assets, file))), sha(readFileSync(new URL("../../" + source, import.meta.url))), file);
+  for (const file of ["FrameAnything.mp4", "FrameAnything.en.vtt", "FrameAnything.pt-BR.vtt",
+    "FOILRUSH.mp4", "FOILRUSH.en.vtt", "FOILRUSH.pt-BR.vtt"]) same(file, "showcase/" + file);
+  for (const file of ["FrameAnything-IRIS.mp4", "FrameAnything-IRIS-9x16.mp4", "FrameAnything-IRIS.en.vtt",
+    "FrameAnything-IRIS.pt-BR.vtt"]) same(file, "showcase/iris/" + file);
+  assert.deepEqual(files(join(assets, "engines")), ["cinetic", "hyperframes", "raea"].flatMap(name => [name + ".mp4", name + ".webp"]));
+  assert.deepEqual(files(join(assets, "screens")), ["en", "pt-BR"].flatMap(lang =>
+    ["campaigns", "chat", "editor", "exports", "references", "rules", "settings", "styles", "voices"].flatMap(name =>
+      [lang + "-" + name + "-phone.webp", lang + "-" + name + ".webp"])).sort());
+  // Every preview the studio ships, and nothing else from the folders of the packs.
+  const previews = ["_externos", "_vitrine"].flatMap(folder => files(new URL("../../motion_pacotes/" + folder, import.meta.url)))
+    .filter(name => /\.(?:mp4|webp)$/.test(name));
+  assert.equal(files(join(assets, "styles")).length, previews.length);
+  same("styles/arte-greek.mp4", "motion_pacotes/_externos/arte.greek.mp4");
   assert.deepEqual(files(join(site, "updates")), [system, "version.json"].sort());
   assert.deepEqual(files(join(site, "updates", system)), [fileName(version), "latest.json"].sort());
   assert.deepEqual(json(readFileSync(join(site, "updates/version.json"))), { product: "FrameAnything", version });
@@ -163,41 +179,74 @@ test("Pages builder isolates the bilingual site and refuses to publish mismatche
     const url = home + (lang === "en" ? "" : "pt-BR/");
     assert.ok(html.includes('<link rel="canonical" href="' + url + '">'));
     assert.ok(html.includes('<meta property="og:url" content="' + url + '">'));
-    assert.ok(html.includes('<meta property="og:image" content="' + home + 'assets/poster.jpg">'));
+    assert.ok(html.includes('<meta property="og:image" content="' + home + 'assets/share.jpg">'));
     assert.ok(html.includes('<meta property="og:locale" content="' + (lang === "en" ? "en_US" : "pt_BR") + '">'));
-    // Header and footer open the public repository; the hero button opens its latest release.
+    // Header and footer open the public repository; the download buttons open its latest release.
     const githubLinks = [...html.matchAll(/href="(https:\/\/github\.com\/[^"]+)"/g)].map(match => match[1]);
     const repository = "https://github.com/Andretuta/FrameAnything";
-    assert.deepEqual(githubLinks, [repository, repository + "/releases/latest", repository]);
+    const latestRelease = repository + "/releases/latest";
+    assert.deepEqual(githubLinks, [repository, latestRelease, latestRelease, latestRelease, repository]);
+    assert.equal(html.split('href="https://apoia.se/frameanything"').length, 3);
+    assert.ok(html.includes('<section id="support"'));
     for (const note of notes[lang]) assert.ok(html.includes(note));
     const prefix = lang === "en" ? "./" : "../";
     const resource = name => prefix + "assets/" + name + "?v=" + sha(readFileSync(join(assets, name))).slice(0, 12);
-    const player = '<script src="' + resource("player.js") + '" defer></script>';
-    assert.ok(html.includes(player));
+    const scripts = name => ["site.js", name].map(file => '<script src="' + resource(file) + '" defer></script>');
+    const closed = (html, names) => {
+      for (const script of names) {
+        assert.ok(html.includes(script));
+        html = html.replace(script, "");
+      }
+      assert.doesNotMatch(html, /<script|\son\w+\s*=|\sstyle=|unsafe-inline|\{\{|not public|pandora/i);
+    };
     assert.ok(html.includes('href="' + resource("site.css") + '"'));
-    assert.doesNotMatch(html.replace(player, ""), /<script|\son\w+\s*=|unsafe-inline|\{\{|not public/i);
+    closed(html, scripts("player.js"));
     assert.ok(html.includes("default-src 'none'") && html.includes("script-src 'self'"));
     assert.ok(html.includes('src="' + resource("FrameAnything.mp4") + '"'));
     assert.ok(html.includes('src="' + resource("FOILRUSH.mp4") + '"'));
-    assert.ok(html.includes('poster="' + prefix + 'assets/FOILRUSH.jpg"'));
+    assert.ok(html.includes('src="' + resource("FrameAnything-IRIS.mp4") + '"'));
+    assert.ok(html.includes('src="' + resource("FrameAnything-IRIS-9x16.mp4") + '"'));
+    assert.ok(html.includes('poster="' + prefix + 'assets/foilrush.webp"'));
     assert.ok(html.includes('href="#use-cases"') && html.includes('id="foilrush"'));
     assert.deepEqual([...html.matchAll(/data-cut="([\d.]+)"/g)].map(match => Number(match[1])), [0, 6, 9.5]);
-    assert.ok(html.includes('poster="' + prefix + 'assets/poster.jpg"'));
+    assert.ok(html.includes('poster="' + prefix + 'assets/orbit.webp"'));
     assert.ok(html.includes('<track kind="captions" srclang="' + lang + '"'));
     assert.ok(html.includes('<section id="notes"') && html.includes("v" + version));
     assert.ok(html.includes(system === target("linux", "x64") ? "Linux x64" : "Windows x64"));
     assert.deepEqual([...html.matchAll(/data-start="(\d+)"/g)].map(match => Number(match[1])),
       [0, 12, 18, 25, 30, 34, 39, 44]);
-    for (const [, url] of html.matchAll(/(?:src|poster)="([^"]*)"/g)) {
-      assert.ok(url.startsWith(prefix) && existsSync(join(dirname(join(site, path)), url.split("?")[0])), url);
+    const served = (html, path, prefix) => {
+      for (const [, url] of html.matchAll(/(?:src|poster|srcset)="([^"]*)"/g)) {
+        assert.ok(url.startsWith(prefix) && existsSync(join(dirname(join(site, path)), url.split("?")[0])), url);
+      }
+    };
+    served(html, path, prefix);
+    // The full gallery has its own page. Each style has a name, a still, a video, its author and a ready request.
+    const folder = lang === "en" ? "styles/" : "pt-BR/estilos/", up = lang === "en" ? "../" : "../../";
+    const gallery = readFileSync(join(site, folder, "index.html"), "utf8");
+    assert.ok(gallery.includes('<html lang="' + lang + '">') && gallery.includes('<link rel="canonical" href="' + home + folder + '">'));
+    for (const [code, place] of [["en", "styles/"], ["pt-BR", "pt-BR/estilos/"], ["x-default", "styles/"]])
+      assert.ok(gallery.includes('hreflang="' + code + '" href="' + home + place + '"'));
+    closed(gallery, scripts("gallery.js").map(script => script.replace(prefix, up)));
+    served(gallery, folder + "index.html", up);
+    const cards = [...gallery.matchAll(/<li id="([\w-]+)"[^>]* data-request="([^"]+)"><a href="([^"]+)"><img [^>]+><b>([^<]+)<\/b><\/a><p>[^<]+<\/p><small><a href="https:\/\/github\.com\/[^"]+">/g)];
+    assert.equal(cards.length * 2, previews.length);
+    for (const [, key, request, url, name] of cards) {
+      assert.equal(url, up + "assets/styles/" + key + ".mp4");
+      // The card separates the words of a name such as IsoFloor. The request keeps the one the studio knows.
+      assert.ok(request.replaceAll(" ", "").includes(name.replaceAll(" ", "")), key);
     }
+    assert.ok(html.includes(">" + (lang === "en" ? "See the " : "Ver os ") + cards.length + (lang === "en" ? " styles<" : " estilos<")));
   }
   const result = openPackage(readFileSync(join(site, "updates", system, fileName(version))),
     { system, key: keys.publicKey }, readFileSync(join(site, "updates", system, "latest.json")));
   assert.equal(result.manifest.version, version);
   await assert.rejects(buildPages(site), { code: "EEXIST" });
-  const blank = join(f.root, "no-packages");
-  await buildPages(blank);
+  // Without support links, nothing about support appears.
+  const blank = join(f.root, "no-packages"), links = support.splice(0);
+  await buildPages(blank).finally(() => support.push(...links));
+  for (const path of ["index.html", "pt-BR/index.html", "styles/index.html", "pt-BR/estilos/index.html"])
+    assert.doesNotMatch(readFileSync(join(blank, path), "utf8"), /id="support"|apoia\.se/);
   assert.deepEqual(files(join(blank, "updates")), ["version.json"]);
   assert.match(readFileSync(join(blank, "index.html"), "utf8"), /No packages published/);
   assert.match(readFileSync(join(blank, "pt-BR/index.html"), "utf8"), /Sem pacotes publicados/);

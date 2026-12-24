@@ -1,0 +1,59 @@
+    <div class="wrap wide gallery">
+      <header>
+        <h1>{{galleryTitle}}</h1>
+        <p>{{galleryText}}</p>
+      </header>
+      <div class="filters">
+        <label class="search" hidden>
+          <span class="unseen">{{search}}</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+          <input id="search" type="search" placeholder="{{search}}" autocomplete="off" spellcheck="false" aria-controls="all">
+        </label>
+        {{hush}}
+        <nav aria-label="{{areas}}">
+          <ul role="list">
+            <li><a href="#all" aria-current="true">{{all}} <sup>{{total}}</sup></a></li>
+{{areaIndex}}
+          </ul>
+        </nav>
+      </div>
+      <div id="all" class="shelf" tabindex="-1">
+        <p id="count" role="status" data-one="{{one}}" data-many="{{many}}" hidden></p>
+{{cardList}}
+        <div id="nothing" hidden>
+          <h2 data-text="{{empty}}"></h2>
+          <p>{{emptyHint}}</p>
+          <button type="button">{{clear}}</button>
+        </div>
+      </div>
+    </div>
+    <section id="credits" class="wrap wide credits" aria-labelledby="credits-title">
+      <h2 id="credits-title">{{authors}}</h2>
+      <p>{{authorsText}}</p>
+      <ul role="list">
+{{creditList}}
+      </ul>
+    </section>
+    <dialog id="detail" aria-labelledby="detail-name">
+      <div class="detail-tools">
+        <p id="detail-area"></p>
+        <button type="button" data-go="-1" aria-label="{{previousStyle}}" title="{{previousStyle}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" data-go="1" aria-label="{{nextStyle}}" title="{{nextStyle}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        <button type="button" data-close aria-label="{{close}}" title="{{close}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      </div>
+      <video controls loop muted playsinline preload="none" aria-labelledby="detail-name"></video>
+      <div class="detail-text">
+        <div>
+          <h2 id="detail-name"></h2>
+          <p id="detail-about"></p>
+          <ul id="detail-colors" class="swatches" role="list" aria-hidden="true"></ul>
+          <p class="fine" id="detail-credit"></p>
+          <a class="more" id="detail-guide">{{authorLink}}</a>
+        </div>
+        <div>
+          <h3>{{request}}</h3>
+          <button type="button" class="copy">{{copyIcon}}<span>{{copyRequest}}</span></button>
+          <p class="ask" id="detail-ask"></p>
+        </div>
+      </div>
+    </dialog>

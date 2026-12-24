@@ -94,15 +94,15 @@ The manifest is signed over the exact bytes with [Node.js Ed25519](https://nodej
 
 ### 4. Prepare GitHub Pages
 
-Build into a new directory outside the repository. The parent directory must exist. This command prepares the English and Brazilian Portuguese site, both films, local players, release notes and version index. It requires no signing key, includes no update packages and uploads nothing.
+Build into a new directory outside the repository. The parent directory must exist. This command prepares the English and Brazilian Portuguese site: a home page and the full gallery of styles in each language, the films, release notes and version index. It requires no signing key, includes no update packages and uploads nothing.
 
 ```sh
 npm run build:pages -- "$BUILD/preview-site"
 ```
 
-Open `preview-site/index.html` in Chrome or Edge. Keep the folder intact for offline playback. The silent preview runs while visible and respects reduced motion and data saver settings when the browser exposes them. “Watch with sound” starts the film from the beginning. The speaker button changes sound in place. The studio links to `#notes` to avoid downloading the film just to read the notes.
+Open `preview-site/index.html` in Chrome or Edge. Keep the folder intact for offline playback. Previews are silent, play one at a time, only while visible, and stop with the pause button. They stay off with reduced motion and, when the browser exposes it, data saver. Without JavaScript the pages still show every picture, name, description, author and video link. “Watch with sound” starts the Orbit film from the beginning. The speaker button changes sound in place. The studio links to `#notes` to avoid downloading the film just to read the notes.
 
-Run `npm run test:pages` with the same Python Playwright and Chrome setup as `npm run test:interface`. The check builds a disposable copy and tests both languages, keyboard and touch targets, captions, all eight scenes, full screen and the native fallback without deploying. Build a fresh output directory for publication so local test reports cannot reach the site.
+Run `npm run test:pages` with the same Python Playwright and Chrome setup as `npm run test:interface`. The check builds a disposable copy and tests both languages, every link and file, keyboard and touch targets, the films with captions and all eight scenes, previews, search, categories, style details, copy buttons, full screen and the native fallback without deploying. Name one or more parts to run only those: `python -I -B -X utf8 scripts/qa-pages.py pages films previews gallery`. Build a fresh output directory for publication so local test reports cannot reach the site.
 
 For a release, use the signed output of step 3 and the original public channel record. The builder verifies the channel, signature, target, expiration, version, notes, byte counts and digest before writing any files. It copies only the verified pairs. Include every supported target in this build, since deploying a partial site can remove a previously published target. Only advertise a version people can actually obtain.
 
@@ -112,13 +112,22 @@ npm run build:pages -- "$BUILD/site" "$BUILD/updates" "$KEYS/channel.json"
 
 | Path under `https://andretuta.github.io/FrameAnything/` | Purpose |
 | --- | --- |
-| `index.html` and `pt-BR/index.html` | Product film, `#use-cases`, `#formats`, `#notes` and `#update` in both languages |
-| `assets/`, `mark.svg` and `.nojekyll` | Orbit and FOILRUSH MP4s, captions, images, fonts with licenses, stylesheet, player and brand mark |
+| `index.html` and `pt-BR/index.html` | Styles, program tabs, requests, engines and films in both languages. The studio and the READMEs link to `#use-cases`, `#formats`, `#notes` and `#update`, so keep them |
+| `styles/index.html` and `pt-BR/estilos/index.html` | Every style with its preview, author and request for the chat. Each style and category has its own address, the same in both languages |
+| `assets/`, `mark.svg` and `.nojekyll` | Films, captions, style previews, screens, images, fonts with licenses, stylesheet, scripts and brand mark |
 | `updates/version.json` | At most 512 bytes. Only the product name and version, with no install authority |
 | `updates/<target>/latest.json` | Signed metadata for builds with the pinned key |
 | `updates/<target>/FrameAnything-X.Y.Z.faupdate` | Signed app update downloaded after explicit confirmation |
 
-The asset list in [pages.mjs](../scripts/distribuicao/pages.mjs) is explicit. Both languages share one copy of each [film](../showcase/README.md). Orbit Vinyl Night runs for 52 seconds. Its poster, eight chapter stills and waveform come from the film. The two format samples are stills at 4.9 seconds from the original exports. The 12-second FOILRUSH trailer at `#use-cases` loads on demand, with shortcuts to three shots. Playing either film pauses the other. Both MP4s, the stylesheet and the player script use content hashes in their URLs so a new mix can ship independently of a version change. Keep stills, captions, cut times, waveform samples, duration and playback tests in sync. The local Apfel Grotezk, Plus Jakarta Sans and Anton fonts include their SIL Open Font Licenses.
+The asset list in [pages.mjs](../scripts/distribuicao/pages.mjs) is explicit. Both languages share one copy of each file. Texts, featured styles, requests, AI providers and support links are in [content.mjs](../scripts/distribuicao/site/content.mjs). With no support link in the list, the support section and its footer link disappear.
+
+Styles come from the studio's own catalogs through [styles.mjs](../scripts/distribuicao/styles.mjs), so the totals on the pages follow the program. The catalogs describe community styles in Portuguese. Add the English description of a new one to [styles-en.json](../scripts/distribuicao/site/styles-en.json), or the build stops. File names avoid words that ad blockers refuse.
+
+The pictures in `site/screens` are real captures of the studio with a made-up project and accounts, in each language and in two shapes: 16:9 and, for phones, 3:4. Replace them when the interface changes. The clips in `site/engines` were rendered by the engine they present.
+
+The [films](../showcase/README.md) load on demand, and playing one pauses the others. Orbit Vinyl Night runs for 52 seconds. Its poster, eight chapter stills and waveform come from the film. The two format samples are stills at 4.9 seconds from the original exports. The 12-second FOILRUSH trailer at `#use-cases` has shortcuts to three shots, followed by the 45-second IRIS film in two shapes. The MP4s of the films, the stylesheet and the scripts use content hashes in their URLs so a new mix can ship independently of a version change. Keep stills, captions, cut times, waveform samples, duration and playback tests in sync. The local Apfel Grotezk, Plus Jakarta Sans and Anton fonts include their SIL Open Font Licenses.
+
+The site has about 245 MB, most of it previews that load only when someone reaches them. The home page opens with less than 1.5 MB before any video, and `npm run test:pages` fails above that.
 
 The [live site](https://andretuta.github.io/FrameAnything/) is served from [Andretuta/andretuta.github.io](https://github.com/Andretuta/andretuta.github.io/tree/main/FrameAnything) on `main` with **Settings → Pages → Deploy from a branch → / (root)**. The program's code is public at [Andretuta/FrameAnything](https://github.com/Andretuta/FrameAnything). Pushing to its `main` or `gh-pages` branch does not publish a site.
 

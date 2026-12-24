@@ -1,0 +1,74 @@
+{
+ "pandora.arquivo": {
+  "en": "Ivory graph paper, torn labels and instant photos that turn gently on a navy desk.",
+  "pt-BR": "Papel quadriculado marfim, etiquetas rasgadas e fotos instantâneas que giram de leve sobre uma mesa azul-marinho."
+ },
+ "pandora.webdoc": {
+  "en": "A charcoal grid, film grain and projector light. Amber marks the evidence and teal makes the callouts.",
+  "pt-BR": "Grade cor de carvão, grão de filme e luz de projetor. O âmbar marca a prova e o verde-água faz as chamadas."
+ },
+ "lemo.archive-lighttable": {
+  "en": "A cool light table seen from above, with catalog cards, typewritten sheets and glass negatives.",
+  "pt-BR": "Vista de cima de uma mesa de luz fria com fichas de catálogo, folhas datilografadas e negativos de vidro."
+ },
+ "lemo.kino-montage": {
+  "en": "A printed poster cut at 120 beats per minute, with red ink, diagonal bands and moving windows.",
+  "pt-BR": "Um cartaz impresso cortado a 120 batidas por minuto, com tinta vermelha, faixas diagonais e janelas que se movem."
+ },
+ "lemo.satellite-briefing": {
+  "en": "An aerial view that goes from blue-black to silver, with detail in the clouds and the terrain.",
+  "pt-BR": "Vista aérea que vai do azul quase preto ao prata, com detalhe nas nuvens e no terreno."
+ },
+ "code2mp4.cinematic": {
+  "en": "A wide cinema frame over near-black, with grain at 24 frames per second and dust in the light.",
+  "pt-BR": "Quadro largo de cinema sobre quase preto, com grão a 24 quadros por segundo e poeira na luz."
+ },
+ "herk.vox-explainer": {
+  "en": "A stop-motion documentary collage with warm newsprint, a construction grid and flickering grain.",
+  "pt-BR": "Colagem documental quadro a quadro, com papel-jornal quente, grade de construção e grão que treme."
+ },
+ "code2mp4.tech": {
+  "en": "A dark developer interface with drifting dots, soft scan lines and tiled changes.",
+  "pt-BR": "Interface escura de programador, com pontos que deslizam, linhas de varredura suaves e trocas em ladrilhos."
+ },
+ "code2mp4.orbital": {
+  "en": "A point in deep space, with rings around it and three layers of drifting stars.",
+  "pt-BR": "Um ponto no espaço profundo, com anéis em volta e três camadas de estrelas à deriva."
+ },
+ "hyperframes.vignelli": {
+  "en": "Heavy uppercase letters on six columns, only in black, white and graphite.",
+  "pt-BR": "Letras pesadas em maiúsculas sobre seis colunas, só em preto, branco e grafite."
+ },
+ "mg15.02-line-art": {
+  "en": "A gold line crosses midnight blue, with rounded ends, a dotted grid and light grain.",
+  "pt-BR": "Uma linha dourada atravessa o azul-meia-noite, com pontas redondas, grade de pontos e grão leve."
+ },
+ "code2mp4.editorial": {
+  "en": "A magazine spread with warm paper, serif headlines and typewriter bylines.",
+  "pt-BR": "Página de revista com papel quente, manchetes em serifa e assinaturas em letra de máquina."
+ },
+ "code2mp4.brutalist": {
+  "en": "Huge, tight letters on rough newsprint, in contrast with lighter text.",
+  "pt-BR": "Letras enormes e apertadas sobre papel-jornal cru, em contraste com textos mais leves."
+ },
+ "code2mp4.organic": {
+  "en": "Soft ink shapes on eggshell paper, with a golden light drifting across.",
+  "pt-BR": "Formas suaves de tinta sobre papel casca de ovo, com uma luz dourada que passeia."
+ },
+ "code2mp4.warm-soft": {
+  "en": "White cards float over terracotta, sage and peach light on a cream background.",
+  "pt-BR": "Cartões brancos flutuam sobre luzes terracota, sálvia e pêssego num fundo creme."
+ },
+ "hyperframes.warm-grain": {
+  "en": "Fibers and ink specks move on cream paper, like the grain of a film.",
+  "pt-BR": "Fibras e pontinhos de tinta se mexem no papel creme, como o grão de um filme."
+ },
+ "mg15.06-collage": {
+  "en": "Paper cutouts at 12 frames per second. A slight wobble keeps the still pieces alive.",
+  "pt-BR": "Recortes de papel a 12 quadros por segundo. Um leve tremor mantém vivas as peças paradas."
+ },
+ "mg15.12-aurora-glass": {
+  "en": "Frosted glass panels over moving bands of light and drifting particles.",
+  "pt-BR": "Painéis de vidro fosco sobre faixas de luz em movimento e partículas à deriva."
+ }
+}
