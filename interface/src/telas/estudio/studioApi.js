@@ -120,6 +120,10 @@ export async function aplicarMontagem(edicao, aprovar, origem) {
   return api("/api/studio/chat/montagens", { edicao, aprovar, conversaId:origem?.conversaId, producao:origem?.producao });
 }
 export const edicoes = criarFilaEdicao(patchVariation);
+// Fechar a aba com uma edição que não salvou perderia o texto: o navegador pergunta antes.
+if (typeof window !== "undefined") window.addEventListener("beforeunload", ev => {
+  if (edicoes.temErro()) { ev.preventDefault(); ev.returnValue = true; }
+});
 export const lerEstilos = atualizar => api("/api/studio/estilos" + (atualizar ? "?atualizar=1" : ""));
 export const lerReceita = id => api("/api/studio/estilos/" + encodeURIComponent(id) + "/receita");
 export async function alterarEstilo(id, acao, receitaId, instancia, formato) {

@@ -42,7 +42,7 @@ export function criarFilaEdicao(salvar, espera = 220) {
         clearTimeout(f.timer);
         f.pendente = juntarMudancas(f.enviado, f.pendente);
         f.enviado = null;
-        f.erro = true;
+        f.erro = f.falhou = true;
         avisar(id, { salvando: false, erro: true });
         return false;
       }
@@ -64,5 +64,7 @@ export function criarFilaEdicao(salvar, espera = 220) {
     const resultados = await Promise.all([...filas.keys()].map(enviar));
     if (resultados.includes(false)) throw new Error("Há edições que ainda não consegui salvar. Tente de novo no editor.");
   }
-  return { editar, enviar, enviarTudo, pendente, assinar };
+  // Editar de novo apaga "erro", mas a edição que falhou só está salva quando a fila esvazia.
+  const temErro = () => [...filas.values()].some(f => f.falhou);
+  return { editar, enviar, enviarTudo, pendente, assinar, temErro };
 }

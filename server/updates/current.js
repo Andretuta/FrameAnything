@@ -4,13 +4,13 @@ import pkg from "../../package.json" with { type: "json" };
 export const version = pkg.version;
 export const notes = {
   en: [
-    "Choose English or Brazilian Portuguese in the toolbar. Your draft stays open when you switch.",
-    "Take a five-step tour on first launch or replay it in Settings.",
-    "Check for signed updates, review changes and back up your project before restarting.",
+    "Auto-fix keeps your own call to action and only replaces wording the ad rules block.",
+    "Campaign links keep the parameters and anchor they already had when tracking tags are added.",
+    "The browser asks before closing a tab with an edit that could not be saved.",
   ],
   "pt-BR": [
-    "Escolha inglês ou português do Brasil na barra superior. Seu rascunho continua aberto ao trocar de idioma.",
-    "Conheça o estúdio em cinco etapas na primeira visita ou reveja o tutorial em Configurações.",
-    "Confira atualizações assinadas, leia as novidades e guarde uma cópia do projeto antes de reiniciar.",
+    "A correção automática mantém a sua chamada e só troca o que as regras de anúncio barram.",
+    "Os links da campanha mantêm os parâmetros e a âncora que já tinham ao receber o rastreio.",
+    "O navegador pergunta antes de fechar uma aba com edição que não pôde ser salva.",
   ],
 };

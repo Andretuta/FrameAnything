@@ -261,19 +261,10 @@ export function sanitizeAntiSlopText(text) {
     const re = new RegExp(term, "gi");
     out = out.replace(re, "");
   }
-  // Converte sequências longas de MAIÚSCULAS em frase natural mantendo siglas curtas (<= 2 letras)
-  const words = out.trim().split(/\s+/).filter(Boolean);
-  let capsRun = 0;
-  const fixed = words.map(w => {
-    const isUpper = w.length >= 3 && w === w.toUpperCase() && w !== w.toLowerCase();
-    if (isUpper) {
-      capsRun += 1;
-      if (capsRun > 2) return w.toLowerCase();
-    } else {
-      capsRun = 0;
-    }
-    return w;
-  });
+  // Só a palavra que faria a frase passar do limite de MAIÚSCULAS da checagem vira minúscula
+  const fixed = [];
+  for (const w of out.trim().split(/\s+/).filter(Boolean))
+    fixed.push(hasExcessiveAllCaps([...fixed, w].join(" ")) ? w.toLowerCase() : w);
   return fixed.slice(0, 9).join(" ").replace(/\s{2,}/g, " ").trim();
 }
 
@@ -361,6 +352,8 @@ export function antiSlopLint(ad) {
   };
 }
 
+const FALSE_LINK_CTA = /🔗|\bLINK\s+NA\s+BIO\b|\bCLIQUE\s+NO\s+LINK\s+ACIMA\b/i;
+
 export function policyLint(ad) {
   const issues = [];
   const legendas = legendasProprias(ad).map(f => f.value);
@@ -401,7 +394,7 @@ export function policyLint(ad) {
 
   const isPaid = ad.destination === "meta_ads";
   const ctaCombined = [ad.barraTexto, ad.ctaText, ...legendas].join(" ");
-  if (isPaid && (/🔗|\bLINK\s+NA\s+BIO\b|\bCLIQUE\s+NO\s+LINK\s+ACIMA\b/i.test(ctaCombined) || ad.ctaStyle === "link_pill")) {
+  if (isPaid && (FALSE_LINK_CTA.test(ctaCombined) || ad.ctaStyle === "link_pill")) {
     issues.push({
       severity: "HIGH",
       code: "FAKE_CLICKABLE_CTA",
@@ -605,11 +598,9 @@ export function applyAutoFix(ad) {
 
   // Corrige CTA proibido em tráfego pago
   if (next.destination === "meta_ads") {
-    next.ctaStyle = "barra_branca";
-    next.ctaText = "toca aqui embaixo 👇";
-    if (/🔗|link/i.test(next.barraTexto)) {
-      next.barraTexto = "Toque em Saiba Mais para entrar";
-    }
+    if (next.ctaStyle === "link_pill") next.ctaStyle = "barra_branca";
+    if (FALSE_LINK_CTA.test(next.ctaText)) next.ctaText = "toca aqui embaixo 👇";
+    if (FALSE_LINK_CTA.test(next.barraTexto)) next.barraTexto = "Toque em Saiba Mais para entrar";
   }
 
   // Corrige AI disclosure
@@ -653,6 +644,11 @@ export function buildSeedancePrompt({
   return parts.join(". ");
 }
 
+function comUtm(url, utm) {
+  const base = url.split("#", 1)[0];
+  return base + (base.includes("?") ? "&" : "?") + utm + url.slice(base.length);
+}
+
 export function buildMetaCopyAndUtm(ad, campaign = {}) {
   const slug = String(campaign.slug || "ofertas-moto-2026")
     .toLowerCase()
@@ -667,12 +663,12 @@ export function buildMetaCopyAndUtm(ad, campaign = {}) {
       textoLongo: linhas.join("\n") || ad.nome,
       headline1: ad.barraTexto || ad.nome, headline2: ad.hookPhrase1 || ad.nome,
       descricao: campaign.objetivo || "",
-      utmUrl: campaign.landingUrl ? campaign.landingUrl + "?utm_source=meta_ads&utm_medium=paid_social&utm_campaign=" +
-        slug + "&utm_content=" + adSlug : "",
+      utmUrl: campaign.landingUrl ? comUtm(campaign.landingUrl, "utm_source=meta_ads&utm_medium=paid_social&utm_campaign=" +
+        slug + "&utm_content=" + adSlug) : "",
     };
   }
   const baseUrl = campaign.landingUrl || "https://example.com/motos";
-  const utmUrl = `${baseUrl}?utm_source=meta_ads&utm_medium=paid_social&utm_campaign=${slug}&utm_content=${adSlug}_${ad.framework?.toLowerCase() || "direto"}`;
+  const utmUrl = comUtm(baseUrl, `utm_source=meta_ads&utm_medium=paid_social&utm_campaign=${slug}&utm_content=${adSlug}_${ad.framework?.toLowerCase() || "direto"}`);
 
   const hook = ad.hookPhrase1 || "Olha o preço que caiu hoje";
   const sub = ad.hookPhrase2 || "direto no grupo de ofertas";

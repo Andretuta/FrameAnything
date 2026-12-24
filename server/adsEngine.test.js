@@ -165,3 +165,42 @@ test("buildSeedancePrompt and buildMetaCopyAndUtm generate complete structured o
   assert.ok(meta.headline1.length > 0);
   assert.ok(meta.textoLongo.includes("Saiba Mais") || meta.textoCurto.includes("Saiba Mais"));
 });
+
+test("applyAutoFix keeps allowed CTA text and replaces only the violating field", () => {
+  const ad = validAd({ ctaText: "chama a gente no direct", barraTexto: "Veja o link na descrição" });
+  const fixed = applyAutoFix(ad);
+  assert.equal(fixed.ctaStyle, ad.ctaStyle);
+  assert.equal(fixed.ctaText, ad.ctaText);
+  assert.equal(fixed.barraTexto, ad.barraTexto);
+
+  const fake = applyAutoFix({ ...ad, barraTexto: "LINK NA BIO" });
+  assert.equal(fake.barraTexto, "Toque em Saiba Mais para entrar");
+  assert.equal(fake.ctaText, ad.ctaText);
+});
+
+test("applyAutoFix breaks every capital streak that the lint reports", () => {
+  for (const [ctaText, corrigido] of [
+    ["CHAMA NO ZAP AGORA", "CHAMA NO zap agora"],
+    ["COMPRE A MOTO NOVA", "COMPRE A MOTO nova"],
+    ["LEVE 3 MOTOS JÁ", "LEVE 3 MOTOS já"],
+    ["Chama no ZAP", "Chama no ZAP"],
+  ]) {
+    const fixed = applyAutoFix(validAd({ ctaText }));
+    assert.equal(fixed.ctaText, corrigido);
+    assert.deepEqual(antiSlopLint(fixed).issues.filter(i => i.code === "ALL_CAPS_STREAK"), [], ctaText);
+  }
+});
+
+test("buildMetaCopyAndUtm adds UTM respecting an existing query and anchor", () => {
+  for (const [id, content] of [["camp-local", "ad-01"], ["outra", "ad-01_pas"]]) {
+    for (const [landingUrl, antes, depois] of [
+      ["loja.com/motos", "loja.com/motos?", ""],
+      ["loja.com/motos?a=1", "loja.com/motos?a=1&", ""],
+      ["loja.com/motos?a=1#oferta", "loja.com/motos?a=1&", "#oferta"],
+    ]) {
+      const { utmUrl } = buildMetaCopyAndUtm(validAd(), { id, slug: "maio", landingUrl });
+      assert.equal(utmUrl,
+        `${antes}utm_source=meta_ads&utm_medium=paid_social&utm_campaign=maio&utm_content=${content}${depois}`);
+    }
+  }
+});

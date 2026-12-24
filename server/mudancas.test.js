@@ -74,3 +74,16 @@ test("montagem acima do limite do navegador salva sem keepalive", async t => {
   assert.deepEqual(envios.map(e => e.keepalive), [true, false]);
   assert.equal(envios[1].body, JSON.stringify(grande));
 });
+
+test("a fila acusa a edição que falhou até conseguir salvar", async () => {
+  let offline = true;
+  const fila = criarFilaEdicao(async () => { if (offline) throw new Error("offline"); return {}; });
+  fila.editar("a", { nome: "a" });
+  await fila.enviar("a");
+  assert.equal(fila.temErro(), true);
+  fila.editar("a", { nome: "b" });
+  assert.equal(fila.temErro(), true);
+  offline = false;
+  await fila.enviar("a");
+  assert.equal(fila.temErro(), false);
+});
