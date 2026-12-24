@@ -113,12 +113,12 @@ async function enviar(oficina) {
   if (!existsSync(join(pasta, "versao.json"))) throw new Error("Prepare a versão " + version + " primeiro: npm run publicar");
   const versao = json(readFileSync(join(pasta, "versao.json")));
   const gh = (...args) => rodar("gh", args);
-  const rodadas = json(gh("run", "list", "--repo", repositorio, "--branch", "main", "--commit", versao.commit, "--json", "conclusion"));
+  const rodadas = JSON.parse(gh("run", "list", "--repo", repositorio, "--branch", "main", "--commit", versao.commit, "--json", "conclusion"));
   if (!rodadas.some(r => r.conclusion === "success"))
     throw new Error("Os testes do GitHub ainda não aprovaram este código na main. Envie o commit e espere a rodada terminar.");
 
   // Primeiro a página com o instalador; o canal só anuncia a versão depois que ela existe.
-  if (json(gh("release", "list", "--repo", repositorio, "--limit", "100", "--json", "tagName,isDraft")).some(r => r.tagName === tag && !r.isDraft)) {
+  if (JSON.parse(gh("release", "list", "--repo", repositorio, "--limit", "100", "--json", "tagName,isDraft")).some(r => r.tagName === tag && !r.isDraft)) {
     if (gh("release", "view", tag, "--repo", repositorio, "--json", "targetCommitish", "--jq", ".targetCommitish") !== versao.commit)
       throw new Error("A página " + tag + " já existe no GitHub com outro código. Aumente o número no package.json.");
   } else {
