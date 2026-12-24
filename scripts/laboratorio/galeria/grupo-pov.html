@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Lampião de trilha</title>
+<style>
+  @font-face{font-family:Baloo;font-weight:400 800;src:url(/fontes/baloo-2-latin-wght-normal.woff2) format("woff2")}
+  html,body{margin:0;width:720px;height:1280px;overflow:hidden}
+  body{background:linear-gradient(#449db5,#ffefbf 39%,#ffd699)}
+  canvas,svg{position:absolute;inset:0;display:block}
+  text{font:800 72px Baloo;text-anchor:middle;fill:#064333}
+</style>
+<body>
+<svg width="720" height="1280" viewBox="0 0 720 1280" aria-label="Oferta ilustrativa de um lampião de LED. Vem pro grupo!">
+  <defs>
+    <pattern id="trilhas" width="194" height="212" patternUnits="userSpaceOnUse" patternTransform="rotate(17)">
+      <path d="M-9 31Q34 -5 80 19T208 31M-9 53Q34 17 80 41T208 53M-9 157Q34 115 80 135T208 157M-9 180Q34 138 80 158T208 180" fill="none" stroke="#a8d5bc" stroke-width="3"/>
+      <path fill="none" stroke="#a8d5bc" stroke-width="4" d="M37 110L70 68L109 117M90 94L109 70L151 119"/>
+    </pattern>
+    <g id="pico">
+      <circle r="54" fill="#ebffda"/>
+      <circle cx="17" cy="-18" r="12" fill="#ffad25"/>
+      <path d="M-41 20L-13 -28L17 20ZM2 20L20 -8L41 20Z" fill="#0e7d60"/>
+      <path d="M-22 -13L-13 -28L-3 -12L-14 -15Z" fill="white"/>
+    </g>
+  </defs>
+  <g id="mensagem" visibility="hidden">
+    <path fill="#d8efdf" d="M0 0H720V1280H0Z"/>
+    <path fill="url(#trilhas)" d="M0 0H720V1280H0Z"/>
+    <path fill="#095343" d="M0 0H720V170H0Z"/>
+    <use href="#pico" transform="translate(93 85)"/>
+    <text x="418" y="107" style="font-size:65px;fill:#fff">Trilha em grupo</text>
+    <path d="M23 221H636Q681 221 681 267V1135Q681 1181 632 1181H89Q43 1181 43 1135V248Z" fill="#8eb9a4" opacity=".62"/>
+    <path d="M23 213H636Q681 213 681 259V1127Q681 1173 632 1173H89Q43 1173 43 1127V240Z" fill="#fff"/>
+    <rect x="66" y="240" width="591" height="557" rx="28" fill="#fff0c3"/>
+    <circle cx="361" cy="536" r="210" fill="#ffcd63"/>
+    <ellipse cx="360" cy="747" rx="144" ry="20" fill="#c37631" opacity=".44"/>
+    <text x="360" y="895" style="font-size:73px">Lampião de LED</text>
+    <text x="360" y="1030" style="font-size:133px;fill:#098752">R$ 49,90</text>
+    <text x="360" y="1114" style="font-size:42px;fill:#5b7063">Oferta fictícia</text>
+  </g>
+  <g id="convite" visibility="hidden">
+    <path fill="#fff" d="M0 0H720V1280H0Z"/>
+    <circle cx="360" cy="433" r="278" fill="#dcf8dd"/>
+    <path d="M112 557L224 352L277 414L364 277L465 437L523 365L614 548A278 278 0 0 1 112 557" fill="#87d4a7"/>
+    <path d="M133 594L204 451L278 576L411 435L467 493L513 455L588 592A278 278 0 0 1 133 594" fill="#43b28a"/>
+    <ellipse cx="360" cy="719" rx="172" ry="21" fill="#0b4f37" opacity=".18"/>
+    <path d="M135 215L87 177M178 153L155 95M589 208L638 171M552 146L574 90" fill="none" stroke="#ffaf2b" stroke-width="21" stroke-linecap="round"/>
+    <g id="chamada">
+      <text x="360" y="941" style="font-size:128px">Vem pro</text>
+      <text x="360" y="1087" style="font-size:179px;fill:#048457">grupo!</text>
+      <path d="M138 1150Q342 1119 581 1140" fill="none" stroke="#ffaf2b" stroke-width="17" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
+<canvas width="720" height="1280" aria-label="Uma mão de luva pega um lampião aceso em uma mesa de acampamento."></canvas>
+<svg width="720" height="1280">
+  <text id="descoberta" x="360" y="168" style="font-size:105px;paint-order:stroke;stroke:#103d34;stroke-width:14px;stroke-linejoin:round;fill:white">Olha isso!</text>
+</svg>
+<script type="module">
+import * as T from '/three.module.js';
+const renderer = new T.WebGLRenderer({
+  canvas:document.querySelector('canvas'), antialias:true, alpha:true, preserveDrawingBuffer:true
+});
+renderer.setSize(720,1280,false);
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=T.PCFSoftShadowMap;
+const camera=new T.PerspectiveCamera(47,9/16,5,13000);
+const cena=new T.Scene();
+const elementos=['#descoberta','#mensagem','#convite'].map(id=>document.querySelector(id));
+const chamada=document.querySelector('#chamada');
+const pi=Math.PI, V=T.Vector3, eixo=new V(0,1,0);
+function por(p,o,x=0,y=0,z=0) {
+  p.add(o); o.position.set(x,y,z); return o;
+}
+const grupo=(p,...v)=>por(p,new T.Group(),...v);
+const materiais=new Map();
+function tinta(c) {
+  if (c.isMaterial) return c;
+  if (!materiais.has(c))materiais.set(c,new T.MeshStandardMaterial({color:c,roughness:.68}));
+  return materiais.get(c);
+}
+function m(p,g,c,...v) {
+  const o=por(p,new T.Mesh(g,tinta(c)),...v);
+  o.receiveShadow=o.castShadow=true;
+  return o;
+}
+const disco=(p,x,y,z,a,b,h,c,n=48)=>m(p,new T.CylinderGeometry(a,b,h,n),c,x,y,z);
+const caixa=(p,x,y,z,w,h,d,c)=>m(p,new T.BoxGeometry(w,h,d),c,x,y,z);
+function bola(p,x,y,z,w,h,d,c) {
+  const o=m(p,new T.SphereGeometry(1,16,12),c,x,y,z);
+  o.scale.set(w,h,d);
+  return o;
+}
+function ligar(o,a,b) {
+  o.position.lerpVectors(a,b,.5);
+  o.quaternion.setFromUnitVectors(eixo,b.clone().sub(a).normalize());
+  o.scale.y=a.distanceTo(b);
+}
+function arco(p,pontos,r,c) {
+  const curva=new T.CatmullRomCurve3(pontos.map(v=>new V(...v)));
+  return m(p,new T.TubeGeometry(curva,44,r,8),c);
+}
+const metal=(color,metalness=.33,roughness=.39)=>new T.MeshStandardMaterial({color,metalness,roughness});
+const esmalte=metal(0xf25116,.22), latão=metal(0xf8bf46,.48), verde=metal(0x103f38,.26);
+const ferro=metal(0x263d43,.39);
+const luz=new T.MeshBasicMaterial({color:0xfff4ae});
+const lampiao=grupo(cena);
+disco(lampiao,0,7,0,78,78,14,verde);
+disco(lampiao,0,27,0,72,78,34,esmalte);
+disco(lampiao,0,52,0,58,72,16,esmalte);
+disco(lampiao,0,63,0,59,59,7,verde);
+disco(lampiao,0,71,0,55,56,10,latão);
+disco(lampiao,0,130,0,53,53,112,luz);
+for (let k=0;k<5;k++)disco(lampiao,0,88+k*22,0,54,54,2.2,0xffba3f);
+disco(lampiao,0,188,0,59,54,9,latão);
+disco(lampiao,0,196,0,81,81,9,verde);
+disco(lampiao,0,215,0,43,82,30,esmalte);
+disco(lampiao,0,236,0,41,42,15,verde);
+disco(lampiao,0,246,0,49,49,8,esmalte);
+disco(lampiao,0,252,0,29,46,6,esmalte);
+for(let k=0;k<12;k++){
+  const a=k*pi/6;
+  abertura(a);
+}
+function abertura(a) {
+  const o=caixa(lampiao,42*Math.sin(a),237,42*Math.cos(a),11,6,2,latão);
+  o.rotation.y=a;
+}
+for(const lado of [-1,1]) {
+  arco(lampiao,[[lado*56,42,0],[lado*75,79,0],[lado*75,158,0],[lado*54,209,0]],8.4,verde);
+  disco(lampiao,lado*72,184,0,12,12,19,latão).rotation.z=pi/2;
+  arco(lampiao,[[lado*40,76,40],[lado*24,120,50],[-lado*34,185,42]],2.3,ferro);
+}
+arco(lampiao,[[-78,184,0],[-85,261,0],[-59,308,0],[0,330,0],[59,308,0],[85,261,0],[78,184,0]],4.6,ferro);
+arco(lampiao,[[-40,320,0],[0,330,0],[40,320,0]],10,verde);
+const botao=grupo(lampiao,0,32,73);
+botao.rotation.x=-.15;
+for(const [r,z,c] of [[22,0,verde],[18,5,latão],[13,11,ferro]])disco(botao,0,0,z,r,r,8,c).rotation.x=pi/2;
+caixa(botao,0,6,16,2.5,8,2,luz);
+por(lampiao,new T.PointLight(0xffb72b,5100,270),0,131,65);
+
+// Mesa de piquenique à beira de um lago. O cenário e a luva saem juntos no corte.
+const parque=grupo(cena);
+cena.fog=new T.FogExp2(0xbbe6ce,.00021);
+cena.add(new T.HemisphereLight(0xfff9ef,0xd6c2a8,1.92));
+const sol=por(cena,new T.DirectionalLight(0xffedbd,2.4),-512,823,422);
+sol.castShadow=true;
+sol.shadow.mapSize.set(768,768);
+Object.assign(sol.shadow.camera,{near:50,far:2280,left:-530,right:530,bottom:-520,top:540});
+sol.shadow.camera.updateProjectionMatrix();
+sol.shadow.normalBias=.51;
+sol.shadow.bias=-.00031;
+por(cena,new T.DirectionalLight(0xaafffa,1.42),433,493,-638);
+for(let i=0;i<7;i++) {
+  const z=-363+134*i;
+  caixa(parque,0,-274,z,1910,43,129,[0xa85529,0xb86834,0xd37d42][i%3]);
+  for(let j=0;j<3;j++) caixa(parque,-157+211*j,-252.1,z+32*Math.sin(j+i),152,1,2,0x753622);
+  for(const x of [-183,183])disco(parque,x,-252,z+31,4.4,4.4,3,ferro,8);
+}
+caixa(parque,0,-812,-1670,12300,15,6720,0x258b99);
+for(let i=0;i<28;i++)caixa(parque,1390*Math.sin(7*i),-801,-89*i-500,114+(i%7)*56,3,12,0x9cdcbe);
+for(let i=0;i<11;i++) {
+  const h=1270+Math.sin(7*i)*470;
+  const x=(i-5)*705,z=-3750-245*(i%3);
+  disco(parque,x,-812+h*.5,z,0,h*.66,h,i%2?0x286a74:0x367384,6);
+  disco(parque,x,-812+h*.885,z,0,h*.156,h*.232,0xfff8e9,6);
+}
+for(const s of [-1,1]) for(let i=0;i<8;i++) {
+  const h=633+107*(i%4), x=s*(351+105*(i%3)+63*i), z=-366-i*271;
+  disco(parque,x,-463,z,27,43,756,0x6c3820,8);
+  for(let j=0;j<3;j++)disco(parque,x,-480+h*(.27+.24*j),z,0,h*(.29-.051*j),h*.72,
+    [0x0d433c,0x14654a,0x2b8152][j],8);
+}
+
+// Punho e dedos da mão direita. No aperto, a alça e a palma usam a mesma referência.
+const mao=grupo(parque);
+const couro=0x212b35, tecido=0x384343, costura=0x8ba08e;
+const manga=disco(parque,0,0,0,56,76,1,0x687034,14);
+const punho=disco(parque,0,0,0,47,55,1,couro,16);
+bola(mao,20,-17,3,42,53,36,couro);
+bola(mao,29,-19,20,36,48,23,tecido);
+const dedos=Array.from({length:4},(_,i)=>{
+  const d=grupo(mao,15,21-17*i,7);
+  const l=32-i*2;
+  bola(d,-l*.47,0,7,l*.67,10.5,13,tecido);
+  bola(d,-l,0,0,11,10.1,15,couro);
+  bola(d,-l,0,-13,10,9.7,12,couro);
+  bola(d,-6,0,17,2,8,4,costura);
+  return d;
+});
+const polegar=grupo(mao,34,-31,39);
+bola(polegar,-16,17,0,18,36,15,couro).rotation.z=.72;
+bola(polegar,-37,36,-1,16,19,13,tecido);
+bola(polegar,-44,42,-9,13,14,14,couro);
+function curva(a,b,t) {
+  const u=T.MathUtils.clamp((t-a)/(b-a),0,1);
+  return u*u*(3-2*u);
+}
+window.mostrar=function mostrar(tempo) {
+  const t=Math.min(4.3,tempo);
+  const fase=t<1.89?0:t<3.61?1:2;
+  elementos.forEach((e,i)=>e.setAttribute('visibility',i===fase?'visible':'hidden'));
+  parque.visible=fase===0;
+  const buscar=curva(0,.9,t), pegar=curva(.08,1.02,t), erguer=curva(1.09,1.86,t);
+  const oferta=curva(1.89,3.25,t), entrar=curva(3.61,4.22,t);
+  if (fase===0) {
+    camera.position.set(-25+39*buscar,92-21*buscar+19*erguer,851-79*buscar+47*erguer);
+    camera.lookAt(-23+19*buscar,-103+64*erguer,0);
+    camera.rotateZ(.022*Math.sin(pi*buscar)-.026*Math.sin(pi*erguer));
+    lampiao.position.set(-12-25*erguer,-252+77*erguer,88*erguer);
+    lampiao.rotation.set(-.069*erguer,-.21+.25*erguer,-.073*Math.sin(pi*erguer));
+  } else {
+    const convite=fase===2;
+    camera.position.set(0,convite?133:167,convite?824:1014);
+    camera.lookAt(0,convite?50:84,0);
+    lampiao.position.set(0,0,0);
+    lampiao.rotation.set(0,convite?-.28+.38*entrar:.39-.52*oferta,0);
+  }
+  const pega=lampiao.localToWorld(new V(86,242,2));
+  mao.position.lerpVectors(new V(156,-225,266),pega,pegar);
+  mao.rotation.set(0,-.21*(1-erguer),-.63*(1-pegar));
+  dedos.forEach((d,i)=>d.rotation.y=-.78*(1-pegar)+.022*i);
+  polegar.rotation.z=.67*(1-pegar);
+  const pulso=mao.localToWorld(new V(41,-45,3));
+  const cotovelo=camera.position.clone().add(new V(176,-228,-141));
+  const costuraManga=pulso.clone().lerp(cotovelo,.113);
+  ligar(punho,pulso,costuraManga);
+  ligar(manga,costuraManga,cotovelo);
+  chamada.setAttribute('transform','translate(0 '+(55*(1-entrar))+')');
+  renderer.render(cena,camera);
+};
+</script>
+</body>
+</html>

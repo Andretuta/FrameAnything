@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Eu sem café</title>
+<style>
+@font-face { font-family: Faixa; font-weight: 300 900; src: url("/fontes/tiktok-sans-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: Gorda; src: url("/fontes/archivo-black-latin-400-normal.woff2") format("woff2"); }
+  * { margin: 0; }
+  body { display: grid; place-items: center; width: 100vw; height: 100vh; overflow: hidden; background: #a074e7; }
+  main { position: relative; width: min(100vw, 56.25vh); aspect-ratio: 9/16; isolation: isolate; }
+  svg, canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+  canvas { pointer-events: none; mix-blend-mode: overlay; opacity: 0.065; }
+  svg { font-family: Faixa, sans-serif; font-weight: 900; }
+</style>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Eu sem café">
+<defs>
+  <radialGradient id="lilas" cx=".46" cy=".41" r=".73">
+    <stop stop-color="#df9af1"/><stop offset=".52" stop-color="#aa77fb"/><stop offset="1" stop-color="#6333cb"/>
+  </radialGradient>
+  <radialGradient id="pelo" cx=".38" cy=".29" r=".75">
+    <stop stop-color="#f7b578"/><stop offset=".7" stop-color="#b75b33"/><stop offset=".95" stop-color="#803522"/>
+  </radialGradient>
+  <linearGradient id="baunilha" x1=".3" y1=".1" x2=".63" y2="1">
+    <stop stop-color="#fff3c4"/><stop offset=".72" stop-color="#ffd69d"/><stop offset="1" stop-color="#eeac6b"/>
+  </linearGradient>
+  <linearGradient id="mascara" x2=".2" y2="1">
+    <stop stop-color="#5e2d27"/><stop offset="1" stop-color="#a85236"/>
+  </linearGradient>
+  <linearGradient id="nariz" x2=".1" y2=".9">
+    <stop stop-color="#683731"/><stop offset="1" stop-color="#2f1218"/>
+  </linearGradient>
+  <linearGradient id="cafe" x2=".96" y2=".15">
+    <stop stop-color="#c03121"/><stop offset=".16" stop-color="#ff7044"/><stop offset=".7" stop-color="#f94424"/><stop offset="1" stop-color="#cd2d21"/>
+  </linearGradient>
+  <linearGradient id="xícara" x2=".85" y2=".17">
+    <stop stop-color="#ffb922"/><stop offset=".38" stop-color="#fff28c"/><stop offset=".84" stop-color="#ffd43c"/><stop offset="1" stop-color="#f9a629"/>
+  </linearGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="170%" height="170%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="4" dy="11" stdDeviation="5" flood-color="#361746" flood-opacity=".46"/>
+  </filter>
+  <path id="estrela" d="M-13 -14Q-3 -27 0 -59Q5 -26 14 -14Q26 -3 52 0Q22 3 14 14Q2 29 0 60Q-3 28 -13 14Q-22 4 -52 0Q-25 -4 -13 -14Z"/>
+  <path id="rosto" d="M-276 -68Q-264 -235 -110 -196Q-40 -180 0 -131Q54 -199 135 -200Q266 -209 281 -44C301 129 137 252 0 248Q-289 222 -276 -68Z"/>
+  <g id="mancha">
+    <path fill="url(#mascara)" d="M-92 -50Q-50 47 -112 76Q-204 92 -229 145Q-294 81 -266 10Q-236 -70 -164 -88Q-121 -104 -92 -50Z"/>
+    <path fill="#793426" d="M-189 35Q-236 50 -253 112L-236 99 -228 131Q-213 90 -169 74L-207 78Z"/>
+    <path fill="#f49f74" d="M-265 -62Q-250 -127 -156 -147Q-94 -143 -71 -112Q-151 -160 -265 -62Z"/>
+  </g>
+  <g id="olho">
+    <ellipse cy="9" rx="89" ry="100" fill="#4e241d"/>
+    <ellipse rx="86" ry="99" fill="#fffef5"/>
+    <ellipse rx="70" ry="85" fill="#5b2f2b"/>
+    <ellipse cy="-10" rx="62" ry="74" fill="#261523"/>
+    <path fill="#bf6243" d="M-49 48Q-1 91 49 48Q10 105 -49 48Z"/>
+    <use href="#estrela" transform="translate(-20 -31) scale(.61)" fill="#fff"/>
+    <circle cx="32" cy="10" r="15" fill="#fffadb"/>
+    <circle cx="19" cy="36" r="6" fill="#fff"/>
+  </g>
+  <g id="sonolento">
+    <path d="M-87 -11Q-6 12 80 -8Q6 86 -74 28Z" fill="#fff3d6"/>
+    <path d="M-32 4Q-26 63 19 40Q39 31 35 0Z" fill="#251421"/>
+    <path d="M-97 -21Q-2 15 91 -16Q65 20 -52 9Q-87 5 -97 -21Z" fill="#2b1421"/>
+    <path d="M-73 47Q-16 69 38 56Q-27 91 -73 47Z" fill="#5e2924"/>
+  </g>
+  <g id="pata">
+    <path d="M-119 21Q-63 -99 50 -62Q122 -40 91 49Q76 93 28 76Q-54 96 -119 21Z" fill="url(#pelo)" stroke="#652b23" stroke-width="6"/>
+    <path fill="url(#baunilha)" stroke="#662d25" stroke-width="4" d="M31 -37Q105 -44 95 41Q71 -3 28 3ZM-23 -43Q56 -60 57 35Q26 -11 -23 0ZM-75 -29Q-3 -60 5 25Q-33 -10 -69 8Z"/>
+  </g>
+  <g id="graoCafe">
+    <ellipse rx="44" ry="54" fill="#421a21"/>
+    <path d="M-15 -50Q-31 -27 -7 1Q15 27 -4 54Q30 35 5 -3Q-18 -23 -15 -50Z" fill="#ffc43d"/>
+  </g>
+</defs>
+<rect width="720" height="1280" fill="url(#lilas)"/>
+<g id="raios" fill="#fcd8ff" opacity=".31"/>
+<g id="bicho">
+  <path fill="url(#pelo)" stroke="#65301f" stroke-width="8" d="M-403 875Q-384 123 0 154Q396 156 407 870Z"/>
+  <ellipse cy="562" rx="206" ry="302" fill="url(#baunilha)"/>
+  <g id="cabeca">
+    <path fill="url(#pelo)" stroke="#582a26" stroke-width="9" d="M-313 -34C-295 -209 -210 -251 -82 -266Q-109 -304 -156 -301Q-70 -345 -6 -289Q7 -313 58 -323L31 -275Q260 -291 309 -84L327 -105 315 -40 333 -46 313 5Q310 236 21 282Q-205 289 -283 151L-303 154 -293 117 -322 124 -309 62 -334 59Z"/>
+    <path d="M-245 -171Q-174 -239 -66 -236L-122 -204 -122 -221 -183 -186 -181 -204Z" fill="#f9c17d"/>
+    <use href="#rosto" fill="#853c26" y="14"/>
+    <use href="#rosto" fill="url(#baunilha)"/>
+    <use href="#mancha"/><use href="#mancha" transform="scale(-1 1)"/>
+    <g id="suave">
+      <use href="#sonolento" transform="translate(-131 -11)"/>
+      <use href="#sonolento" transform="translate(131 -11) scale(-1 1)"/>
+    </g>
+    <g id="acordado">
+      <use href="#olho" x="-135" y="-19"/><use href="#olho" x="135" y="-19"/>
+      <ellipse cx="-185" cy="98" rx="47" ry="28" fill="#ff7669"/>
+      <ellipse cx="185" cy="98" rx="47" ry="28" fill="#ff7669"/>
+      <path d="M-198 91L-205 108M-182 91L-189 108M-166 91L-173 108M172 91L165 108M188 91L181 108M204 91L197 108" stroke="#ec574e" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <path id="sobrancelhas" d="M-219 -122Q-178 -177 -101 -141M219 -122Q178 -177 101 -141" stroke="#583022" stroke-width="20" stroke-linecap="round" fill="none"/>
+    <ellipse cy="113" rx="143" ry="109" fill="#ffebc1"/>
+    <g id="focinho">
+      <path d="M-58 23C-55 -21 55 -21 58 23Q60 61 0 76Q-58 64 -58 23Z" fill="url(#nariz)"/>
+      <ellipse cx="-21" cy="16" rx="18" ry="9" fill="#ac6956"/>
+      <ellipse cx="-32" cy="43" rx="11" ry="8" fill="#2c1518"/>
+      <ellipse cx="32" cy="43" rx="11" ry="8" fill="#2c1518"/>
+    </g>
+    <path id="bocejo" d="M-38 131Q3 112 43 137" stroke="#27161b" stroke-linecap="round" stroke-width="16" fill="none"/>
+    <g id="sorriso">
+      <path d="M-108 97Q3 133 108 97Q87 223 0 223Q-83 222 -108 97Z" fill="#34111d" stroke="#34111d" stroke-linejoin="round" stroke-width="10"/>
+      <path d="M-96 105Q1 134 96 105Q35 183 -96 124Z" fill="#fffdf5"/>
+      <path d="M-67 189Q-11 154 10 178Q63 165 67 192Q8 249 -67 189Z" fill="#ff6879"/>
+      <path d="M-20 205Q4 178 31 195" stroke="#ff9f9d" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</g>
+<g id="sono" fill="white" font-family="Gorda">
+  <text x="481" y="427" font-size="70" transform="rotate(17 481 427)">z</text>
+  <text x="552" y="363" font-size="98" transform="rotate(-11 552 363)">z</text>
+  <text x="603" y="285" font-size="119" transform="rotate(15 603 285)">z</text>
+</g>
+<g id="festa" fill="#ffe76b">
+  <use href="#estrela" transform="translate(75 365) scale(1.16)"/>
+  <use href="#estrela" transform="translate(628 322) scale(1.26)"/>
+  <use href="#estrela" transform="translate(679 425) scale(.55)" fill="#fff"/>
+  <use href="#estrela" transform="translate(44 783) scale(.79)" fill="#fff"/>
+  <use href="#estrela" transform="translate(659 800) scale(.82)"/>
+</g>
+<g id="caneca" filter="url(#sombra)">
+  <path d="M142 42C303 -22 283 184 146 162" fill="none" stroke="#ffc432" stroke-width="42"/>
+  <path d="M-165 0L-143 194Q-136 237 0 239Q138 237 143 194L165 0Z" fill="url(#xícara)"/>
+  <ellipse rx="165" ry="38" fill="#fff89e"/><ellipse cy="4" rx="150" ry="25" fill="#d78627"/>
+  <path d="M-134 16Q5 5 134 16Q0 44 -134 16Z" fill="#a34f1e"/>
+  <use href="#graoCafe" transform="translate(0 137) rotate(22)"/>
+  <use href="#pata" transform="translate(-176 106) rotate(-15)"/>
+  <use href="#pata" transform="translate(204 129) rotate(20) scale(-1 1)"/>
+</g>
+<g id="mensagem">
+  <path d="M59 935Q59 905 92 905H629Q685 905 685 952V1171Q685 1221 630 1221H92L23 1259 42 1186Z" fill="#fff" filter="url(#sombra)"/>
+  <g id="pacote" filter="url(#sombra)">
+    <path d="M-110 -159L109 -159 101 -112 120 142 99 173H-96L-119 144 -99 -110Z" fill="url(#cafe)" stroke="#a72e1e" stroke-width="5"/>
+    <path d="M-110 -159H109L102 -116H-102ZM-120 142L120 141 99 173H-96Z" fill="#a92d20"/>
+    <path d="M-102 -150H102M-103 -138H102M-106 153H111M-97 165H104" fill="none" stroke="#ed6538" stroke-width="4" stroke-dasharray="4 5"/>
+    <path d="M-97 -106L-71 -63 -95 120 -111 140ZM100 -108L81 24 107 123Z" fill="#ff9051"/>
+    <path d="M-100 -61Q-23 -122 94 -60L86 0Q-13 -53 -94 8Z" fill="#ffda52"/>
+    <text x="0" y="-36" text-anchor="middle" font-family="Gorda" fill="#351626" textLength="181" lengthAdjust="spacingAndGlyphs" font-size="50">ACORDA!</text>
+    <circle cy="55" r="62" fill="#ffd457"/>
+    <use href="#graoCafe" transform="translate(1 54) rotate(26) scale(.91)"/>
+    <path d="M-38 105Q-92 107 -80 51Q-45 65 -38 105ZM36 97Q65 46 92 57Q92 93 36 97Z" fill="#0d5b43"/>
+  </g>
+  <text x="307" y="985" font-size="38" textLength="314" lengthAdjust="spacingAndGlyphs" fill="#11704f">OFERTA DO DIA</text>
+  <text x="304" y="1073" font-size="75" textLength="337" lengthAdjust="spacingAndGlyphs" fill="#201325">Café em grãos</text>
+  <path d="M304 1107H640" stroke="#c0d8cc" stroke-width="3"/>
+  <text x="307" y="1178" font-size="51" fill="#09764f" textLength="334" lengthAdjust="spacingAndGlyphs">Entre no grupo</text>
+</g>
+<rect width="720" height="228" fill="white"/>
+<g text-anchor="middle" fill="#151218">
+  <text id="antes" x="360" y="157" font-size="113" textLength="616" lengthAdjust="spacingAndGlyphs">Eu sem café</text>
+  <g id="virada">
+    <text x="360" y="91" font-size="82" textLength="617" lengthAdjust="spacingAndGlyphs">Café em oferta?</text>
+    <text x="360" y="199" font-size="121" textLength="531" lengthAdjust="spacingAndGlyphs">ACORDEI!</text>
+  </g>
+</g>
+</svg>
+<canvas id="grao" width="720" height="1280" aria-hidden="true"></canvas>
+</main>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const set = (id, atributo, valor) => el(id).setAttribute(atributo, valor);
+  const pose = (id, valor) => set(id, 'transform', valor);
+  const add = (id, desenho) => el(id).insertAdjacentHTML('beforeend', desenho);
+  const clip = p => Math.min(1, Math.max(0, p));
+  const ease = p => clip(p) ** 2 * (3 - 2 * clip(p));
+  const entra = p => (1 - clip(p)) ** 3 * (1 - 2.62 * clip(p));
+
+  // Grão de impressão fixo. A mesma folha em qualquer ordem de captura.
+  let semente = 450318;
+  function acaso() {
+    semente = (Math.imul(semente, 1664525) + 1013904223) >>> 0;
+    return semente / 4294967296;
+  }
+  const ctx = el('grao').getContext('2d');
+  const tinta = ctx.createImageData(720, 1280);
+  for (let i = 0; i < tinta.data.length; i += 4) {
+    const cinza = 255 * acaso();
+    tinta.data[i] = tinta.data[i + 1] = tinta.data[i + 2] = cinza;
+    tinta.data[i + 3] = 255;
+  }
+  ctx.putImageData(tinta, 0, 0);
+
+  for (let i = 0; i < 22; i++) {
+    add('raios','<path transform="rotate(' + i * 360 / 22 + ')" d="M0 -89L-77 -964 50 -970Z"/>');
+  }
+  window.mostrar = function mostrar(segundos) {
+    const t = Math.min(4.43, Math.max(0, segundos));
+    const acorda = ease((t - 1.63) / .24);
+    const repouso = 1 - ease((t - 3.51) / .88);
+    const bocejo = Math.sin(t * 4.7) * (1 - acorda);
+    const salto = 1 - entra((t - 1.6) / .82);
+    const pulso = 1 + .028 * Math.sin(8.4 * t) * acorda * repouso;
+    pose('bicho', 'translate(360 ' + (698 - 89 * salto + 12 * bocejo) + ')');
+    pose('cabeca','rotate(' + (-11 + 11 * salto + bocejo * 4) + ') scale(' + pulso + ')');
+    pose('sobrancelhas', 'translate(0 ' + (37 - 61 * salto) + ')');
+    pose('sono','translate(' + 9 * Math.sin(t * 4) + ' ' + (-43 * ease(t / 1.69)) + ')');
+    set('sono', 'opacity', 1 - ease((t - 1.4) / .22));
+    const piscar = 1 - .95 * Math.max(0, 1 - Math.abs(t - 1.29) * 6);
+    pose('suave', 'scale(1 ' + piscar + ')');
+    set('suave', 'opacity', 1 - acorda);
+    set('bocejo', 'opacity', 1 - acorda);
+    pose('acordado','scale(' + salto + ')');
+    pose('sorriso','translate(0 126) scale(' + salto + ') translate(0 -126)');
+    pose('festa','translate(360 585) rotate(' + (3.5 * Math.sin(8 * t) * repouso) + ') scale(' + salto + ') translate(-360 -585)');
+    pose('raios','translate(360 591) rotate(' + (ease((t - 1.46) / 2.9) * 32) + ')');
+    set('raios', 'opacity', .32 * acorda);
+    pose('caneca','translate(353 ' + (1042 + 11 * bocejo + 530 * ease((t - 1.73) / .65)) + ') rotate(' + 2.8 * bocejo + ')');
+    set('antes', 'opacity', 1 - ease((t - 1.52) / .12));
+    pose('virada','translate(360 119) scale(' + (1 - entra((t - 1.61) / .76)) + ') translate(-360 -119)');
+    pose('mensagem','translate(0 ' + 522 * entra((t - 2.11) / 1.14) + ')');
+    const oferta = entra((t - 2.33) / 1.06);
+    pose('pacote','translate(' + (159 - 327 * oferta) + ' 1039) rotate(' + (-8 - 32 * oferta + 1.54 * Math.sin(6.8 * t) * repouso) + ')');
+  };
+  window.mostrar(0);
+})();
+</script>
+</html>

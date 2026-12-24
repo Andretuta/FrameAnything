@@ -1,0 +1,121 @@
+FrameAnything  ·  Preview  ·  x64
+English  /  Português do Brasil abaixo
+
+Getting started
+  Use a personal computer with one trusted user. Other local programs can
+  reach the API. Keep the studio off shared machines, networks and tunnels.
+
+  Windows setup     Open FrameAnything from the Start menu.
+  Windows portable  Extract the whole ZIP, then open AdStudio.exe.
+  Linux package     Open FrameAnything in your applications menu.
+  Linux portable    Extract the whole archive and run AdStudio on a local
+                    drive with permission to write and execute files.
+
+On first launch, choose your language. Use Next to take the tour or Skip
+to go straight to chat. Visit Settings > Language and updates to replay it.
+Open Settings > Providers to sign in through the browser. Codex is included.
+Other providers may need their own apps and subscriptions. This build has
+no example accounts or API keys. Choose a model in chat.
+
+The studio runs on this computer in your default browser. Quit from
+Settings or the Windows tray. Closing a tab leaves the local server open.
+
+Updates and project data
+  Settings > Language and updates shows your version and release notes.
+  If this build includes a release key, open a signed .faupdate file.
+  With an online channel, you can also select Check for updates. Review
+  the changes, save your work and close other tabs before confirming.
+  Without a release key, you can check the version on GitHub Pages.
+  To install an update in that case, obtain a trusted full build.
+  Debian installations use the system package manager.
+
+  Windows setup     %LOCALAPPDATA%\AdStudio\dados
+  Linux package     $XDG_DATA_HOME/adstudio/dados or
+                    ~/.local/share/adstudio/dados
+  Portable          Dados next to app
+  Accounts          Stay on this computer. Linux media credentials need
+                    secret-tool and an active desktop secret service.
+
+An in-app update saves a verified copy of estudio.json in backups under
+the data folder. Keep the previous program folder (app.anterior) until
+you have checked the new version. Back up all project files before moving
+machines. Keep original media and downloaded exports. Imported files may
+be linked to your browser profile and local address. Chat history can
+contain private information. Do not share your data folder.
+
+Exporting and privacy
+  Local MP4 export requires compatible NVIDIA hardware, NVENC, CUDA,
+  drivers, free disk space and Chrome or Edge (Chromium on Linux is also
+  supported). The installer leaves drivers unchanged. Linux also needs a
+  graphical session with hardware acceleration. Initial screen protection
+  setup may take a few minutes.
+  Mark chat footage as Group or use it as the second screen in a split
+  shot. The editor can show the unmasked source. Check the exported MP4
+  before sharing. Review fast scrolling, names, avatars, audio and areas
+  outside the mask. Use full text coverage and an extra band as needed.
+
+Português do Brasil
+
+Como começar
+  Use um computador pessoal de uso exclusivo. Outros programas locais
+  podem acessar a API. Evite máquinas compartilhadas e não exponha a porta
+  do estúdio na rede ou por um túnel.
+
+  Windows instalado  Abra FrameAnything pelo menu Iniciar.
+  Windows portátil   Extraia todo o ZIP e abra AdStudio.exe.
+  Linux instalado    Abra FrameAnything no menu de aplicativos.
+  Linux portátil     Extraia todo o pacote e abra o executável AdStudio em
+                     disco local com permissão de escrita e execução.
+
+Na primeira abertura, escolha Português. Use Próximo para conhecer o
+estúdio ou Pular para ir direto ao chat. Em Configurações > Idioma e
+atualizações, você pode rever o tutorial. Em Configurações > Provedores,
+conecte sua conta pelo navegador. O Codex acompanha o aplicativo. Os
+demais provedores podem exigir programas e assinaturas próprios. Não há
+contas de exemplo nem chaves neste pacote. Escolha o modelo no chat.
+
+O programa usa o navegador padrão e um servidor local. Para encerrar,
+use Configurações ou o ícone junto ao relógio no Windows. Fechar a aba
+mantém o programa em execução.
+
+Atualizações e projetos
+  Confira a versão e as novidades em Configurações > Idioma e atualizações.
+  Se o pacote incluir a chave de verificação, abra um arquivo .faupdate
+  assinado. Com um canal online, use também Verificar atualizações.
+  Sem a chave, você pode consultar a versão no GitHub Pages. Para
+  atualizar nesse caso, obtenha uma versão completa de fonte confiável.
+  Revise as mudanças, salve o trabalho e feche as outras abas antes de
+  confirmar. No Debian, use o gerenciador de pacotes para atualizar o .deb.
+
+  Windows instalado  %LOCALAPPDATA%\AdStudio\dados
+  Linux instalado    $XDG_DATA_HOME/adstudio/dados ou
+                     ~/.local/share/adstudio/dados
+  Portátil           Dados ao lado de app
+  Contas             Ficam no computador. No Linux, o cofre de mídia exige
+                     secret-tool e um serviço de chaves na sessão gráfica.
+
+O atualizador salva uma cópia verificada de estudio.json na subpasta
+backups da pasta de dados. Mantenha app.anterior até conferir a versão
+nova. Faça cópia de todos os projetos antes de trocar de computador.
+Guarde as mídias originais e os MP4 baixados. O editor pode vincular os
+originais ao perfil do navegador e à porta local. O histórico pode conter
+informações pessoais. Não compartilhe a pasta de dados.
+
+Vídeo e privacidade
+  Para gravar MP4 use NVIDIA com NVENC, CUDA e driver compatível, espaço
+  livre em disco e Chrome ou Edge (Chromium também no Linux). O instalador
+  não troca drivers. No Linux, use uma sessão gráfica com aceleração ativa.
+  O primeiro preparo da proteção de tela pode levar alguns minutos.
+  Marque gravações de chat como Grupo ou como segunda tela de Dupla.
+  A prévia de edição pode mostrar a fonte original. A máscara protege a
+  exportação. Confira o MP4 antes de enviar. Revise rolagens rápidas,
+  nomes, avatares, vozes e dados fora da área protegida. Use Todo o texto
+  e a faixa adicional quando necessário.
+
+Licenses
+  See app/LICENSE.md for the original terms. Third-party notices are
+  in app/LICENCAS.md, app/licencas and app/runtime/licencas.
+
+Licenças
+  Consulte os termos originais em app/LICENSE.md. Os avisos de terceiros
+  estão em app/LICENCAS.md, app/licencas e app/runtime/licencas.

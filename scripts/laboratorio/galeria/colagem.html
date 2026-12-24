@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Voo · Colagem de papel</title>
+<style>
+  * { margin: 0; }
+  html, body { width: 100%; height: 100%; background: #163d47; overflow: hidden; }
+  main { position: relative; width: min(100vw, 177.77778vh); aspect-ratio: 16/9; margin: auto; top: 50%; transform: translateY(-50%); isolation: isolate; }
+  svg, canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  canvas { mix-blend-mode: overlay; pointer-events: none; }
+  .corte { stroke: #fff1ce; stroke-linejoin: bevel; stroke-width: 3; paint-order: stroke; }
+  .dobra { fill: none; stroke: #fff3d2; stroke-width: 1.6; opacity: .72; }
+  .texto { fill: #103a47; stroke: #fff3d5; stroke-width: 13; paint-order: stroke; stroke-linejoin: bevel; fill-rule: evenodd; }
+  .elevado { filter: url(#sombra); }
+  .fino { filter: url(#relevo); }
+</style>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="VOO. Um balão listrado em vermelho e marfim cruza um vale de montanhas de papel.">
+<defs>
+  <linearGradient id="ceu" x2=".22" y2="1">
+    <stop stop-color="#77babb"/><stop offset=".51" stop-color="#c1dac3"/><stop offset=".86" stop-color="#ffe1a9"/>
+  </linearGradient>
+  <linearGradient id="sol" x2=".1" y2="1">
+    <stop stop-color="#ffce42"/><stop offset=".66" stop-color="#ffab29"/><stop offset="1" stop-color="#f28431"/>
+  </linearGradient>
+  <linearGradient id="agua" x2=".1" y2="1">
+    <stop stop-color="#fff1c5"/><stop offset="1" stop-color="#8ad3cf"/>
+  </linearGradient>
+  <linearGradient id="luz">
+    <stop stop-color="#ec7235"/><stop offset=".18" stop-color="#fa4926"/>
+    <stop offset=".55" stop-color="#e4381d"/><stop offset="1" stop-color="#9d271d"/>
+  </linearGradient>
+  <linearGradient id="seda">
+    <stop stop-color="#873121" stop-opacity=".04"/><stop offset=".23" stop-color="#fff6ba" stop-opacity=".2"/>
+    <stop offset=".58" stop-color="#fff6ba" stop-opacity="0"/><stop offset=".98" stop-color="#761619" stop-opacity=".36"/>
+  </linearGradient>
+  <filter id="sombra" x="-30%" y="-30%" width="165%" height="170%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="9" stdDeviation="4" flood-color="#302018" flood-opacity=".36"/>
+  </filter>
+  <filter id="relevo" x="-30%" y="-30%" width="165%" height="170%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="2" dy="4" stdDeviation="1.65" flood-color="#302018" flood-opacity=".33"/>
+  </filter>
+  <pattern id="carta" width="88" height="88" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+    <path d="M0 88V0H88" stroke="#235a63" stroke-opacity=".38" stroke-width="1.4" fill="none"/>
+    <path d="M0 9V0H9M88 79V88H79M44 40V48M40 44H48" stroke="#235a63" stroke-opacity=".31" stroke-width="1.4" fill="none"/>
+  </pattern>
+  <pattern id="hachura" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+    <path d="M0 0V6" stroke="#1d3b44" stroke-width="2.5" opacity=".55"/>
+  </pattern>
+  <pattern id="fibra" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+    <path d="M0 0V5" stroke="#fff3ce" stroke-width="1.4" opacity=".54"/>
+  </pattern>
+  <pattern id="trama" width="10" height="8" patternUnits="userSpaceOnUse">
+    <rect width="10" height="8" fill="#c36b29"/>
+    <path d="M0 1H8M4 5H10M0 5H2" fill="none" stroke="#ffcd62" stroke-width="2.4"/>
+  </pattern>
+  <path id="nevoa" d="M-8 0L1 -9 43 -16Q53 -49 102 -43Q131 -97 193 -80Q223 -73 232 -44Q276 -56 299 -22L332 -17 359 -7 364 0 175 3Z"/>
+  <g id="nuvem" class="fino">
+    <use href="#nevoa" fill="#fff3d4" class="corte"/>
+    <path d="M43 -16Q64 -28 99 -22L102 -43Q54 -49 43 -16M170 -83Q214 -72 211 -33L232 -44Q224 -78 170 -83M-7 0L72 -8 165 -4 266 -14 364 0 175 3Z" fill="#e5d6ae"/>
+    <path d="M35 12H182M211 10H267M281 10H327M101 20H211" stroke="#fff2ce" stroke-width="2.5"/>
+  </g>
+  <g id="andorinha">
+    <path d="M-48 -19L-17 -10Q-30 -34 -28 -55L-15 -39 1 -27 9 -11Q18 -17 25 -13L37 -11 26 -7Q19 2 9 5L4 24 -12 50 -13 26 -18 9 -14 3 -54 12 -26 -3Z" fill="#103440" class="corte"/>
+    <path d="M-25 -48L-15 -39 1 -27 8 -11 3 -9 -6 -25ZM4 5L-11 9 -12 36Z" fill="#23616a"/>
+    <path d="M-21 -2L14 -6 4 0 -9 1Z" fill="#ffeabb"/><path d="M13 -7L23 -10 18 -4 10 -2Z" fill="#f05a29"/>
+  </g>
+  <path id="pinheiro" d="M0 -167L9 -132 6 -135 15 -116 10 -118 21 -98 10 -103 26 -77 15 -81 32 -56 17 -62 36 -35 21 -40 42 -13 5 -20 6 4 -5 4 -5 -17 -39 -9 -22 -33 -33 -29 -17 -57 -31 -48 -15 -76 -25 -71 -10 -100 -20 -94 -9 -119 -14 -114 -5 -139 -8 -137Z"/>
+  <g id="abeto">
+    <use href="#pinheiro" fill="#092e38" stroke="#8ab69f" stroke-width="2" paint-order="stroke"/>
+    <path d="M0 -162L-9 -109 -4 -114 -16 -86 -4 -95 -22 -62 -6 -73 -27 -43 -7 -51 -34 -15 -3 -31Z" fill="#17505a"/>
+    <path d="M0 -151L-3 -89 -2 -84 -2 -16" class="dobra" opacity=".5"/>
+  </g>
+  <path id="v" d="M0 1L64 -2 92 146 125 -1 184 3 129 224 58 221Z"/>
+  <path id="o" fill-rule="evenodd" d="M80 -1Q138 -4 156 40Q173 73 169 132Q168 193 132 215Q109 231 65 225Q-3 221 1 111Q-3 52 23 22Q43 -2 80 -1ZM84 46C62 46 60 66 60 119Q60 181 82 179Q110 181 110 111Q112 43 84 46Z"/>
+  <path id="o2" fill-rule="evenodd" d="M78 0Q123 -5 151 28Q174 54 171 118L167 165Q160 227 85 227Q42 227 19 201Q-2 173 0 117L4 65Q12 5 78 0ZM83 47Q60 45 60 100L61 147Q63 182 86 180Q111 177 110 118L109 77Q107 45 83 47Z"/>
+  <path id="casco" d="M0 -178C-109 -178 -183 -105 -183 -12C-184 67 -125 106 -82 146L-41 181 40 181 81 146C126 105 184 65 183 -12C182 -111 104 -178 0 -178Z"/>
+  <clipPath id="tecido"><use href="#casco"/></clipPath>
+  <path id="rota" pathLength="100" d="M-28 325C95 452 160 491 320 464S570 433 548 394C530 363 482 408 540 423C655 453 673 263 766 249"/>
+  <mask id="desenho" maskUnits="userSpaceOnUse" x="-40" y="190" width="840" height="350">
+    <use id="traco" href="#rota" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="100 100"/>
+  </mask>
+</defs>
+
+<rect width="1280" height="720" fill="url(#ceu)"/>
+<g id="mapa">
+  <rect x="-100" y="-100" width="1480" height="930" fill="url(#carta)"/>
+  <g id="curvas" fill="none" stroke="#1b6063" stroke-width="1.1" opacity=".22"/>
+  <g transform="translate(1198 79) rotate(12)" fill="#235b5f" opacity=".62">
+    <circle r="45" fill="none" stroke="#235b5f"/><circle r="39" fill="none" stroke="#235b5f" stroke-dasharray="1 3"/>
+    <path d="M0 -65L7 -7 45 0 7 7 0 65 -7 7 -45 0 -7 -7Z"/>
+    <path d="M0 -60V0L6 -6ZM0 60V0L-6 6ZM-40 0H0L-6 -6ZM40 0H0L6 6Z" fill="#fff0c9"/>
+  </g>
+</g>
+<g id="astro">
+  <g id="raios" stroke="#fff1cb" fill="none"/>
+  <circle r="164" stroke="#fff0ce" stroke-width="1.5" fill="none"/>
+  <circle r="153" fill="url(#sol)" stroke="#ffdf83" stroke-width="4" class="fino"/>
+  <path d="M-119 95Q-68 161 14 152Q108 145 146 47L60 125 -31 138Z" fill="#ef742d" opacity=".45"/>
+</g>
+<g id="norte"><use href="#nuvem"/></g>
+<g id="leste"><use href="#nuvem"/></g>
+<g id="oeste"><use href="#nuvem"/></g>
+<g id="longe">
+  <path class="corte fino" fill="#72a89d" d="M-100 318L37 364 146 447 216 452 292 497 410 441 442 449 499 432 553 450 642 375 702 418 758 399 871 454 1003 355 1064 391 1160 326 1370 383 1400 818H-100Z"/>
+  <path fill="#8fb9a1" d="M263 517L410 441 386 476 347 497ZM515 479L642 375 609 440 568 460ZM765 510L1003 355 912 463Z"/>
+  <path fill="#508f90" d="M642 375L702 418 728 467 685 434 656 430ZM410 441L442 449 482 480 453 479Z"/>
+  <path class="dobra" d="M511 496L610 439 642 375M410 441L386 476 344 498M885 473L941 423 1003 355"/>
+</g>
+<g id="serra" class="fino">
+  <path class="corte" fill="#216a76" d="M694 544L903 408 927 418 1014 346 1049 353 1144 249 1238 331 1270 321 1378 400V619H694Z"/>
+  <path fill="#469292" d="M738 523L903 408 867 460 967 407 1048 354 1144 249 1110 346 1053 392 1049 433 993 446 938 508Z"/>
+  <path fill="#164c60" d="M1144 249L1163 335 1195 399 1237 421 1238 331ZM1014 346L969 427 1032 383Z"/>
+  <path fill="url(#hachura)" d="M1144 249L1163 335 1222 439 1115 449 1110 346ZM1047 354L998 392 957 464Z"/>
+  <path fill="#fff2cf" d="M1048 354L1144 249 1238 331 1180 307 1194 338 1152 306 1142 332 1128 310 1090 344 1100 318ZM966 385L1014 346 1049 353 1019 364 999 357Z"/>
+  <path fill="#b2d1ba" d="M1144 249L1180 307 1194 338 1152 306 1142 332 1128 310Z"/>
+  <path class="dobra" d="M1144 249L1110 346 1053 392 1048 433 992 446 938 508M1270 321L1257 380 1204 431M903 408L866 460 813 483"/>
+</g>
+<use href="#rota" fill="none" stroke="#bb4b32" stroke-width="3.8" stroke-dasharray="1.1 .85" mask="url(#desenho)"/>
+
+<g id="vale">
+  <path d="M-100 474Q309 430 549 498L719 509 954 467 1400 458V820H-100Z" fill="#47898a" class="corte fino"/>
+  <path fill="url(#agua)" class="fino" d="M617 502Q1085 516 758 558C523 590 609 595 741 641Q860 680 511 816H182Q621 668 603 658C518 616 434 571 731 548Q984 523 617 502Z"/>
+  <path class="dobra" d="M581 717Q659 678 628 657M633 708Q708 670 669 648M666 611L613 593 622 587M719 556L780 548M666 562H703M595 592H648"/>
+  <path fill="#fff1c7" d="M532 685L679 677 625 685ZM601 697L538 701 502 699ZM598 615L652 611 662 615ZM740 531L827 529 809 532Z"/>
+</g>
+<g id="colinas" class="fino">
+  <path class="corte" fill="#dc8137" d="M-100 351L48 405 165 495 326 462 493 505 632 536 711 545 541 576 511 594 -100 615Z"/>
+  <path fill="#f6ad46" d="M165 495L326 462 411 495 546 533 632 536 711 545 566 553 345 516Z"/>
+  <path fill="url(#hachura)" d="M-74 349L48 405 165 495 326 462 219 512 -50 564Z"/>
+  <path class="dobra" d="M163 496L341 514 563 552 711 545"/>
+  <path fill="#d85b32" class="corte" d="M1360 328L1105 424 1026 413 930 471 817 507 902 532 867 553 760 593 920 629 1360 592Z"/>
+  <path fill="#f39a3e" d="M1360 328L1105 424 1026 413 930 471 817 507 913 510 1028 455 1102 445Z"/>
+  <path fill="url(#fibra)" d="M1360 328L1105 424 1026 413 930 471 817 507 1024 443 1100 435Z"/>
+</g>
+<g id="mata">
+  <path fill="#16646b" class="corte fino" d="M-120 390L120 474 237 522 350 541 442 568 511 598 561 634 386 725H-120ZM1380 344L1132 454 1042 498 960 511 881 558 725 592 641 611 704 630 858 650 1380 668Z"/>
+  <path fill="url(#hachura)" d="M640 612L900 566 984 528 1141 497 1270 433 1212 574 868 649ZM-90 405L232 536 348 570 560 634 303 659Z"/>
+  <g id="bosque" fill="#13535a"/>
+</g>
+<g id="titulo">
+  <g id="letraV" class="elevado">
+    <use href="#v" x="4" y="8" fill="#b83f26" stroke="#b83f26" stroke-width="11"/>
+    <use href="#v" class="texto"/>
+    <path fill="url(#fibra)" d="M0 1L63 0 45 57 58 221ZM92 146L124 -1 125 58 92 174Z"/>
+    <path class="dobra" d="M6 6L57 198M130 7L97 155"/>
+  </g>
+  <g id="letraO" class="elevado">
+    <use href="#o" x="4" y="8" fill="#b83f26" stroke="#b83f26" stroke-width="11"/>
+    <use href="#o" class="texto"/>
+    <path fill="url(#fibra)" d="M5 101Q4 11 72 3L48 63 8 159ZM90 224L113 167 163 118Q168 213 90 224Z"/>
+    <path class="dobra" d="M6 131Q-1 14 70 6M115 111Q118 178 90 184"/>
+  </g>
+  <g id="letraO2" class="elevado">
+    <use href="#o2" x="4" y="8" fill="#b83f26" stroke="#b83f26" stroke-width="11"/>
+    <use href="#o2" class="texto"/>
+    <path fill="url(#fibra)" d="M4 153L8 67Q13 10 79 4L49 45 6 166ZM87 224L140 152 167 139Q166 223 87 224Z"/>
+    <path class="dobra" d="M6 133L10 72Q15 13 70 7M114 117Q116 184 88 185"/>
+  </g>
+</g>
+<g id="bando" class="fino">
+  <use id="ave1" href="#andorinha"/><use id="ave2" href="#andorinha"/><use id="ave3" href="#andorinha"/>
+</g>
+<g id="balao" class="elevado">
+  <g id="festa" class="fino">
+    <path d="M35 159Q116 222 229 147" stroke="#143644" fill="none" stroke-width="2.4"/>
+    <path fill="#ee4627" d="M54 172L76 180 57 207ZM141 185L159 181 160 209ZM198 166L217 155 225 183Z"/>
+    <path fill="#fff1cf" d="M77 180L96 184 81 214ZM162 181L180 175 182 207Z"/>
+    <path fill="#ffc138" d="M98 185L119 186 106 217Z"/>
+    <path fill="#144251" d="M121 186L139 185 134 215ZM181 174L197 166 206 195Z"/>
+  </g>
+  <g id="cesto">
+    <path d="M-42 170L-24 225H23L41 170M-24 176L-14 226M24 176L14 226M-13 177V204L-6 222M13 177V204L6 222" stroke="#162f37" fill="none" stroke-width="3.2"/>
+    <path fill="#fdc147" d="M0 177L9 196 2 209 -8 194Z"/>
+    <path fill="#d34520" d="M0 180L5 194 -4 188Z"/>
+    <path fill="url(#trama)" stroke="#342c23" stroke-width="3" d="M-29 219H29L22 254H-22Z"/>
+    <path fill="#23333a" d="M-33 216H33V225H-33ZM-22 251H22V257H-22ZM15 224L12 252H19L23 224Z"/>
+    <path fill="#f6ca73" d="M-31 216H31V219H-31ZM-19 226H-14V249H-19Z"/>
+  </g>
+  <path fill="#183945" class="corte" d="M-25 -172L-17 -184 16 -184 24 -172Z"/>
+  <use href="#casco" fill="url(#luz)" stroke="#fff2ce" stroke-width="10" stroke-linejoin="bevel"/>
+  <g clip-path="url(#tecido)">
+    <path fill="#ffc04b" d="M-28 -176C-214 -130 -185 33 -131 99L-215 28 -165 -140ZM28 -176C214 -130 185 33 131 99L215 28 165 -140Z"/>
+    <path fill="#fff0c8" d="M-7 -178C-118 -168 -149 -47 -119 42Q-100 107 -33 181H-13C-74 78 -81 -117 -7 -178ZM7 -178C118 -168 149 -47 119 42Q100 107 33 181H13C74 78 81 -117 7 -178Z"/>
+    <path fill="#eac486" d="M-7 -178C-118 -168 -149 -47 -119 42Q-100 107 -33 181C-121 49 -143 -113 -7 -178ZM7 -178C81 -117 74 78 13 181C61 58 67 -112 7 -178Z"/>
+    <path fill="#a72920" d="M0 -178C54 -131 57 34 9 181H-1Z"/>
+    <path fill="#ff5b28" d="M0 -178C-54 -131 -57 34 -9 181H0Z"/>
+    <path d="M-2 -175C-79 -124 -66 82 -11 177M1 -175C97 -144 138 -8 99 77M-3 -177C-130 -153 -179 -55 -142 74" class="dobra" stroke-dasharray="6 5"/>
+    <path d="M-184 -39Q0 35 184 -39V18Q0 119 -184 18Z" fill="#ffc040" stroke="#8d281d" stroke-width="2"/>
+    <path d="M-184 -32Q0 43 184 -32V10Q0 110 -184 10Z" fill="#103e4b" stroke="#fff0c7" stroke-width="3.4"/>
+    <g id="losangos"/>
+    <path d="M-85 141Q0 173 85 141L54 188H-62Z" fill="#f9b433"/>
+    <path d="M-88 150Q0 181 88 150L50 187H-51Z" fill="#143e46"/>
+    <use href="#casco" fill="url(#seda)"/>
+    <path fill="url(#hachura)" d="M-1 -178C242 -100 103 125 34 185L145 175 211 0 162 -158Z" opacity=".53"/>
+    <path d="M-78 -153Q-141 -116 -152 -65M-149 55L-122 93M-38 82L-27 118" class="dobra" stroke-dasharray="9 4"/>
+    <path d="M-42 -178Q0 -153 42 -178" fill="#133f4a"/>
+  </g>
+</g>
+<g id="frente">
+  <path fill="#0b3a44" class="corte fino" d="M-90 472L91 519 229 574 364 603 432 644 547 667 396 752 -90 830ZM1380 409L1193 490 1072 564 977 573 881 622 786 644 697 716 609 749 1380 806Z"/>
+  <path fill="url(#fibra)" opacity=".49" d="M1380 421L1193 490 1072 564 977 573 881 622 786 644 697 716 851 642 983 604 1092 587Z"/>
+  <g id="arvores"/>
+  <path fill="#0a2935" d="M-96 527L73 597 259 650 404 721 434 799H-120ZM1380 548L1230 560 1147 611 1005 651 950 695 758 770 1380 814Z"/>
+</g>
+<g stroke="#fff2ce" stroke-width="1.4" fill="none" opacity=".85">
+  <path d="M17 34V17H1263V703H17V34Z"/>
+  <path stroke-width="3.5" d="M17 51V17H51M1229 17H1263V51M1263 669V703H1229M51 703H17V669"/>
+</g>
+</svg>
+<canvas id="papel" width="1280" height="720" aria-hidden="true"></canvas>
+</main>
+
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const add = (id, markup) => el(id).insertAdjacentHTML('beforeend', markup);
+  const pose = (id, transform) => el(id).setAttribute('transform', transform);
+  const rad = Math.PI / 180;
+  const { sin, cos } = Math;
+  let seed = 19520417;
+  function random() {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 4294967296;
+  }
+
+  // A mesma folha acompanha todos os quadros, sem ruído temporal.
+  const ctx = el('papel').getContext('2d');
+  const folha = ctx.createImageData(1280, 720);
+  for (let i = 0; i < folha.data.length; i += 4) {
+    const tom = (random() + random()) * 127.5;
+    folha.data[i] = folha.data[i + 1] = folha.data[i + 2] = tom;
+    folha.data[i + 3] = 59;
+  }
+  ctx.putImageData(folha, 0, 0);
+  for (let i = 0; i < 7400; i++) {
+    const x = random() * 1280, y = random() * 720, a = random() * Math.PI;
+    const tamanho = .6 + 7 * random() ** 4;
+    ctx.strokeStyle = random() < .51 ? '#fff9cd6b' : '#220f023b';
+    ctx.lineWidth = .35 + random() * .94;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(x + cos(a) * tamanho, y + sin(a) * tamanho);
+    ctx.stroke();
+  }
+  for (const [cx, cy, k] of [[-28, 156, .86], [535, -98, 1], [1250, 477, 1.1]]) {
+    for (let n = 0; n < 20; n++) {
+      let d = '';
+      for (let j = 0; j < 144; j++) {
+        const a = j * Math.PI / 72;
+        const r = k * (81 + 13 * n + 21 * sin(4 * a) + 12 * cos(7 * a) + 8 * sin(10 * a + .16 * n));
+        d += (j ? 'L' : 'M') + (cx + 1.22 * r * cos(a)).toFixed(1) + ' ' + (cy + r * sin(a)).toFixed(1);
+      }
+      add('curvas', '<path d="' + d + 'Z"/>');
+    }
+  }
+  for (let i = 0; i < 72; i++) {
+    add('raios', '<path d="M0 -171V-' + (i % 3 ? 180 : 202) + '" stroke-width="' + (i % 3 ? 1.6 : 3) + '" transform="rotate(' + i * 5 + ')"/>');
+  }
+  const bandas = [-181, -166, -138, -103, -63, -21, 21, 63, 103, 138, 166, 181];
+  const meio = x => 32.5 - 43.5 * (x / 184) ** 2;
+  for (let i = 1; i < bandas.length; i++) {
+    const a = bandas[i - 1] + 1, b = bandas[i] - 1, x = (a + b) / 2, y = meio(x);
+    const h = 23 - 7 * (x / 184) ** 2;
+    add('losangos', '<path d="M' + a + ' ' + meio(a) + 'L' + x + ' ' + (y - h) + ' ' + b + ' ' + meio(b) + ' ' + x + ' ' + (y + h) + 'Z" fill="#fff0c6"/><ellipse cx="' + x + '" cy="' + y + '" rx="' + (b - a) / 8 + '" ry="6.7" fill="#e44421"/>');
+  }
+  function arvore(grupo, forma, x, y, s) {
+    add(grupo, '<use href="#' + forma + '" transform="translate(' + x + ' ' + y + ') rotate(' + (random() * 8 - 4) + ') scale(' + s + ')"/>');
+  }
+  for (const [x1,y1,x2,y2] of [[-20,448,220,533],[220,533,461,591],[800,590,983,521],[983,521,1320,413]]) {
+    for (let x = x1; x < x2; x += 5 + 13 * random()) {
+      arvore('bosque', 'pinheiro', x, y1 + (y2 - y1) * (x - x1) / (x2 - x1), .09 + random() * .25);
+    }
+  }
+  for (const [x, y, s] of [[-24,620,1.08],[21,627,.88],[72,646,1.36],[119,657,.67],[161,686,1.02],[215,692,.57],[244,723,.74],[302,737,.47],[354,762,.49],[960,730,.52],[1013,700,.74],[1058,663,.49],[1114,660,.92],[1156,653,.66],[1214,644,1.41],[1268,645,1.05],[1325,634,1.7]]) {
+    arvore('arvores', 'abeto', x, y, s);
+  }
+
+  const clip = t => Math.max(0, Math.min(1, t));
+  const suave = t => clip(t) ** 2 * (3 - 2 * clip(t));
+  function pouso(t, inicio, duracao) {
+    const p = clip((t - inicio) / duracao);
+    return (1 - p) ** 3 * (1 - 2.8 * p);
+  }
+  function recorte(id, x, y, escala, rotacao, dobra = 0) {
+    const z = escala * 900 / (900 - 96 * sin(dobra * rad));
+    pose(id, 'translate(' + x + ' ' + y + ') rotate(' + rotacao + ') skewX(' + .13 * dobra + ') scale(' + z + ' ' + z * cos(dobra * rad) + ')');
+  }
+  function letra(id, x, y, a, dx, p) {
+    recorte(id, x + dx * p, y - 502 * p, 1 + .07 * p, a + dx * p / 6, 51 * p);
+  }
+
+  window.mostrar = function mostrar(segundos) {
+    const t = Math.min(149 / 30, Math.max(0, segundos));
+    const fim = suave(t / 4.4), abre = 1 - suave(t / 1.76);
+    const horizonte = 1 - suave(t / 3.7);
+    pose('mapa', 'translate(' + (10 * horizonte) + ' ' + (8 * horizonte) + ')');
+    const sol = pouso(t, -.1, 1.32);
+    recorte('astro', 1022 + 30 * sol, 225 + 122 * sol + 17 * horizonte, 1 - .28 * sol, -10 * horizonte, 32 * sol);
+    recorte('norte', 308 + 84 * horizonte, 104 - 30 * abre, .55, -1, 36 * abre);
+    recorte('leste', 1052 + 101 * horizonte, 248 - 20 * abre, .96, 1, 28 * abre);
+    recorte('oeste', -133 + 62 * horizonte, 161 + 32 * abre, 1.04, -1, 33 * abre);
+    pose('longe', 'translate(' + (-18 * horizonte) + ' ' + (28 * abre) + ')');
+    pose('serra', 'translate(' + (58 * horizonte) + ' ' + (76 * pouso(t, 0, 1.67)) + ')');
+    pose('vale', 'translate(0 ' + (22 * abre) + ')');
+    pose('colinas', 'translate(0 ' + (102 * pouso(t, .09, 1.8) + 18 * horizonte) + ')');
+    pose('mata', 'translate(0 ' + (73 * pouso(t, .29, 1.76) + 24 * horizonte) + ')');
+    pose('frente', 'translate(0 ' + (81 * pouso(t, .43, 1.84) + 42 * horizonte) + ')');
+    el('traco').setAttribute('stroke-dashoffset', 100 * (1 - suave((t - .35) / 2.53)));
+    letra('letraV', 79, 212, -7.6, -160, pouso(t, 0, .87));
+    letra('letraO', 290, 177, 2.2, -62, pouso(t, .12, .88));
+    letra('letraO2', 461, 161, -5.5, 74, pouso(t, .23, .89));
+    const viagem = suave((t - .63) / 3.61);
+    for (const [i,x,y,s] of [[1,583,102,.87],[2,670,72,.59],[3,626,157,.44]]) {
+      const v = suave((t - .57 - i * .16) / 3.27);
+      recorte('ave' + i, x - (1 - v) * (754 + i * 31), y - sin(v * Math.PI) * (41 + 4 * i) + (1 - v) * 56, s * (.68 + .32 * v), -8 - 12 * sin(v * 8 + i), 36 * sin(i + v * 15));
+    }
+    const voo = 1 - (1 - clip(t / 4.31)) ** 3;
+    const giro = -3.7 + 12 * abre + 3.2 * sin(t * 2.1) * (1 - fim);
+    recorte('balao', 852 - 78 * (1 - voo) + 12 * sin(t * 1.84) * (1 - fim), 225 + 131 * (1 - voo) + 16 * sin(t * 2.36) * (1 - fim), .82 + .13 * voo + .05 * viagem, giro, 18 * abre);
+    pose('cesto', 'rotate(' + (-giro * .79 + sin(6.7 * t - .68) * 6 * (1 - fim)) + ' 0 173)');
+    pose('festa', 'rotate(' + (sin(5.4 * t) * 3.8 * (1 - fim)) + ' 35 159)');
+  };
+  window.mostrar(0);
+})();
+</script>
+</html>

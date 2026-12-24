@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Tsss! · Limão em dobro</title>
+<style>
+  @font-face { font-family: Anton; src: url('/fontes/anton-latin-400-normal.woff2') }
+  @font-face { font-family: Arimo; src: url('/fontes/arimo-latin-700-normal.woff2'); font-weight: 700 }
+  html, body, svg { width: 720px; height: 1280px; overflow: hidden; display: block; margin: 0; background: #fd3677 }
+  text { font-family: Anton, sans-serif; font-weight: 400; text-anchor: middle; fill: #281040 }
+  .cartaz { fill: #fffadd; stroke: #281040; stroke-width: 13px; stroke-linejoin: round; paint-order: stroke }
+  .faixa { font-family: Arimo, sans-serif; font-weight: 700 }
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Tsss! Refrigerante de limão. Duas latas por oito reais, só no grupo.">
+  <defs>
+    <linearGradient id="metal">
+      <stop stop-color="#595066"/><stop offset=".055" stop-color="#e2dbe1"/><stop offset=".14" stop-color="#958d9d"/>
+      <stop offset=".24" stop-color="#fffef4"/><stop offset=".29" stop-color="#fefdf7"/><stop offset=".32" stop-color="#cdc5cf"/>
+      <stop offset=".6" stop-color="#9a969f"/><stop offset=".8" stop-color="#fffdf9"/><stop offset=".94" stop-color="#685d72"/>
+      <stop offset="1" stop-color="#c9c1d0"/>
+    </linearGradient>
+    <linearGradient id="reflexos">
+      <stop stop-color="#22063f" stop-opacity=".65"/><stop offset=".044" stop-color="#37144e" stop-opacity=".19"/>
+      <stop offset=".09" stop-color="#fff" stop-opacity=".19"/><stop offset=".18" stop-color="#fff" stop-opacity=".07"/>
+      <stop offset=".27" stop-color="#fff" stop-opacity=".47"/><stop offset=".35" stop-color="#fff" stop-opacity=".13"/>
+      <stop offset=".51" stop-color="#fff" stop-opacity="0"/><stop offset=".68" stop-color="#2d083b" stop-opacity=".05"/>
+      <stop offset=".84" stop-color="#2d083b" stop-opacity=".31"/><stop offset=".92" stop-color="#2d083b" stop-opacity=".46"/>
+      <stop offset=".981" stop-color="#fff8e8" stop-opacity=".43"/><stop offset="1" stop-color="#fff" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="ombro" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#342246" stop-opacity=".7"/><stop offset=".07" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset=".095" stop-color="#fff" stop-opacity="0"/><stop offset=".885" stop-color="#2d083b" stop-opacity="0"/>
+      <stop offset=".956" stop-color="#2d083b" stop-opacity=".21"/><stop offset=".976" stop-color="#2d083b" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="polpa" cx=".35" cy=".35" r=".78">
+      <stop stop-color="#f8ff8f"/><stop offset=".76" stop-color="#bbe92b"/><stop offset="1" stop-color="#83c61a"/>
+    </radialGradient>
+    <radialGradient id="gota" cx=".56" cy=".75" r=".75">
+      <stop stop-color="white" stop-opacity=".7"/><stop offset=".45" stop-color="white" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#2d103b" stop-opacity=".59"/>
+    </radialGradient>
+    <radialGradient id="sombra">
+      <stop stop-color="#191026" stop-opacity=".78"/><stop offset="1" stop-color="#191026" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pontos" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="8" cy="8" r="5.5" fill="#271139" opacity=".28"/>
+    </pattern>
+    <g id="gomo">
+      <path d="M10 -1L79 -25Q86 -27 87 -18Q91 0 86 20Q84 26 79 24L10 4Z" fill="url(#polpa)"/>
+      <path d="M18 0L75 -21M34 1L81 -6M27 4L79 10M47 9L77 19M61 -9L79 -13" fill="none" stroke="#faffb7" stroke-width="1.5"/>
+      <path d="M78 -18Q86 0 78 18" fill="none" stroke="white" stroke-width="3" stroke-dasharray="4 6" opacity=".65"/>
+    </g>
+    <g id="fatia">
+      <circle cy="7" r="107" fill="#42680b"/>
+      <circle r="106" fill="#64aa0c"/><circle r="103" fill="#87d106"/><circle r="97" fill="#fbffbc"/>
+      <use href="#gomo"/><use href="#gomo" transform="rotate(36)"/><use href="#gomo" transform="rotate(72)"/>
+      <use href="#gomo" transform="rotate(108)"/><use href="#gomo" transform="rotate(144)"/><use href="#gomo" transform="rotate(180)"/>
+      <use href="#gomo" transform="rotate(216)"/><use href="#gomo" transform="rotate(252)"/><use href="#gomo" transform="rotate(288)"/>
+      <use href="#gomo" transform="rotate(324)"/>
+      <path d="M22 -1Q47 -8 41 1Q39 5 22 -1ZM-31 20Q-57 41 -42 35Q-35 31 -31 20Z" fill="#fffde5"/>
+    </g>
+    <path id="corpo" d="M-124 -256Q-126 -242 -137 -228Q-144 -219 -144 -199V214Q-144 230 -126 249L-121 259Q-12 288 119 260L126 247Q144 229 144 215V-199Q144 -220 135 -229Q122 -243 124 -256Z"/>
+    <clipPath id="corte"><use href="#corpo"/></clipPath>
+    <g id="lata">
+      <path d="M-122 250V265Q-117 281 0 282Q118 281 122 265V250Z" fill="url(#metal)"/>
+      <use href="#corpo" fill="#d3fa1e"/>
+      <g clip-path="url(#corte)">
+        <path d="M-151 -243L121 -136L-109 -150L-91 -111L-158 -95ZM-158 108L-96 175L-145 163L-91 244L-154 238ZM150 -218L56 -65L149 -120ZM147 -131L82 17L146 -15ZM84 42L155 1V210L35 251L115 182Z" fill="#a0d208"/>
+        <path d="M-145 -222L35 -152L-109 -150L-91 -111L-158 -95ZM158 -35L64 112L155 52V203L54 241L122 152Z" fill="url(#pontos)"/>
+        <path d="M-151 -198L-58 -134L-117 -135L-95 -62L-151 -139ZM151 -197L64 -83L155 -139ZM-151 23L-67 121L-124 88L-100 180L-151 132ZM151 -41L93 74L152 20Z" fill="#f83d78"/>
+        <text transform="translate(5 -20) rotate(-83)" y="63" font-size="167" textLength="374" lengthAdjust="spacingAndGlyphs">TSSS!</text>
+        <use href="#fatia" transform="translate(83 113) rotate(-21) scale(.39)"/>
+        <path d="M-144 161Q-3 204 144 164V226Q-12 259 -144 224Z" fill="#281040"/>
+        <text x="1" y="226" font-size="38" class="faixa" style="fill:#f9ffb6" textLength="165" lengthAdjust="spacingAndGlyphs">LIMÃO</text>
+      </g>
+      <use href="#corpo" fill="url(#reflexos)"/>
+      <use href="#corpo" fill="url(#ombro)"/>
+      <path d="M-128 -261V-250C-125 -220 124 -220 128 -250V-261Z" fill="url(#metal)"/>
+      <ellipse cy="-261" rx="128" ry="20" fill="#dedce7" stroke="#fff" stroke-width="2"/>
+      <ellipse cy="-261" rx="120" ry="16" fill="#695f79"/>
+      <ellipse cy="-259" rx="115" ry="13" fill="url(#metal)"/>
+      <ellipse cx="-32" cy="-261" rx="36" ry="9" fill="#45384e"/>
+      <path d="M-4 -269Q74 -275 71 -262Q73 -250 -4 -255Q-16 -261 -4 -269ZM25 -266Q51 -269 53 -262Q50 -257 25 -260Z" fill="#fffdf7" fill-rule="evenodd"/>
+      <g id="orvalho"/>
+    </g>
+    <g id="rua">
+      <rect width="720" height="1280" fill="#ffad9a"/>
+      <circle cx="565" cy="421" r="196" fill="#fff0b0"/>
+      <path d="M0 147L195 320V718H0ZM720 200L573 318V714H720Z" fill="#f24170"/>
+      <path d="M0 202L172 337V718H0ZM720 254L597 347V711H720Z" fill="#9e2668"/>
+      <path d="M0 304L151 410V680H0ZM720 354L625 417V663H720Z" fill="url(#pontos)"/>
+      <path d="M0 443L162 508V559L0 505ZM0 522L162 571V625L0 590ZM720 468L607 508V591L720 560Z" fill="#f85d70"/>
+      <path d="M28 306V706M91 342V709M665 350V700" stroke="#631752" stroke-width="13"/>
+      <path d="M0 673L720 643V1280H0Z" fill="#52224e"/>
+      <path d="M0 724L720 747V1280H0Z" fill="#32153e"/>
+      <path d="M0 863L720 758V1280H0Z" fill="url(#pontos)"/>
+      <path d="M0 794L720 697V721L0 855ZM0 918L720 758V798L0 1029ZM0 1130L720 851V924L64 1280H0ZM306 1280L720 1002V1121L562 1280Z" fill="#f7b496"/>
+    </g>
+    <g id="chispas" fill="#fffce4">
+      <path d="M0 -57Q2 -4 42 0Q2 5 0 57Q-3 4 -42 0Q-2 -4 0 -57"/>
+    </g>
+  </defs>
+  <rect id="fundo" width="720" height="1280"/>
+  <g id="reticula">
+    <path d="M0 569L720 137V497L0 917ZM0 1065L720 594V1280H0Z" fill="url(#pontos)"/>
+    <path d="M0 680L146 767L0 321L265 567L295 226L414 525L640 270L576 626L720 494L637 772L720 830V1034L606 976L639 1211L492 1042L453 1280L344 1103L144 1280L187 1033L0 1148Z" fill="#e31b66"/>
+  </g>
+  <use href="#rua" id="cidade"/>
+  <g id="chamada">
+    <text class="cartaz" id="grito" x="360" y="281" font-size="252" textLength="633" lengthAdjust="spacingAndGlyphs">SEDE?</text>
+  </g>
+  <g id="oferta">
+    <text class="cartaz" x="178" y="176" font-size="155" textLength="282" lengthAdjust="spacingAndGlyphs">2 POR</text>
+    <text class="cartaz" x="178" y="360" font-size="196" textLength="277" lengthAdjust="spacingAndGlyphs" style="fill:#dcff33">R$</text>
+    <text class="cartaz" x="512" y="360" font-size="383" textLength="320" lengthAdjust="spacingAndGlyphs">8</text>
+  </g>
+  <ellipse id="chao" cx="360" cy="1071" rx="375" ry="70" fill="url(#sombra)"/>
+  <use href="#fatia" id="limaB"/>
+  <use href="#lata" id="lataB"/>
+  <use href="#lata" id="lataA"/>
+  <use href="#fatia" id="limaA"/>
+  <use href="#chispas" id="luzA"/>
+  <use href="#chispas" id="luzB"/>
+  <g id="adesivo">
+    <path d="M14 1112L701 1112L683 1147L705 1179L682 1205L704 1257H14L37 1222L20 1181L40 1149Z" fill="#281040"/>
+    <path d="M14 1098L701 1098L683 1133L705 1165L682 1191L704 1243H14L37 1208L20 1167L40 1135Z" fill="#ddff35"/>
+    <text x="360" y="1217" font-size="96" textLength="574" lengthAdjust="spacingAndGlyphs">SÓ NO GRUPO</text>
+  </g>
+</svg>
+<script>
+  const el = id => document.getElementById(id)
+  const attr = (id, chave, valor) => el(id).setAttribute(chave, valor)
+  const visivel = (id, ativo) => attr(id, 'visibility', ativo ? 'visible' : 'hidden')
+  const pose = (id, x, y, angulo, escala) => attr(id, 'transform',
+    'translate(' + x + ' ' + y + ') rotate(' + angulo + ') scale(' + escala + ')')
+
+  // Condensação impressa na própria lata. As gotas ficam no mesmo lugar em cada corte.
+  let semente = 3703
+  function sorteio() {
+    semente = (Math.imul(semente, 1664525) + 1013904223) >>> 0
+    return semente / 4294967296
+  }
+  for (let i = 0; i < 152; i++) {
+    const x = 266 * sorteio() - 133, y = 422 * sorteio() - 211
+    const r = .75 + 5.9 * sorteio() ** 4
+    const gota = document.createElementNS('http://www.w3.org/2000/svg', 'g')
+    gota.setAttribute('transform', 'translate(' + x + ' ' + y + ') scale(' + r + ')')
+    gota.setAttribute('opacity', Math.abs(x) < 66 ? .46 : .86)
+    gota.innerHTML = '<ellipse rx="1" ry="1.15" fill="url(#gota)"/><circle cx="-.34" cy="-.55" r=".28" fill="#fff"/>'
+    el('orvalho').append(gota)
+  }
+
+  // Cada linha ocupa uma batida de 120 BPM. Coordenadas da lata principal, da segunda e do limão.
+  const planos = [
+    [[378, 713, -12, 1.36], null, [115, 1018, -19, 1.32]],
+    [[318, 741, 14, 1.49], null, [587, 1028, 35, 1.5]],
+    [[336, 933, -19, 2.13], null, [656, 499, 32, 1.79]],
+    [[496, 888, 22, 1.94], null, [98, 661, 16, 2.38]],
+    [[220, 754, -15, 1.21], [498, 695, 11, 1.20], [562, 1061, 39, 1.46]],
+    [[463, 772, 14, 1.35], [222, 718, -13, 1.2], [133, 1069, 17, 1.27]],
+    [[214, 832, -13, 1.38], [506, 781, 10, 1.28], [598, 1111, -19, 1.48]],
+    [[493, 816, 12, 1.34], [212, 820, -11, 1.36], [106, 1055, 35, 1.5]],
+    [[224, 743, -12, 1.16], [490, 722, 12, 1.13], [99, 966, -16, 1.04]]
+  ]
+  window.mostrar = function (t) {
+    const f = Math.max(0, Math.min(135, t * 30))
+    const batida = Math.min(8, Math.floor(f / 15))
+    const p = (f - batida * 15) / 15
+    const recuo = (1 - p) ** 3
+    const lado = batida % 2 ? 1 : -1
+    const rua = batida < 2, fechar = batida === 8, preco = batida >= 6
+    const [primeira, segunda, limao] = planos[batida]
+    function posicionar(id, dados, sentido) {
+      const [x, y, giro, tamanho] = dados
+      pose(id, x + sentido * 19 * recuo, y + 27 * recuo, giro + sentido * 7 * recuo,
+        tamanho * (1 + .068 * recuo))
+    }
+    attr('fundo', 'fill', batida < 4 ? '#fc3974' : batida < 6 ? '#401257' :
+      batida === 6 ? '#ff975c' : batida === 7 ? '#ff5a87' : '#fe3779')
+    visivel('cidade', rua)
+    visivel('reticula', !rua)
+    visivel('chamada', !preco)
+    visivel('oferta', preco)
+    visivel('lataB', !!segunda)
+    visivel('limaB', batida >= 4)
+    visivel('adesivo', fechar)
+    attr('cidade', 'transform', batida === 1 ? 'translate(720 0) scale(-1 1)' : 'translate(0 0)')
+    el('grito').textContent = rua ? 'SEDE?' : batida < 4 ? 'LIMÃO' : 'DUAS!'
+    el('grito').style.fill = batida >= 4 ? '#dcff33' : '#fffadd'
+    attr('grito', 'y', !rua && batida < 4 ? 303 : 281)
+    attr('grito', 'font-size', !rua && batida < 4 ? 239 : 252)
+    attr('chamada', 'transform', 'translate(360 164) rotate(' + (lado * (2.7 + 1.2 * recuo)) +
+      ') scale(' + (1 + .026 * recuo) + ') translate(-360 -164)')
+    attr('oferta', 'transform', 'translate(360 195) scale(' + (1 - recuo * .11) + ') translate(-360 -195)')
+    attr('adesivo', 'transform', 'translate(0 ' + 195 * recuo + ') rotate(-2 360 1170)')
+    attr('chao', 'cy', preco && !fechar ? 1198 : batida < 4 ? 1121 : 1075)
+    posicionar('lataA', primeira, lado)
+    posicionar('lataB', segunda || [0,0,0,1], -lado)
+    posicionar('limaA', limao, -lado)
+    pose('limaB', fechar ? 632 : 361, fechar ? 842 : 633, 16 + 24 * recuo, fechar ? 1.21 : 2.58)
+    pose('luzA', lado === 1 ? 104 : 608, 446 + 45 * recuo, 12, .77 + .42 * recuo)
+    pose('luzB', lado === 1 ? 626 : 83, 727 + 27 * recuo, -12, .52 + .26 * recuo)
+  }
+  window.mostrar(0)
+</script>
+</html>

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Fotos prontas</title>
+<style>
+  @font-face{font-family:Sora;font-weight:100 800;src:url(/fontes/sora-latin-wght-normal.woff2) format("woff2")}
+  html,body{margin:0;width:720px;height:1280px;overflow:hidden}
+  body{background:radial-gradient(ellipse 86% 58% at 21% 31%,#df758c 0,#9b4272 34%,transparent 80%),
+    radial-gradient(ellipse 80% 65% at 84% 68%,#7a4bb9 0,#3e2049 51%,#160e2b 100%)}
+  canvas{display:block}
+</style>
+<body>
+<canvas width="720" height="1280" aria-label="Um celular gira e recebe dois avisos, Fotos prontas e Álbum salvo."></canvas>
+<script type="module">
+import * as T from '/three.module.js';
+const cena = new T.Scene();
+const camera = new T.PerspectiveCamera(32,9/16,10,6000);
+const renderer = new T.WebGLRenderer({
+  canvas:document.querySelector('canvas'), alpha:true, antialias:true, preserveDrawingBuffer:true
+});
+renderer.setSize(720,1280,false);
+const pi = Math.PI;
+function por(pai,obj,x,y,z) {
+  obj.position.set(x,y,z);
+  pai.add(obj);
+  return obj;
+}
+const grupo = (p,...v) => por(p,new T.Group(),...v);
+const solido = (p,g,m,...v) => por(p,new T.Mesh(g,m),...v);
+const metal = (color,metalness=.78,roughness=.23) => new T.MeshStandardMaterial({color,metalness,roughness});
+const liso = color => new T.MeshBasicMaterial({color});
+function forma(w,h,r) {
+  const x=w/2, y=h/2;
+  const f = new T.Shape();
+  f.moveTo(-x+r,-y);
+  f.lineTo(x-r,-y);
+  f.absarc(x-r,-y+r,r,-pi/2,0,false);
+  f.lineTo(x,y-r);
+  f.absarc(x-r,y-r,r,0,pi/2,false);
+  f.lineTo(-x+r,y);
+  f.absarc(-x+r,y-r,r,pi/2,pi,false);
+  f.lineTo(-x,-y+r);
+  f.absarc(-x+r,-y+r,r,pi,1.5*pi,false);
+  f.closePath();
+  return f;
+}
+function placa(p,w,h,r,d,b,m,x,y,z) {
+  return solido(p,new T.ExtrudeGeometry(forma(w-2*b,h-2*b,r-b),{
+    depth:d-2*b, bevelThickness:b, bevelSize:b, bevelSegments:4, curveSegments:13
+  }),m,x,y,z-d/2+b);
+}
+function face(p,w,h,r,m,...v) {
+  const g=new T.ShapeGeometry(forma(w,h,r),14);
+  const {position,uv}=g.attributes;
+  for (let i=0;i<position.count;i++) uv.setXY(i,.5+position.getX(i)/w,.5+position.getY(i)/h);
+  return solido(p,g,m,...v);
+}
+function disco(p,x,y,z,r,h,m) {
+  const d=solido(p,new T.CylinderGeometry(r,r,h,64),m,x,y,z);
+  d.rotation.x=pi/2;
+  return d;
+}
+function desenho(w,h,desenhar) {
+  const c=document.createElement('canvas');
+  c.width=w; c.height=h;
+  desenhar(c.getContext('2d'));
+  const t=new T.CanvasTexture(c);
+  t.colorSpace=T.SRGBColorSpace;
+  return t;
+}
+function faixa(ctx,x,y,w,h,r,cor) {
+  ctx.fillStyle=cor;
+  ctx.beginPath();
+  ctx.roundRect(x,y,w,h,r);
+  ctx.fill();
+}
+function tom(g,cores) {
+  cores.forEach(([p,c])=>g.addColorStop(p,c));
+  return g;
+}
+
+// Iluminação panorâmica sintética dos chanfros e lentes, sem mapas externos.
+const estudio=desenho(512,256,c=>{
+  c.fillStyle=tom(c.createLinearGradient(0,0,0,256),
+    [[0,'#fff3f2'],[.31,'#b1a0b7'],[.53,'#3e2842'],[.78,'#a094b5'],[1,'#20142a']]);
+  c.fillRect(0,0,512,256);
+  for(const [x,y,w,h,cor] of [[25,18,40,160,'#fff6ec'],[80,18,6,140,'#ffcbb9'],
+    [175,48,42,150,'#fff'],[340,8,15,185,'#ffe3f6'],[394,52,86,128,'#e8dbff']]) {
+    c.fillStyle=cor;
+    c.fillRect(x,y,w,h);
+  }
+});
+estudio.mapping=T.EquirectangularReflectionMapping;
+cena.environment=estudio;
+cena.environmentIntensity=1.15;
+por(cena,new T.DirectionalLight(0xffe7d6,1.55),-2,3,4);
+por(cena,new T.DirectionalLight(0xe5dcff,2.15),4,-1,-3);
+cena.add(new T.HemisphereLight(0xffecf2,0x724b93,.68));
+
+const prata=metal(0xe8ccd7), borda=metal(0x4d354c), grafite=metal(0x241b2c,.67,.20);
+const preto=liso(0x0c0a13), brilho=liso(0xfff4ee);
+const aparelho=grupo(cena,0,0,0);
+placa(aparelho,447,914,72,47,8.5,prata,0,0,0);
+placa(aparelho,447.8,914.8,72,7,1.6,borda,0,0,-8);
+placa(aparelho,440,906,70,11,4,grafite,0,0,21);
+face(aparelho,433,899,67,preto,0,0,27);
+for(const [s,y,h] of [[1,125,94],[-1,186,65],[-1,104,65]]) {
+  const botao=placa(aparelho,16,h,7,8,2,prata,s*224,y,1);
+  botao.rotation.y=s*pi/2;
+}
+const verso=grupo(aparelho,0,0,-23);
+verso.rotation.y=pi;
+placa(verso,437,904,68,8,3,metal(0xe1b5c5,.28,.53),0,0,0);
+placa(verso,383,213,57,20,7,prata,0,317,12);
+placa(verso,378,208,55,8,2,metal(0xb78198,.41,.37),0,317,21);
+for (const x of [-99,54]) {
+  disco(verso,x,317,31,73,19,borda);
+  disco(verso,x,317,42,72,7,prata);
+  disco(verso,x,317,46,66,5,grafite);
+  disco(verso,x,317,49,59,3,preto);
+  disco(verso,x,317,51,42,3,metal(0x443459,.58,.19));
+  disco(verso,x,317,53,33,3,metal(0x160d32,.52,.12));
+  disco(verso,x,317,55,22,2,preto);
+  disco(verso,x-9,328,57,7,1,liso(0x9882fa));
+  disco(verso,x-19,337,57,4,1,brilho);
+  disco(verso,x+13,306,57,6,1,liso(0x434397));
+}
+disco(verso,149,360,26,18,5,prata);
+disco(verso,149,360,29,14,2,brilho);
+disco(verso,149,305,27,6,5,grafite);
+for(let i=0;i<7;i++) {
+  const g=grupo(verso,0,-23,5);
+  g.rotation.z=i*2*pi/7;
+  placa(g,20,51,9,2,.6,prata,0,35,0).rotation.z=-.36;
+}
+const painel=face(aparelho,414,880,58,liso(0xffffff),0,0,27.6);
+disco(aparelho,0,401,28.5,11,1.1,preto);
+disco(aparelho,-2,403,29.5,4,1,metal(0x222255));
+
+function papel(c) {
+  c.scale(2,2);
+  c.fillStyle=tom(c.createLinearGradient(20,0,370,880),
+    [[0,'#251033'],[.32,'#521857'],[.66,'#ff6a73'],[1,'#ffce88']]);
+  c.fillRect(0,0,414,880);
+  for(const [x,y,a,cores] of [
+    [61,506,-.65,['#270f49','#952f68','#ff6265','#ffcf97']],
+    [299,595,.81,['#110a32','#60194f','#f04470','#ffb67c']],
+    [71,755,-.71,['#24104a','#88316a','#ff5372','#ffc995']],
+    [388,858,.33,['#190b36','#722361','#e34b8e','#ffca97']]
+  ]) {
+    c.save();
+    c.translate(x,y); c.rotate(a);
+    c.fillStyle=tom(c.createLinearGradient(0,180,0,-219),
+      [[0,cores[0]],[.53,cores[1]],[.87,cores[2]],[1,cores[3]]]);
+    c.beginPath(); c.ellipse(0,0,479,220,0,0,2*pi); c.fill();
+    c.restore();
+  }
+  c.fillStyle=tom(c.createLinearGradient(0,60,0,390),[[0,'#200e3470'],[.65,'#260b3266'],[1,'#200e3400']]);
+  c.fillRect(0,0,414,390);
+  c.fillStyle='#fff6f4';
+  c.textAlign='center';
+  c.font='700 111px Sora';
+  c.fillText('18:42',207,225,360);
+  c.font='600 22px Sora';
+  c.fillText('Sexta-feira',207,111);
+  for(let i=0;i<4;i++) faixa(c,316+i*5,37-i*3,3,4+i*3,1,'#fff');
+  faixa(c,344,28,29,13,4,'white');
+  faixa(c,347,30,23,9,2,'#3b1642');
+  faixa(c,348,31,18,7,1,'white');
+  faixa(c,146,856,122,5,3,'#fffbf7');
+  c.fillStyle=tom(c.createLinearGradient(0,0,409,880),
+    [[0,'#ffffff1f'],[.26,'#ffffff00'],[.69,'#ffffff00'],[1,'#edc2ff22']]);
+  c.fillRect(0,0,414,880);
+}
+
+function aviso(c,i) {
+  c.scale(2,2);
+  c.fillStyle=tom(c.createLinearGradient(0,0,480,190),i
+    ? [[0,'#ffe1d2'],[.5,'#fff0df'],[1,'#ffd3d3']]
+    : [[0,'#fff'],[.5,'#fffbff'],[1,'#f3e5ff']]);
+  c.fillRect(0,0,516,150);
+  const cor=i?'#c6384d':'#5d37c5';
+  faixa(c,23,26,98,98,29,cor);
+  c.save();
+  c.translate(72,75);
+  if (i===0) {
+    for (let j=0;j<6;j++) {
+      c.rotate(pi/3);
+      faixa(c,-8,-33,16,23,8,'white');
+    }
+    faixa(c,-6,-6,12,12,6,'#ffca85');
+  } else {
+    c.fillStyle='white';
+    c.beginPath(); c.moveTo(-18,19);
+    c.bezierCurveTo(-40,19,-39,-9,-22,-10);
+    c.bezierCurveTo(-17,-33,14,-33,19,-11);
+    c.bezierCurveTo(40,-10,40,19,18,19); c.fill();
+    c.strokeStyle=cor; c.lineCap='round'; c.lineJoin='round'; c.lineWidth=5;
+    c.beginPath(); c.moveTo(-11,0); c.lineTo(-4,7); c.lineTo(11,-8); c.stroke();
+  }
+  c.restore();
+  c.fillStyle=cor; c.font='800 23px Sora';
+  c.fillText(i?'NUVEM':'GALERIA',142,54);
+  c.fillStyle='#23162f'; c.font='800 49px Sora';
+  c.fillText(i?'Álbum salvo':'Fotos prontas',140,111,352);
+}
+const cartoes = [0,1].map(i=>{
+  const g=grupo(cena,0,0,0);
+  placa(g,516,150,37,11,3,metal(i?0xfdb9a3:0xe3cafa,.35,.40),0,0,0);
+  const superficie=face(g,513,147,35,liso(0xffffff),0,0,6.5);
+  const sombra=face(g,510,150,38,new T.MeshBasicMaterial({
+    color:0x230c33,opacity:.21,transparent:true,depthWrite:false
+  }),5,-11,-11);
+  return {g,superficie,sombra};
+});
+const carregado = Promise.all([600,700,800].map(p=>document.fonts.load(p+' 48px Sora')))
+  .then(()=>{
+    painel.material.map=desenho(828,1760,papel);
+    painel.material.needsUpdate=true;
+    cartoes.forEach(({superficie},i)=>{
+      superficie.material.map=desenho(1032,300,c=>aviso(c,i));
+      superficie.material.needsUpdate=true;
+    });
+  });
+
+function curva(a,b,t) {
+  const p=T.MathUtils.clamp((t-a)/(b-a),0,1);
+  return p*p*p*(10-15*p+6*p*p);
+}
+window.mostrar = async function mostrar(tempo) {
+  await carregado;
+  const t=Math.min(4.3,tempo);
+  const girar=curva(.04,1.77,t);
+  const pousar=curva(1.45,4.27,t);
+  camera.position.z=2020+255*curva(0,1.92,t)-105*pousar;
+  aparelho.rotation.order='ZXY';
+  aparelho.rotation.set(.14-.27*girar+.13*pousar,pi+.24-(pi+.59)*girar+.18*pousar,
+    .12-.30*girar+.047*pousar);
+  aparelho.position.y=12*Math.sin(pi*curva(0,4.22,t));
+  cartoes.forEach(({g,sombra},i)=>{
+    const inicio=i===0?1.48:2.56;
+    const entrada=curva(inicio,inicio+.61,t);
+    const pulso=Math.sin(pi*curva(inicio+.25,inicio+.84,t));
+    const subir=curva(2.48,3.2,t);
+    const lado=i===0?-1:1;
+    g.visible=entrada>0;
+    g.position.set(lado*(34+8*(1-entrada)),(i===0?-26+51*subir:-161)-66*(1-entrada)+8*pulso,
+      79+entrada*60+17*pulso);
+    g.scale.setScalar(entrada*(1+.032*pulso));
+    g.rotation.set(.23*(1-entrada),-.095*lado-.17*(1-entrada),-.064+.025*i+.048*(1-entrada));
+    sombra.material.opacity=.22*entrada;
+  });
+  renderer.render(cena,camera);
+};
+</script>
+</body>
+</html>

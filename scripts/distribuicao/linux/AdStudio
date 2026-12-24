@@ -1,0 +1,19 @@
+#!/bin/sh
+# Iniciador do aplicativo de mesa. Funciona também em caminhos com espaços.
+set -eu
+umask 077
+unset NODE_OPTIONS NODE_PATH NODE_EXTRA_CA_CERTS ELECTRON_RUN_AS_NODE VITE_SO_NOVA
+unset ESTUDIO_DADOS ESTUDIO_VIDEO_PROJETO ESTUDIO_VIDEO_ESTILOS ESTUDIO_VIDEO_TEMP ESTUDIO_VIDEO_EVENTOS ESTUDIO_VIDEO_OFERTAS ESTUDIO_VIDEO_CORTES ESTUDIO_VIDEO_AMOSTRAS ESTUDIO_NAVEGADOR
+unset FRAMEANYTHING_RELEASE_PASSWORD
+cd -P -- "$(dirname -- "$0")/app"
+if [ -f ../instalado.txt ]; then
+    modo=--instalado
+    porta=31722
+else
+    modo=--portatil
+    porta=31723
+fi
+if [ "${1-}" = "--validar" ]; then
+    exec ./runtime/bin/node verificar.mjs .
+fi
+exec ./runtime/bin/node server.js --prod --host 127.0.0.1 --port "$porta" "$modo"

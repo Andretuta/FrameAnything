@@ -1,0 +1,13 @@
+/* Sem o reset global do Tailwind. A bancada preserva seus controles nativos. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./**/*.tsx";
+@theme inline {
+  --color-foreground: var(--st-text);
+  --color-background: var(--st-bg);
+  --color-muted-foreground: var(--st-muted);
+  --color-border: var(--st-border);
+  --color-primary: var(--st-accent);
+  --color-primary-foreground: var(--st-accent-ink);
+}

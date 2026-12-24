@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Estúdio · Cor do tênis</title>
+<style>
+  @font-face { font-family: Sora; font-weight: 100 800; src: url('/fontes/sora-latin-wght-normal.woff2') }
+  html, body, svg { display: block; width: 720px; height: 1280px; margin: 0; overflow: hidden }
+  text { font: 650 38px Sora, sans-serif; fill: #191c25; letter-spacing: -1.5px }
+  .linha { fill: none; stroke: #191c25; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round }
+  .ponto { fill: none; stroke: white; stroke-width: 2; stroke-dasharray: 5 4; opacity: .7 }
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="No editor de tênis, uma busca por azul e um clique na amostra mudam a cor do calçado de laranja para azul elétrico.">
+  <defs>
+    <linearGradient id="fundo" x2="0" y2="1">
+      <stop stop-color="#f9f9f7"/><stop offset="1" stop-color="#d8dbdf"/>
+    </linearGradient>
+    <radialGradient id="sombra">
+      <stop stop-color="#101833" stop-opacity=".45"/><stop offset="1" stop-color="#101833" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tecido" x1=".3" y1="0" x2=".45" y2="1">
+      <stop stop-color="#fff" stop-opacity=".58"/><stop offset=".39" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset=".75" stop-color="#170c42" stop-opacity=".06"/><stop offset="1" stop-color="#180d37" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="sola" x1="0" x2=".03" y2="1">
+      <stop stop-color="#fff"/><stop offset=".64" stop-color="#f6f3e9"/><stop offset="1" stop-color="#adaea9"/>
+    </linearGradient>
+    <pattern id="trama" width="9" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-27)">
+      <ellipse cx="3" cy="3" rx="2.4" ry="1.5" fill="#060827" opacity=".29"/>
+      <path d="M1 5h4" stroke="white" opacity=".45"/>
+    </pattern>
+    <pattern id="friso" width="8" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+      <path d="M1 0v10" stroke="#20232c" stroke-width="3" opacity=".2"/>
+    </pattern>
+    <g id="laco">
+      <circle r="12" fill="#0f1231" opacity=".45"/>
+      <circle r="10" fill="#dedfd9"/><circle r="7" fill="#292833"/>
+      <path d="M0 0q-22 -36 -61 -35" fill="none" stroke="#171837" stroke-opacity=".5" stroke-width="16" stroke-linecap="round"/>
+      <path d="M1 -3q-22 -36 -61 -35" fill="none" stroke="#fffdf3" stroke-width="12" stroke-linecap="round"/>
+      <path d="M1 -1q-22 -36 -61 -35" fill="none" stroke="#cecdcb" stroke-width="3" stroke-dasharray="1 3"/>
+    </g>
+    <path id="cabedal" d="M53 302C68 264 162 270 232 225L329 137L349 61Q353 45 372 54Q425 71 451 138Q481 173 529 146C565 129 557 87 602 88Q628 92 629 138L662 273L663 326L69 351Z"/>
+    <g id="calcado">
+      <!-- Vista lateral. O couro recebe a cor do seletor e os materiais mantêm a mesma luz. -->
+      <path d="M572 142Q549 88 582 45L604 57L600 138Z" fill="#171926"/>
+      <path d="M575 92L589 60" stroke="#fff" stroke-width="5"/>
+      <use href="#cabedal" fill="currentColor"/>
+      <use href="#cabedal" fill="url(#tecido)"/>
+      <use href="#cabedal" fill="url(#trama)"/>
+      <path d="M348 103L356 65Q367 43 399 80L432 132L385 126Z" fill="#191b26"/>
+      <path d="M369 70L402 101M365 81L391 106" stroke="#ecefe9" stroke-width="6"/>
+      <path d="M417 113C478 182 534 182 566 112Q587 70 616 100C596 91 586 137 547 162Q476 211 417 113Z" fill="#171822"/>
+      <path d="M540 192Q596 154 602 112Q625 95 631 147L658 249L595 260Z" fill="currentColor"/>
+      <path d="M548 195Q613 149 607 109M555 203Q617 159 615 115" class="ponto"/>
+      <path d="M494 291L520 222Q578 232 648 191L664 286L620 300Z" fill="#111530"/>
+      <path d="M507 292L525 238Q589 246 652 211L662 258L620 299Z" fill="currentColor"/>
+      <path d="M531 246Q585 255 651 220" class="ponto"/>
+      <path d="M254 310L217 227L325 117Q345 97 385 119L454 172L400 201L321 285Z" fill="currentColor"/>
+      <path d="M228 229L329 126Q347 109 371 122L417 155L302 260L311 295" class="ponto"/>
+      <path d="M224 223L346 103" stroke="#1a2141" stroke-opacity=".36" stroke-width="11"/>
+      <use href="#laco" x="291" y="248"/><use href="#laco" x="317" y="224"/>
+      <use href="#laco" x="343" y="200"/><use href="#laco" x="369" y="176"/><use href="#laco" x="395" y="152"/>
+      <path d="M57 298Q131 275 182 265L214 281L262 316L59 330Z" fill="currentColor"/>
+      <path d="M68 301Q131 285 181 274L232 304" class="ponto"/>
+      <path d="M170 261L184 296M182 255L196 292" stroke="#fff" stroke-opacity=".75" stroke-width="5"/>
+      <!-- Recorte em forma de onda e costura dupla. -->
+      <path d="M287 304L398 208Q451 165 470 210L479 238L552 174L525 233L474 281Q451 301 442 271L431 234L355 302Z" fill="#0a1038" opacity=".25" transform="translate(0 6)"/>
+      <path d="M287 304L398 208Q451 165 470 210L479 238L552 174L525 233L474 281Q451 301 442 271L431 234L355 302Z" fill="#fffdf4"/>
+      <path d="M297 304L403 213Q447 175 464 212L476 250L527 203" fill="none" stroke="#bcbdb9" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M44 313Q42 357 94 385Q159 415 276 407L352 400L382 392L426 394L491 398L615 394Q672 392 675 342L666 311Z" fill="#141623"/>
+      <path d="M88 381L95 362M118 392L125 368M155 400L162 377M194 405L201 383M235 407L242 383M276 405L284 382M315 401L323 378M479 396L485 373M523 396L529 372M569 396L575 372M612 394L618 369" stroke="#dce0da" stroke-width="4"/>
+      <path d="M45 300Q124 319 246 302C354 287 447 304 535 285L656 260Q678 260 674 304L669 351Q643 379 587 378L469 379L407 370L286 382Q133 401 69 353Q38 331 45 300Z" fill="url(#sola)"/>
+      <path d="M47 310C177 344 250 307 351 311S553 299 666 274" fill="none" stroke="#b1b3ae" stroke-width="3"/>
+      <path d="M403 326Q476 340 536 323L663 291L658 337Q619 362 505 358Z" fill="#d2d2cb"/>
+      <path d="M458 336L528 333L642 306L636 330L568 349H512Z" fill="currentColor"/>
+      <path d="M481 338L555 331L635 313L624 322L561 338Z" fill="#fff" opacity=".48"/>
+      <path d="M55 323C103 345 183 335 247 328L235 376Q89 377 55 323Z" fill="url(#friso)"/>
+      <path d="M247 372L272 321M279 368L305 318M311 363L337 319M342 360L368 321" stroke="#c7c7c1" stroke-width="5"/>
+    </g>
+    <clipPath id="pintura"><circle id="onda" cx="400" cy="306" r="0"/></clipPath>
+    <filter id="flutuar" x="-.4" y="-.4" width="2" height="2">
+      <feDropShadow dx="1" dy="6" stdDeviation="6" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="720" height="1280" fill="url(#fundo)"/>
+  <rect width="720" height="1280" fill="#aed2ff" id="ambiente" opacity="0"/>
+  <g transform="translate(42 49)">
+    <path d="M0 33L16 0H29L13 33ZM20 33L36 0H49L33 33Z" fill="#191c25"/>
+    <text x="63" y="33" style="font-weight:800">Estúdio</text>
+    <path d="M504 1L488 16L504 31M489 16H515Q536 16 536 36" class="linha"/>
+    <path d="M616 1L632 16L616 31M631 16H605Q584 16 584 36" class="linha" opacity=".35"/>
+  </g>
+  <text x="36" y="238" style="font-size:126px;font-weight:800;letter-spacing:-8px">Tênis 01</text>
+  <ellipse id="apoio" cx="361" cy="748" rx="318" ry="40" fill="url(#sombra)"/>
+  <g id="produto">
+    <use href="#calcado" color="#ff591f"/>
+    <use href="#calcado" clip-path="url(#pintura)" color="#1648f9"/>
+  </g>
+  <g id="painel">
+    <rect width="720" height="585" y="815" rx="61" fill="#fff"/>
+    <rect x="312" width="96" y="836" height="9" rx="5" fill="#d6d8df"/>
+    <text x="45" y="921" style="font-weight:800;font-size:48px">Cor</text>
+    <text x="675" y="920" id="nome" text-anchor="end">Laranja</text>
+    <rect x="43" y="959" width="634" height="98" rx="24" fill="#f1f3f6" stroke-width="4" id="campo"/>
+    <g class="linha">
+      <circle cx="92" cy="1004" r="16"/><path d="M105 1017L119 1031"/>
+    </g>
+    <text id="busca" x="146" y="1022">Buscar cor</text>
+    <path id="barra" d="M0 984v49" stroke-width="4" stroke="#1747fc"/>
+    <g id="amostras"></g>
+    <g id="selecao">
+      <circle r="58" fill="none" stroke="#161925" stroke-width="5"/>
+      <path d="M-18 -1L-5 13L21 -14" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    </g>
+  </g>
+  <circle id="toque" fill="none" stroke="#194afd" stroke-width="7"/>
+  <g id="mouse" filter="url(#flutuar)">
+    <path d="M0 0L8 83L30 63L50 98L71 86L52 53L82 48Z" stroke="white" stroke-width="6" stroke-linejoin="round" fill="#161925"/>
+  </g>
+</svg>
+<script>
+  const el = id => document.getElementById(id)
+  const mover = (id, valor) => el(id).setAttribute('transform', valor)
+  const fase = (f, a, b) => Math.max(0, Math.min(1, (f - a) / (b - a)))
+  const curva = x => x * x * (3 - 2 * x)
+  const cores = ['#ff591f','#e62976','#fac427','#4ca582','#252735']
+  const azuis = ['#b8dbf7','#5b9dff','#1648f9','#4736c8','#101f5f']
+  const opcoes = cores.map((cor, i) => {
+    const circulo = document.createElementNS('http://www.w3.org/2000/svg', 'circle')
+    circulo.setAttribute('r', 47)
+    el('amostras').append(circulo)
+    return circulo
+  })
+
+  window.mostrar = function (t) {
+    const f = Math.min(150, Math.max(0, t * 30))
+    const indice = Math.floor(4 * fase(f, 18, 42))
+    const pesquisa = 'Azul'.slice(0, indice)
+    const focado = f >= 13 && f < 48
+    const escolhido = f >= 67
+    const pintar = curva(fase(f, 67, 81))
+    const aproximar = curva(fase(f, 75, 108))
+    const entrada = 1 - curva(fase(f, 0, 34))
+    const assento = 1 - curva(fase(f, 108, 135))
+    const giro = -9 - 5 * entrada + 4 * aproximar - 2 * Math.sin(Math.PI * pintar)
+    const escala = 1 - .09 * entrada + .073 * aproximar
+    el('ambiente').setAttribute('opacity', .52 * pintar)
+    el('onda').setAttribute('r', 530 * pintar)
+    mover('produto', 'translate(360 ' + (507 + 45 * entrada - 14 * aproximar - 10 * assento) +
+      ') rotate(' + giro + ') scale(' + escala + ') translate(-360 -218)')
+    el('apoio').setAttribute('rx', 305 + 32 * aproximar)
+    el('nome').textContent = escolhido ? 'Azul elétrico' : 'Laranja'
+    el('busca').textContent = pesquisa || (focado ? '' : 'Buscar cor')
+    el('busca').style.fill = pesquisa ? '#191c25' : '#707583'
+    el('campo').setAttribute('stroke', focado ? '#2856fa' : 'none')
+    mover('barra', 'translate(' + [146,174,193,216,226][indice] + ' 0)')
+    el('barra').setAttribute('opacity', focado ? 1 : 0)
+    opcoes.forEach((item, i) => {
+      const virar = curva(fase(f, 28 + i * 2, 40 + i * 2))
+      item.setAttribute('fill', virar < .5 ? cores[i] : azuis[i])
+      item.setAttribute('transform', 'translate(' + (102 + 129 * i) + ' 1161) scale(' +
+        (1 - .82 * Math.sin(Math.PI * virar)) + ')')
+    })
+    mover('selecao', 'translate(' + (escolhido ? 360 : 102) + ' 1161)')
+    el('selecao').setAttribute('opacity', f < 31 || escolhido ? 1 : 0)
+    const a = curva(fase(f, 0, 13)), b = curva(fase(f, 41, 67)), sair = curva(fase(f, 76, 95))
+    const x = 634 - 358 * a + 101 * b + 232 * sair
+    const y = 818 + 194 * a + 162 * b - 27 * Math.sin(Math.PI * b) + 186 * sair
+    const pressionar = Math.max(0, 1 - Math.min(Math.abs(f - 13), Math.abs(f - 67)) / 4)
+    mover('mouse', 'translate(' + x + ' ' + y + ') scale(' + (.89 - .19 * pressionar) + ')')
+    const clique = fase(f, escolhido ? 67 : 13, escolhido ? 80 : 26)
+    mover('toque', escolhido ? 'translate(360 1161)' : 'translate(276 1012)')
+    el('toque').setAttribute('r', (escolhido ? 42 : 4) + 66 * clique)
+    el('toque').setAttribute('opacity', Math.sin(Math.PI * clique) * .72)
+  }
+  window.mostrar(0)
+</script>
+</html>

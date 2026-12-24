@@ -1,0 +1,60 @@
+# dados e chaves de quem usa o programa: nunca vão para o repositório
+# (com a barra na frente vale só para a raiz: interface/src/telas/vozes e .../projetos são código e entram)
+/config.json
+/projetos/
+/cache/
+/vozes/
+/biblioteca_audio/
+/runtime/
+/.venv/
+/pessoal/
+/public/assets/aistudio/
+/Logs/
+/RELATORIO_DO_PC.txt
+/oraculo_dados/
+/reinado_dados/
+/biblioteca/
+/conversas/
+/memoria_canal/
+motion_pacotes/*/_teste/
+motion_pacotes/*/variacoes_uso.json
+__pycache__/
+*.pyc
+node_modules/
+# GSAP: componente separado, com licença própria. Ver licencas/GSAP.md
+motion_pacotes/_vendor/*.min.js
+# chaves e registros que alguém pode criar na pasta: nunca vão num envio (o .env.production da interface não tem segredo)
+.env
+.env.*
+!interface/.env.production
+*.log
+Senha*
+/dados/
+/.claude/
+/dist/
+# Dependências conferidas pelo empacotador. Não publicar cópias locais.
+/recursos/protecao/runtime/
+/recursos/protecao/modelos/
+/recursos/protecao/nativo/
+/nativo/target/
+/release/
+# Local film renders, onboarding media and legacy bundles
+/.scratch/
+/showcase/.work/
+/pandora/web/vitrine/
+/pandora/web/nova/
+/docs/readme/
+/showcase/*.partial.*
+/showcase/*.wav
+/showcase/*.mov
+*.pfx
+*.pem
+*.key
+*.p12
+*.faupdate
+**/release.private.pem
+/update-channel.json
+/.superpowers/
+/.playwright/
+/test-results/
+/playwright-report/

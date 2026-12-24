@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cut by Cut"
+  short_description: "Crie filmes de produto com uma demo forte e som preciso"
+  default_prompt: "Use $edit-by-handoff para criar um lançamento como o do FrameAnything. Faça o exemplo em tela cheia, estude os cortes com som e entregue o filme editável."

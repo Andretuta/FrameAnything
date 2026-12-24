@@ -1,0 +1,30 @@
+{
+  "hyperframes": {
+    "nome": "HyperFrames",
+    "versao": "0.10.58",
+    "reserva": 450000000,
+    "win32": {
+      "bytes": 34843187,
+      "arvore": "ae326d205fe13e4f14504c72e9627091dcc71f2fe047f5fca93829649d9e2c61"
+    },
+    "linux": {
+      "bytes": 34593709,
+      "arvore": "19ef45aba99f7fb82ea0b367015527b9b36f4bd2bcbf0c5ca2b106e19cbbaa95"
+    }
+  },
+  "raea": {
+    "nome": "RAEA",
+    "versao": "0.2.0",
+    "reserva": 1800000000,
+    "win32": {
+      "bytes": 371463074,
+      "sha256": "e7f038a32f76c66bd3f396d70181e7ac7c9e5edb8db9638b5c69940b43555286",
+      "arvore": "c57eb1981d8653bdcc5098d361cf9f5dfeeec2b034b7e0039b9e208cc1a5e108"
+    },
+    "linux": {
+      "bytes": 362623619,
+      "sha256": "276fb2038eb6878d42549f0c2d14052ba86fc6fb2ae676980c6d87e545e99bc4",
+      "arvore": "13f56cc1cc94faef1b351de4c64c36501cd56c53d5414fd6e88489bf3641afa3"
+    }
+  }
+}

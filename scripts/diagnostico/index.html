@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diagnóstico · FrameAnything</title>
+  <link rel="icon" href="/marca.svg">
+  <link rel="stylesheet" href="/estilo.css">
+  <script type="module" src="/painel.js"></script>
+</head>
+<body>
+<header>
+  <div class="linha">
+    <div class="marca"><img src="/marca.svg" width="30" height="28" alt=""><b>Frame<span>Anything</span></b><em>Diagnóstico</em></div>
+    <div id="fontes" role="status"><span id="chat" class="fonte">Chat</span><span id="video" class="fonte">Gravação</span></div>
+  </div>
+</header>
+<main>
+  <div class="linha topo">
+    <h1>Eventos ao vivo</h1>
+    <div class="botoes">
+      <button id="pausa" type="button" aria-pressed="false" title="Congelar apenas a lista de eventos">
+        <svg viewBox="0 0 24 24"><path id="icone-pausa" d="M8 5v14M16 5v14" stroke-width="3"/></svg><span>Pausar</span>
+      </button>
+      <button id="baixar" type="button" title="Baixar os eventos filtrados em TXT"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Baixar log</button>
+      <button id="baixar-json" type="button" title="Baixar relatório público em JSON"><svg viewBox="0 0 24 24"><path d="M8 4H6a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2m8-16h2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2"/></svg>Baixar JSON</button>
+      <button id="limpar" type="button" aria-label="Limpar a lista nesta aba" title="Limpar a lista nesta aba"><svg viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></svg></button>
+    </div>
+  </div>
+  <section class="status" aria-label="Situação do teste">
+    <div><span id="rotulo">Pedido atual</span><strong id="fase">Conectando…</strong><small id="modelo" hidden></small><small id="medicao" class="mono" hidden></small></div>
+    <div><span>Tempo total</span><strong id="total">—</strong></div>
+    <div><span id="sinal-titulo">Último sinal da IA</span><strong id="sinal">—</strong></div>
+    <div><span>Fila de vídeo</span><strong id="gravacao">—</strong></div>
+  </section>
+  <section class="medicao" aria-label="Medição do clique à primeira prévia">
+    <div class="marcos">
+      <div><span>Envio</span><strong id="m-envio">—</strong></div>
+      <div><span>1º sinal</span><strong id="m-sinal">—</strong></div>
+      <div><span>1ª ação</span><strong id="m-acao">—</strong></div>
+      <div><span>Rascunho</span><strong id="m-rascunho">—</strong></div>
+      <div><span>1ª prévia útil</span><strong id="m-previa">—</strong><small id="m-previa-nota" hidden></small></div>
+      <div><span>Fim</span><strong id="m-fim">—</strong></div>
+    </div>
+    <div class="metricas">
+      <div><span>Ferramentas</span><strong id="f-duracao">—</strong><small id="f-mcp" hidden></small></div>
+      <div><span>Intervalo entre ações</span><strong id="f-intervalo">—</strong><small id="f-intervalo-max" hidden></small></div>
+      <div><span>Rejeições / correções</span><strong id="f-recusas">0 / 0</strong></div>
+      <div><span>JSON de programar_cena</span><strong id="f-programa">—</strong><small id="f-programa-tipos" hidden></small><small id="f-programa-nota">Bytes UTF-8 dos argumentos da ação (não são tokens nem toda a resposta da IA)</small></div>
+    </div>
+  </section>
+  <p id="aviso" role="status" hidden></p>
+  <div class="linha filtros">
+    <div role="group" aria-label="Filtrar eventos" id="filtros">
+      <button type="button" aria-pressed="true">Todos</button>
+      <button type="button" aria-pressed="false">Chat</button>
+      <button type="button" aria-pressed="false">IA</button>
+      <button type="button" aria-pressed="false">Skills</button>
+      <button type="button" aria-pressed="false">Vídeo</button>
+      <button type="button" aria-pressed="false">Sistema</button>
+      <button type="button" aria-pressed="false" id="alertas">Alertas <span id="quantos">0</span></button>
+    </div>
+    <label class="busca"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+      <input type="search" id="busca" placeholder="Buscar no log" aria-label="Buscar no log" autocomplete="off">
+    </label>
+  </div>
+  <div class="tabela" tabindex="0" role="region" aria-label="Eventos mais recentes primeiro">
+    <table>
+      <thead><tr><th>Horário</th><th>Origem</th><th>Evento</th><th>Detalhes</th><th>Duração</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table>
+    <p id="vazio">Aguardando eventos do estúdio…</p>
+  </div>
+  <footer><span id="contagem"></span><span>Somente leitura · Últimos 300 eventos em memória</span></footer>
+</main>
+</body>
+</html>

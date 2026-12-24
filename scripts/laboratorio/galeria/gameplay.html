@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Ricochete orbital</title>
+<style>
+  @font-face{font-family:Bebas;src:url(/fontes/bebas-neue-latin-400-normal.woff2) format("woff2")}
+  html,body{margin:0;width:720px;height:1280px;overflow:hidden;background:radial-gradient(ellipse at 60% 36%,#362578,#150c38 68%,#08051a)}
+  canvas,svg{position:absolute;inset:0;display:block}
+  text{font:124px Bebas;text-anchor:middle;fill:#fff;letter-spacing:1px;stroke:#100926;paint-order:stroke;stroke-width:8}
+  tspan{fill:#44fff4}
+</style>
+<body>
+<canvas width="720" height="1280" aria-label="A esfera bate na placa azul à esquerda, desvia da barreira e acerta a estrela."></canvas>
+<svg width="720" height="1280" viewBox="0 0 720 1280">
+  <g id="dica">
+    <text id="orientacao" x="360" y="158" textLength="598" lengthAdjust="spacingAndGlyphs">MIRE NO <tspan>AZUL</tspan></text>
+    <text id="rebote" x="360" y="158" textLength="599" lengthAdjust="spacingAndGlyphs">USE O <tspan>REBOTE</tspan></text>
+    <text id="acerto" x="360" y="158" textLength="468" lengthAdjust="spacingAndGlyphs">NO <tspan>ALVO!</tspan></text>
+  </g>
+  <g id="forca">
+    <path d="M154 1185 H584 L569 1210 H139Z" fill="#685aac"/>
+    <path id="carga" d="M154 1185 H584 L569 1210 H139Z" fill="#59ffde"/>
+    <path d="M260 1185L245 1210M367 1185L352 1210M474 1185L459 1210" stroke="#160f39" stroke-width="7"/>
+  </g>
+</svg>
+<script type="module">
+import * as T from '/three.module.js';
+const camera=new T.OrthographicCamera(-360,360,640,-640,1,5500);
+const cena=new T.Scene();
+const renderer = new T.WebGLRenderer({
+  canvas:document.querySelector('canvas'),alpha:true,antialias:true,preserveDrawingBuffer:true
+});
+renderer.setSize(720,1280,false);
+const texto=['#orientacao','#rebote','#acerto'].map(id=>document.querySelector(id));
+const forca=document.querySelector('#forca'),carga=document.querySelector('#carga');
+const pi=Math.PI, V=T.Vector3;
+const led = color => new T.MeshBasicMaterial({color});
+const pintar = color => new T.MeshStandardMaterial({color,metalness:.18,roughness:.48});
+const fundo=pintar(0x161344), borda=pintar(0x4932a5), roxo=led(0xa571ff), gelo=led(0xe2ffff);
+const azul=led(0x15e4ff), azul2=pintar(0x1669e8), rosa=led(0xff267c), perigo=pintar(0x852063);
+const ouro=led(0xffda37), verde=led(0x59ffb8);
+function por(p,o,x=0,y=0,z=0) {
+  o.position.set(x,y,z); p.add(o); return o;
+}
+const grupo=(p,...v)=>por(p,new T.Group(),...v);
+const solido=(p,g,m,...v)=>por(p,new T.Mesh(g,m),...v);
+const caixa=(p,x,y,z,w,h,d,m)=>solido(p,new T.BoxGeometry(w,h,d),m,x,y,z);
+const disco=(p,x,y,z,r,h,m)=>solido(p,new T.CylinderGeometry(r,r,h,56),m,x,y,z);
+function aro(p,r,t,m,x,y,z) {
+  const o=solido(p,new T.TorusGeometry(r,t,8,64),m,x,y,z);
+  o.rotation.x=-pi/2;
+  return o;
+}
+function estrela(p,r,m,x,y,z) {
+  const f=new T.Shape();
+  for(let i=0;i<10;i++) {
+    const a=i*pi*.2, d=i%2?r*.51:r;
+    f[i?'lineTo':'moveTo'](Math.sin(a)*d,Math.cos(a)*d);
+  }
+  f.closePath();
+  const o=solido(p,new T.ExtrudeGeometry(f,{depth:8,bevelSegments:1,bevelSize:2,bevelThickness:2}),m,x,y,z);
+  o.rotation.x=-pi/2;
+  return o;
+}
+// Uma única textura radial para a luz refletida no piso e as partículas.
+const brilho=document.createElement('canvas');
+brilho.width=brilho.height=96;
+const ctx=brilho.getContext('2d'), manchas=ctx.createRadialGradient(48,48,0,48,48,48);
+manchas.addColorStop(0,'white'); manchas.addColorStop(.36,'#ffffff87'); manchas.addColorStop(1,'#fff0');
+ctx.fillStyle=manchas; ctx.fillRect(0,0,96,96);
+const halo=new T.CanvasTexture(brilho);
+function reflexo(p,x,z,w,d,cor) {
+  const m=new T.MeshBasicMaterial({color:cor,map:halo,blending:T.AdditiveBlending,transparent:true,depthWrite:false,opacity:.66});
+  const o=solido(p,new T.PlaneGeometry(w,d),m,x,1.3,z);
+  o.rotation.x=-pi/2;
+  return o;
+}
+cena.add(new T.HemisphereLight(0xffeeff,0x4741fb,1.63));
+por(cena,new T.DirectionalLight(0xbcdbff,2.73),-530,620,337);
+por(cena,new T.DirectionalLight(0xf576ff,1.76),436,290,-420);
+const pista=grupo(cena);
+caixa(pista,0,-40,0,650,68,1098,borda);
+caixa(pista,0,-5,0,636,10,1082,fundo);
+const grade=led(0x342568);
+for(let x=-270;x<=270;x+=54) caixa(pista,x,.3,0,1.3,.4,1052,grade);
+for(let z=-486;z<=486;z+=54) caixa(pista,0,.3,z,601,.4,1.3,grade);
+for(const s of [-1,1]) {
+  caixa(pista,309*s,15,0,24,50,1080,borda);
+  caixa(pista,309*s,41,0,7,2,1080,roxo);
+  caixa(pista,0,15,529*s,634,50,27,borda);
+  caixa(pista,0,41,529*s,639,2,7,roxo);
+  for (let k=-3;k<=3;k++) caixa(pista,309*s,43,k*148,15,2,43,gelo);
+}
+const parede=grupo(pista,105,0,12);
+caixa(parede,0,30,0,286,60,48,perigo);
+caixa(parede,0,60,0,286,6,48,rosa);
+caixa(parede,0,25,25,286,6,2,rosa);
+for(let i=-4;i<=4;i++)caixa(parede,i*30,64,0,13,2,43,perigo).rotation.y=.48;
+reflexo(parede,0,39,426,187,0xd51e6b);
+
+const origem=new V(135,32,396), quina=new V(-225,32,12), alvo=new V(135,32,-372);
+const placa=grupo(pista,-277,0,quina.z);
+caixa(placa,0,33,0,40,66,242,azul2);
+caixa(placa,0,69,0,40,8,242,azul);
+caixa(placa,20,39,0,3,17,242,gelo);
+reflexo(placa,53,0,214,384,0x009bff);
+const setas=grupo(placa,72,5,0);
+for(let i=0;i<2;i++)for(const s of [-1,1]) {
+  caixa(setas,39*i,0,s*21,13,3,53,azul).rotation.y=s*.64;
+}
+const chegada=grupo(pista,alvo.x,0,alvo.z);
+const corAlvo=led(0xffd928);
+reflexo(chegada,0,0,286,286,0x9634eb);
+disco(chegada,0,4,0,97,7,fundo);
+aro(chegada,98,6,corAlvo,0,7,0);
+aro(chegada,78,2,roxo,0,8,0);
+const premio=estrela(chegada,55,corAlvo,0,9,0);
+const entrada=grupo(pista,origem.x,0,origem.z);
+aro(entrada,67,5,azul,0,4,0);
+aro(entrada,88,2,azul2,0,4,0);
+reflexo(entrada,0,0,260,260,0x0248fa);
+
+const bola=grupo(cena);
+solido(bola,new T.SphereGeometry(32,36,24),pintar(0xaffffd));
+aro(bola,32,4,azul,0,0,0);
+aro(bola,32,4,azul,0,0,0).rotation.y=pi/2;
+const rastro=Array.from({length:18},(_,i)=>solido(cena,new T.SphereGeometry(1,10,7),i<7?gelo:azul));
+const sombra=reflexo(pista,0,0,176,176,0x00e3ff);
+const guia=Array.from({length:30},(_,i)=>disco(pista,0,7,0,5,4,i<15?gelo:azul));
+const impacto=aro(cena,36,4,gelo,quina.x,11,quina.z);
+const confetes=Array.from({length:30},(_,i)=>caixa(cena,0,0,0,9,6,23,[ouro,verde,azul,rosa,gelo][i%5]));
+
+function curva(a,b,t) {
+  const p=T.MathUtils.clamp((t-a)/(b-a),0,1);
+  return p*p*(3-2*p);
+}
+// Os dois trajetos duram um segundo. A placa inverte apenas a velocidade horizontal.
+function posicao(destino,u) {
+  destino.lerpVectors(u<=1?origem:quina,u<=1?quina:alvo,T.MathUtils.clamp(u<=1?u:u-1,0,1));
+}
+window.mostrar=function mostrar(tempo) {
+  const t=Math.min(4.3,tempo);
+  const voo=t-1.4;
+  const ponto=curva(3.4,3.75,t);
+  const foco=curva(2.91,4.26,t);
+  const cargaAtual=.13+.87*curva(0,1.39,t);
+  const rebote=curva(2.4,2.74,t);
+  texto.forEach((o,i)=>o.setAttribute('visibility', i===(t<1.4?0:t<3.4?1:2)?'visible':'hidden'));
+  forca.setAttribute('visibility',voo<0?'visible':'hidden');
+  carga.setAttribute('transform','translate(144 0) scale('+cargaAtual+' 1) translate(-144 0)');
+  const angulo=1.0+.14*foco;
+  const centro=new V(126*foco,0,-25-343*foco);
+  camera.position.set(0,2700*Math.sin(angulo),2700*Math.cos(angulo)).add(centro);
+  camera.lookAt(centro);
+  camera.zoom=1+.55*foco;
+  camera.updateProjectionMatrix();
+  guia.forEach((o,i)=>{
+    const u=(i+.6)/15;
+    posicao(o.position,u);
+    o.position.y=7;
+    o.visible=u>voo+.07 && u<.23+1.82*curva(0,1.52,t) && u<1.81;
+    o.scale.setScalar(.86+.23*Math.cos(t*9-i*.64));
+  });
+  setas.visible=t<1.66;
+  setas.position.x=65+12*Math.sin(5.4*t);
+  posicao(bola.position,voo);
+  bola.rotation.set(-voo*10,voo*2,Math.abs(1-voo)*10);
+  bola.scale.setScalar(1-ponto);
+  bola.visible=ponto<1;
+  sombra.position.set(bola.position.x,1.8,bola.position.z);
+  sombra.material.opacity=.86-.32*ponto;
+  rastro.forEach((o,i)=>{
+    const u=voo-(i+1)*.018;
+    o.visible=u>0&&u<2&&voo<2.26;
+    posicao(o.position,u);
+    o.scale.setScalar((19-i)*.97*(1-ponto));
+  });
+  impacto.visible=voo>=1&&rebote<1;
+  impacto.scale.setScalar(.6+1.91*rebote);
+  placa.position.x=-277-8*Math.sin(pi*rebote);
+  premio.scale.setScalar(1+.22*ponto+.13*Math.sin(pi*ponto));
+  premio.position.y=9+38*ponto;
+  premio.rotation.z=pi*2*ponto;
+  corAlvo.color.setHex(t<3.4?0xffda37:0x54ffae);
+  for(const [i,c] of confetes.entries()) {
+    const u=curva(3.4,4.26+.03*(i%5),t);
+    const a=i*2.4, r=(71+u*(49+(i%6)*22));
+    c.visible=u>0;
+    c.position.set(alvo.x+r*Math.cos(a),16+Math.sin(u*2.86)*(143+(i%3)*53),alvo.z+r*Math.sin(a));
+    c.rotation.set(u*4+i,u*8+i,i*.19);
+    c.scale.setScalar(.9+.22*Math.sin(i*13));
+  }
+  renderer.render(cena,camera);
+};
+</script>
+</body>
+</html>

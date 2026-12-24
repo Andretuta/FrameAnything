@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Só um pouquinho!</title>
+<style>
+  @font-face{font-family:Archivo;src:url(/fontes/archivo-black-latin-400-normal.woff2) format("woff2")}
+  html,body{margin:0;width:720px;height:1280px;background:#285071;overflow:hidden}
+  canvas,svg,body::after{position:absolute;inset:0;display:block}
+  body::after{content:"";background:repeating-linear-gradient(#0700200c 0 1px,transparent 1px 4px);pointer-events:none}
+  text{font:100px Archivo;fill:#fff4df;paint-order:stroke;stroke:#241429;stroke-width:21;
+    stroke-linejoin:round;letter-spacing:-4px;text-anchor:middle}
+  .fala{filter:drop-shadow(0 9px 0 #241429)}
+</style>
+<body>
+<canvas width="720" height="1280" aria-label="Na lanchonete, um robô prova a pimenta de outro e solta fogo pela cabeça."></canvas>
+<svg width="720" height="1280" viewBox="0 0 720 1280" aria-label="Arde? Só um pouquinho!">
+  <g class="fala" id="pergunta">
+    <text x="360" y="1164" textLength="502" lengthAdjust="spacingAndGlyphs">ARDE?</text>
+  </g>
+  <g class="fala" id="resposta" visibility="hidden">
+    <text x="360" y="1096" textLength="376" lengthAdjust="spacingAndGlyphs">SÓ UM</text>
+    <text x="360" y="1197" style="fill:#ffdf38" textLength="611" lengthAdjust="spacingAndGlyphs">POUQUINHO!</text>
+  </g>
+</svg>
+<script type="module">
+import * as T from '/three.module.js';
+const renderer=new T.WebGLRenderer({
+  canvas:document.querySelector('canvas'), antialias:false, preserveDrawingBuffer:true
+});
+renderer.setSize(720,1280,false);
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=T.PCFShadowMap;
+const cena=new T.Scene();
+const camera=new T.OrthographicCamera(-360,360,640,-640,1,4900);
+const pergunta=document.querySelector('#pergunta'), resposta=document.querySelector('#resposta');
+const pi=Math.PI, V=T.Vector3;
+const P={preto:0x211c35,azul:0x255595,agua:0x25beb0,ouro:0xffae17,creme:0xffeccc,
+  aluminio:0x93a7bd,laranja:0xe55b19,vermelho:0xe92f21,escuro:0x491d28,branco:0xfff9eb};
+const tintas=new Map();
+function tinta(c) {
+  if (c.isMaterial) return c;
+  if (!tintas.has(c)) tintas.set(c,new T.MeshStandardMaterial({color:c,roughness:.68,flatShading:true}));
+  return tintas.get(c);
+}
+const luz = color => new T.MeshBasicMaterial({color});
+function por(p,o,x=0,y=0,z=0) {
+  p.add(o); o.position.set(x,y,z); return o;
+}
+const grupo=(p,...v)=>por(p,new T.Group(),...v);
+function item(p,g,c,...v) {
+  const m=por(p,new T.Mesh(g,tinta(c)),...v);
+  m.castShadow=m.receiveShadow=true;
+  return m;
+}
+const caixa=(p,x,y,z,w,h,d,c)=>item(p,new T.BoxGeometry(w,h,d),c,x,y,z);
+const tubo=(p,x,y,z,a,b,h,c,n=10)=>item(p,new T.CylinderGeometry(a,b,h,n),c,x,y,z);
+function esfera(p,x,y,z,a,b,d,c) {
+  const m=item(p,new T.SphereGeometry(1,12,8),c,x,y,z);
+  m.scale.set(a,b,d);
+  return m;
+}
+function bloco(p,x,y,z,w,h,d,c,b=12) {
+  const a=w/2-b, k=h/2-b;
+  const forma=new T.Shape();
+  forma.moveTo(-a,-k); forma.lineTo(a,-k); forma.lineTo(a,k); forma.lineTo(-a,k); forma.closePath();
+  return item(p,new T.ExtrudeGeometry(forma,{
+    depth:d-b*2,bevelThickness:b,bevelSize:b,bevelSegments:1
+  }),c,x,y,z-d/2+b);
+}
+cena.background=new T.Color(0x244458);
+cena.fog=new T.Fog(0x225471,2420,3420);
+cena.add(new T.HemisphereLight(0xfff5eb,0xcc9385,1.72));
+const key=por(cena,new T.DirectionalLight(0xffedcb,2.12),-530,1220,630);
+key.castShadow=true;
+key.shadow.mapSize.set(768,768);
+Object.assign(key.shadow.camera,{near:50,far:2460,left:-780,right:780,bottom:-680,top:1040});
+key.shadow.camera.updateProjectionMatrix();
+key.shadow.normalBias=1.8;
+key.shadow.bias=-.0006;
+por(cena,new T.DirectionalLight(0x91dbff,1.75),260,880,-370);
+const quente=por(cena,new T.PointLight(0xff4a0e,0,575),182,829,133);
+
+// Azulejos, toldo de lona, luminárias e o balcão da lanchonete.
+const loja=grupo(cena,0,0,0);
+caixa(loja,0,550,-470,2000,1600,38,0x144454);
+for(let i=-5;i<=5;i++) for(let j=0;j<8;j++) {
+  caixa(loja,i*145,78+j*145,-449,139,139,12,(i+j)%2?0x207586:0x226978);
+}
+for (const y of [376,796]) {
+  caixa(loja,0,y,-405,1800,46,94,0x16314d);
+  caixa(loja,0,y+12,-351,1800,11,15,0xffad39);
+}
+for(let i=-6;i<=6;i++) {
+  const c=i%2?P.creme:0xf24330;
+  caixa(loja,i*116,1047,-277,116,48,324,c).rotation.x=.49;
+  bloco(loja,i*116,943,-139,115,92,36,c,13);
+}
+for(const x of [-296,296]) {
+  tubo(loja,x,991,25,4,4,230,P.preto);
+  tubo(loja,x,935,25,21,70,66,0xcf4822);
+  tubo(loja,x,903,25,71,71,9,P.escuro);
+  esfera(loja,x,896,25,36,19,36,luz(0xffef9e));
+}
+for(let i=-7;i<=7;i++) {
+  const x=i*74;
+  tubo(loja,x,444,-356,26,24,82,i%3===0?P.ouro:0x9f2e2d);
+  tubo(loja,x,492,-356,11,25,15,P.creme);
+  tubo(loja,x,513,-356,8,8,30,P.escuro);
+  tubo(loja,x,449,-356,26,26,25,P.creme);
+}
+caixa(loja,0,10,276,1600,330,90,0xaa2e2b);
+caixa(loja,0,203,168,1600,47,347,P.creme);
+caixa(loja,0,178,338,1600,18,15,0xe64830);
+for(let i=-9;i<=9;i++) for(let j=0;j<3;j++)
+  caixa(loja,i*72,130-72*j,324,72,72,8,(i+j)%2?P.preto:P.creme);
+
+// Dois autômatos com cabeça articulada, mostrador e luvas mecânicas.
+function robo(chef) {
+  const corpo=grupo(cena);
+  const casco=chef?P.agua:P.ouro;
+  const roupa=chef?P.creme:P.azul;
+  bloco(corpo,0,359,0,181,223,132,casco,23);
+  bloco(corpo,0,333,36,182,163,94,roupa);
+  tubo(corpo,0,491,0,49,49,97,P.preto);
+  for(let i=0;i<4;i++) tubo(corpo,0,467+18*i,0,53,53,10,P.aluminio);
+  for(const s of [-1,1]) {
+    caixa(corpo,s*61,414,72,31,103,17,roupa);
+    esfera(corpo,s*61,386,85,10,10,6,chef?P.preto:P.ouro);
+  }
+  bloco(corpo,0,327,86,94,47,13,chef?0xe5be8c:0x154177,5);
+  const cabeca=grupo(corpo,0,626,0);
+  bloco(cabeca,0,0,0,249,209,167,casco,22);
+  bloco(cabeca,0,-5,78,224,168,39,chef?0x196275:0xa64d23,15);
+  bloco(cabeca,0,-5,92,212,156,31,0x142037,13);
+  for(const s of [-1,1]) {
+    tubo(cabeca,s*128,1,0,48,48,28,P.preto,8).rotation.z=pi/2;
+    tubo(cabeca,s*145,1,0,35,35,15,chef?P.aluminio:P.laranja,8).rotation.z=pi/2;
+    tubo(cabeca,s*153,1,0,15,15,6,chef?P.preto:P.ouro,6).rotation.z=pi/2;
+  }
+  if (chef) {
+    bloco(cabeca,0,124,0,202,65,133,P.branco,13);
+    for(const s of [-1,0,1]) esfera(cabeca,72*s,159-Math.abs(s)*9,0,65,48,75,P.branco);
+    caixa(cabeca,0,105,65,188,14,6,P.vermelho);
+    for(const s of [-1,1]) caixa(corpo,s*27,454,85,62,26,19,P.vermelho).rotation.z=s*.46;
+  } else {
+    tubo(cabeca,0,113,0,56,65,26,P.laranja,12);
+    tubo(cabeca,0,130,0,56,56,12,P.preto,12);
+  }
+  const olhos=[-1,1].map(s=>{
+    const olho=grupo(cabeca,s*44,17,111);
+    const globo=esfera(olho,0,0,0,1,1,1,luz(0xfffbdc));
+    const pupila=esfera(olho,0,0,0,1,1,1,luz(0x191631));
+    const sobrancelha=caixa(cabeca,s*44,57,110,48,10,9,chef?P.agua:P.ouro);
+    return {olho,globo,pupila,sobrancelha,s};
+  });
+  const boca=grupo(cabeca,0,-43,113);
+  bloco(boca,0,0,0,90,44,9,0x5c1a36,3);
+  caixa(boca,0,10,6,76,17,6,P.branco);
+  bloco(boca,0,-12,6,49,14,7,0xff5263,3);
+  return {corpo,cabeca,boca,olhos,casco};
+}
+const chef=robo(true), cliente=robo(false);
+
+function braco(robo,s) {
+  const ombro=esfera(cena,0,0,0,38,39,39,robo.casco);
+  const junta=esfera(cena,0,0,0,26,26,26,P.preto);
+  const elo=tubo(cena,0,0,0,21,21,1,P.aluminio,8);
+  const manga=tubo(cena,0,0,0,31,26,1,robo.casco,8);
+  const mao=grupo(cena);
+  bloco(mao,0,0,0,61,52,58,P.preto,10);
+  for(let i=-1;i<2;i++) bloco(mao,18*i,10,23,16,41,21,P.aluminio,5);
+  bloco(mao,29*s,15,1,19,37,24,robo.casco,6).rotation.z=-s*.39;
+  const eixo = new V(0,1,0);
+  function ligar(p,q,obj) {
+    obj.position.lerpVectors(p,q,.5);
+    obj.scale.y=p.distanceTo(q);
+    obj.quaternion.setFromUnitVectors(eixo,q.clone().sub(p).normalize());
+  }
+  return function apontar(destino,angulo) {
+    const inicio=robo.corpo.localToWorld(new V(96*s,428,10));
+    const meio=new V().lerpVectors(inicio,destino,.5);
+    meio.add(new V(s*41,-66,-12));
+    ombro.position.copy(inicio);
+    junta.position.copy(meio);
+    mao.position.copy(destino);
+    mao.rotation.z=angulo;
+    ligar(inicio,meio,manga);
+    ligar(meio,destino,elo);
+  };
+}
+const oferece=braco(chef,1), apoia=braco(chef,-1);
+const recebe=braco(cliente,-1), acena=braco(cliente,1);
+
+// Um único fruto em toda a cena. Os pontos de pega são locais e passam pelas mesmas transformações.
+const pimenta=grupo(cena);
+const perfil=[[-73,7,13],[-61,8,28],[-37,8,35],[-9,3,32],[19,-5,25],[52,-10,17],[78,-6,9],[96,7,1]];
+const vertices=[],indices=[];
+perfil.forEach(([x,y,r],i)=>{
+  for(let j=0;j<10;j++) {
+    const a=j*pi/5;
+    vertices.push(x,y+r*Math.cos(a),r*Math.sin(a));
+    if(i===0) continue;
+    const k=(i-1)*10+j, l=(i-1)*10+(j+1)%10;
+    indices.push(k,l,k+10,k+10,l,l+10);
+  }
+});
+const fruto=new T.BufferGeometry();
+fruto.setAttribute('position',new T.Float32BufferAttribute(vertices,3));
+fruto.setIndex(indices);
+fruto.computeVertexNormals();
+item(pimenta,fruto,new T.MeshStandardMaterial({
+  color:0xff1609,emissive:0x620403,roughness:.27,flatShading:true,side:T.DoubleSide
+}));
+esfera(pimenta,-66,9,0,15,28,27,0x5bac24);
+tubo(pimenta,-79,24,0,6,9,36,0x68bb25,7).rotation.z=.69;
+tubo(pimenta,-93,37,0,5,6,17,0x8ed538,7).rotation.z=1.42;
+esfera(pimenta,-34,26,26,20,4,4,luz(0xffbbb1)).rotation.z=-.11;
+const fogo=grupo(cliente.cabeca,0,135,0);
+const linguas=[];
+for (let i=-2;i<=2;i++) {
+  const g=grupo(fogo,i*16,0,0);
+  const h=202-31*Math.abs(i);
+  const vermelho=luz(0xf23b13), amarelo=luz(0xffd70f);
+  tubo(g,0,h*.38,0,3,40,h*.98,vermelho,6);
+  tubo(g,0,h*.29,19,2,27,h*.72,amarelo,6);
+  tubo(g,0,h*.16,43,1,13,h*.46,luz(0xfffdd4),6);
+  linguas.push({g,i});
+}
+const faiscas=Array.from({length:9},(_,i)=>caixa(fogo,0,0,0,9,22,12,luz(i%2?0xff6030:0xffda0b)));
+function curva(a,b,t) {
+  const p=T.MathUtils.clamp((t-a)/(b-a),0,1);
+  return p*p*(3-2*p);
+}
+function expressao(robo,susto,piscar,direcao) {
+  for(const {olho,globo,pupila,sobrancelha,s} of robo.olhos) {
+    olho.position.set(s*(43+5*susto),16+5*susto,111+18*susto);
+    olho.scale.y=1-.91*piscar;
+    globo.scale.set(25+20*susto,28+21*susto,8+19*susto);
+    pupila.scale.set(11-3*susto,15-4*susto,4);
+    pupila.position.set(9*direcao*(1-susto)-s*7*susto,-4+6*susto,8+19*susto);
+    sobrancelha.position.set(s*44,56+27*susto,114+14*susto);
+    sobrancelha.rotation.z=-s*(.16+.21*susto);
+  }
+  robo.boca.scale.set(1+.15*susto,.36+1.07*susto,1);
+  robo.boca.position.y=-40-14*susto;
+}
+window.mostrar=function mostrar(tempo) {
+  const t=Math.min(tempo,4.3);
+  const dar=curva(.14,1.12,t), pegar=curva(.58,1.18,t);
+  const soltar=curva(1.46,1.97,t), sair=curva(1.95,2.74,t);
+  const provar=curva(1.88,2.66,t), baixar=curva(2.73,3.25,t);
+  const susto=curva(2.91,3.18,t);
+  const pulo=Math.sin(pi*curva(2.91,3.53,t));
+  const virar=curva(2.74,3.67,t);
+  const sacudida=Math.sin(22*(t-3.0))*susto*(1-curva(3.16,4,t));
+  chef.corpo.position.set(-176-sair*558,5*Math.sin(t*4),0);
+  chef.cabeca.rotation.set(.085*dar,.27,-.088+.052*dar);
+  cliente.corpo.position.set(173+8*sacudida,39*pulo,0);
+  cliente.cabeca.position.y=626+26*susto+10*pulo;
+  cliente.cabeca.rotation.set(.12*(1-susto)-.078*susto,-.29*(1-virar),-.072+.15*provar-.105*susto+.08*sacudida);
+  expressao(chef,0,Math.max(0,1-Math.abs(t-.69)*9),1);
+  expressao(cliente,susto,Math.max(0,1-Math.abs(t-2.72)*7),-1);
+  cliente.boca.scale.y+=.66*provar*(1-baixar);
+
+  pimenta.position.set(-55+52*dar+45*provar+37*baixar,427+35*dar+94*provar-160*baixar,149-13*provar);
+  pimenta.rotation.z=-.14+.22*dar+.063*provar-.15*baixar;
+  const canto=pimenta.localToWorld(new V(-49,-31,5));
+  const pega=pimenta.localToWorld(new V(27,-35,5));
+  oferece(canto.lerp(new V(-97-sair*558,341,133),soltar),.10-.32*soltar);
+  apoia(new V(-280-sair*558,310,91),.1);
+  recebe(new V(112,322,136).lerp(pega,pegar),pimenta.rotation.z);
+  acena(new V(273+53*susto,303+243*susto+48*pulo,134),-.16-.31*susto);
+
+  const chama=curva(3.02,3.34,t);
+  fogo.visible=chama>0;
+  fogo.scale.setScalar(chama);
+  quente.intensity=chama*71000;
+  for(const {g,i} of linguas) {
+    g.rotation.z=-i*.19+.068*Math.sin(t*12+i);
+    g.scale.y=.93+.11*Math.cos(t*13+2*i);
+  }
+  faiscas.forEach((m,i)=>{
+    const u=(i*.31+t*1.1)%1;
+    m.position.set((i%2?-1:1)*(58+75*u),30+144*u,30);
+    m.rotation.z=(i%2?1:-1)*.76;
+    m.scale.setScalar(Math.sin(pi*u));
+  });
+
+  // Corte para a entrega, volta ao plano de dois e aproximação durante a reação.
+  const detalhe=t>=1.02&&t<1.88;
+  const aproximar=curva(2.86,3.84,t);
+  const x=detalhe?0:173*curva(1.94,2.83,t);
+  const y=detalhe?504:480+78*aproximar;
+  const alvo=new V(x,y,0);
+  camera.position.set(x+12*sacudida,y+118,2120);
+  camera.lookAt(alvo);
+  camera.zoom=detalhe?1.71+.06*dar:1+.44*aproximar;
+  camera.updateProjectionMatrix();
+  pergunta.setAttribute('visibility',t<1.92?'visible':'hidden');
+  resposta.setAttribute('visibility',t>=3.04?'visible':'hidden');
+  const impacto=.85+.15*curva(3.04,3.24,t)+.07*Math.sin(pi*curva(3.08,3.45,t));
+  resposta.setAttribute('transform','translate(360 1100) scale('+impacto+') translate(-360 -1100)');
+  renderer.render(cena,camera);
+};
+</script>
+</body>
+</html>

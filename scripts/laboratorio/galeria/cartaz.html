@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Jazz Solar · Trio Lume</title>
+<style>
+@font-face { font-family: Titulo; src: url("/fontes/anton-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: Pincel; src: url("/fontes/permanent-marker-latin-400-normal.woff2") format("woff2"); }
+  * { margin: 0; }
+  body { display: grid; place-items: center; width: 100vw; height: 100vh; overflow: hidden; background: #1639d5; }
+  main { position: relative; width: min(100vw, 56.25vh); aspect-ratio: 9/16; isolation: isolate; }
+  svg, canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+  canvas { pointer-events: none; mix-blend-mode: overlay; opacity: 0.22; }
+  svg { font-family: Titulo, sans-serif; }
+</style>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Jazz Solar · Trio Lume">
+<defs>
+  <pattern id="rede" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+    <circle cx="4" cy="4" r="2.5" fill="#0a133e"/>
+  </pattern>
+  <pattern id="vinco" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-34)">
+    <path d="M0 0V7" stroke="#101335" stroke-width="3"/>
+  </pattern>
+  <path id="astro" d="M-8 -8L0 -46 9 -8 37 0 8 6 1 43 -7 8 -38 0Z"/>
+  <path id="silhueta" d="M79 785L166 661 143 551Q180 440 255 498L276 523 322 533 310 556 327 566 339 577 324 581 340 587 331 596Q367 634 322 655L277 681 264 759 339 826 165 863Z"/>
+  <g id="pistao">
+    <path d="M-5 -22H5V82H-5Z" fill="#fff1c9"/>
+    <rect x="-10" y="10" width="20" height="78" rx="5" fill="#ed8531" stroke="#101436" stroke-width="4"/>
+    <path d="M-7 12H1V84H-7Z" fill="#ffde47"/>
+    <path d="M-8 20H10V24H-8ZM-8 72H10V78H-8Z" fill="#fff1c9"/>
+    <path d="M-12 -23H12V-16H-12Z" fill="#ffde47" stroke="#101436" stroke-width="3"/>
+  </g>
+</defs>
+<rect width="720" height="1280" fill="#1639d5"/>
+<path d="M-45 1136L631 335 720 314 771 1140Z" fill="#1131a6"/>
+<path d="M720 307L52 1186H729Z" fill="url(#rede)" opacity=".52"/>
+<g id="sol">
+  <circle r="284" fill="#f76f9e" cx="187" cy="678"/>
+  <circle r="271" fill="#ffcb37" cx="173" cy="660"/>
+  <path d="M-80 569A271 271 0 0 1 416 538Q301 411 154 471L-10 672Z" fill="#ffdb49"/>
+  <path d="M-36 494Q167 318 365 509L352 563 118 557 -54 796Z" fill="url(#rede)"/>
+</g>
+<g id="nome">
+  <text x="30" y="320" textLength="664" lengthAdjust="spacingAndGlyphs" font-size="334" fill="#0b143c">JAZZ</text>
+  <text x="23" y="309" textLength="664" lengthAdjust="spacingAndGlyphs" font-size="334" fill="#fff2d7">JAZZ</text>
+</g>
+<g id="solar">
+  <g transform="rotate(-10 333 331)">
+    <text x="139" y="404" font-family="Pincel" font-size="180" textLength="447" lengthAdjust="spacingAndGlyphs" fill="#f878ac" stroke="#0b143c" stroke-width="17" stroke-linejoin="round" paint-order="stroke">Solar</text>
+    <path d="M114 447Q391 370 572 419L538 439Q418 401 114 447Z" fill="#f878ac"/>
+  </g>
+</g>
+<g id="som" fill="#ffdf46">
+  <path d="M659 388L686 311 710 329ZM688 405L770 347 766 374ZM699 426L772 422 749 439Z"/>
+  <path d="M686 563L786 589 719 590Z" fill="#fff2d7"/>
+</g>
+<g id="musica">
+  <path fill="#0a133e" d="M-43 988L-88 830 109 732 245 791 360 884 492 801 618 936 772 1086Z"/>
+  <g fill="#0b102e" id="cachos">
+    <ellipse cx="96" cy="632" rx="127" ry="166"/>
+    <circle cx="10" cy="500" r="64"/><circle cx="77" cy="511" r="55"/>
+    <circle cx="130" cy="502" r="48"/><circle cx="177" cy="480" r="39"/>
+    <circle cx="117" cy="456" r="33"/><circle cx="64" cy="442" r="22"/>
+    <circle cx="18" cy="612" r="83"/><circle cx="60" cy="682" r="68"/>
+    <circle cx="12" cy="743" r="56"/><circle cx="101" cy="713" r="46"/>
+    <path fill="#3743b8" d="M31 554Q12 500 69 482Q42 503 31 554ZM83 493Q87 431 129 464Q86 458 83 493ZM19 611Q9 667 53 673Q24 687 12 656ZM104 530Q85 496 124 481Q102 501 104 530Z"/>
+    <path fill="#f575a7" d="M20 683Q41 533 163 483L174 504Q86 548 20 683Z"/>
+  </g>
+  <use href="#silhueta" fill="#0b143c"/>
+  <path fill="#fb602f" d="M174 496Q218 453 255 498L276 523 322 533 310 556 327 566 338 577 315 581 340 587 331 596Q361 634 322 655L254 665 212 627 200 578 165 550Z"/>
+  <path fill="#ff91b6" d="M209 477Q235 468 255 498L276 523 322 533 300 547 276 536 250 509Z"/>
+  <path fill="#0b143c" d="M295 538L315 542 303 551ZM264 525Q229 509 202 564Q227 506 264 511ZM278 550Q248 571 208 562L232 571 220 581 244 576Q273 566 278 550Z"/>
+  <path fill="#fff2d7" d="M238 569Q271 562 276 547Q255 564 224 561Z"/>
+  <path fill="#0b143c" d="M317 561L308 570 285 577 313 584 295 588 326 596 340 587 324 581 339 577Z"/>
+  <path fill="#fa78a4" d="M297 577L323 565 337 577ZM302 587L338 587 331 595Z"/>
+  <path d="M185 537Q150 489 188 477L151 478 124 565 135 659 186 628 193 687 276 681 322 655 251 640 220 598 195 574Z" fill="#0b143c"/>
+  <path d="M226 577L312 609 322 655 250 640Z" fill="url(#rede)"/>
+  <path d="M180 632L158 597 142 636Q99 617 139 580Q161 570 177 596Z" fill="#f45a34"/>
+  <ellipse cx="153" cy="662" rx="31" ry="53" transform="rotate(23 153 662)" fill="none" stroke="#ffde43" stroke-width="12"/>
+  <circle cx="170" cy="614" r="9" fill="#fff0c4"/>
+  <path fill="#f76536" d="M224 653L275 681 265 750 231 792 248 697Z"/>
+  <path fill="#fd82ae" d="M95 731Q187 766 259 724L318 809 203 885 -57 941 -40 813Z"/>
+  <path fill="#f15636" d="M95 731Q170 793 251 754L237 795 196 822 -48 942 -33 803Z"/>
+  <path fill="url(#vinco)" d="M-23 844L199 747 221 852 -58 930Z"/>
+  <path fill="#ffdd48" d="M87 706Q153 785 265 717L265 733Q174 796 76 718Z"/>
+  <path fill="#0b143c" d="M-54 956L-34 787Q39 806 61 851L196 737Q256 754 277 859L421 944 409 1057 -52 1074Z"/>
+  <path fill="#2340c7" d="M-10 858Q22 866 36 922L108 813 166 774 77 934Z"/>
+  <path fill="#ea502f" d="M140 858Q220 755 274 797L371 872 454 634Q437 579 438 546L459 527 517 584 500 636 476 920 415 975Z"/>
+  <path fill="#fe8eae" d="M146 847Q218 746 281 811L373 889 453 655 465 644 405 948 238 872Z"/>
+  <path fill="url(#rede)" d="M129 861L229 816 374 934 419 757 447 790 410 957 263 965Z"/>
+  <g id="metal">
+    <path fill="#f15e38" d="M103 -3Q97 -70 120 -64L139 -50Q156 -67 166 -46Q189 -52 192 -27L198 50 181 123 117 112Z"/>
+    <path d="M1 0H188Q253 0 251 43Q251 84 204 84H96Q49 84 49 56Q49 28 86 28H227" stroke="#101435" stroke-width="24" fill="none"/>
+    <path d="M1 0H188Q253 0 251 43Q251 84 204 84H96Q49 84 49 56Q49 28 86 28H227" stroke="#ffcd32" stroke-width="15" fill="none"/>
+    <path d="M1 -5H180M72 80H185" stroke="#fff3cf" stroke-width="5"/>
+    <path fill="#fff3cf" d="M0 -13L20 -3V7L0 14Z"/>
+    <path fill="#ffda36" stroke="#111436" stroke-width="6" d="M175 17Q284 18 329 -83L329 133Q284 47 175 40Z"/>
+    <path fill="#fff1bc" d="M184 24L280 10 317 -43 295 12Z"/>
+    <path fill="#fa7338" d="M189 35Q277 32 330 74L329 127Q284 41 189 35Z"/>
+    <ellipse cx="328" cy="25" rx="27" ry="105" fill="#0b143c" stroke="#ffdc40" stroke-width="10"/>
+    <path d="M327 -60Q369 12 324 116Q348 13 327 -60Z" fill="#f45734"/>
+    <use href="#pistao" x="109"/><use href="#pistao" x="139"/><use href="#pistao" x="169"/>
+    <g id="dedos">
+      <path fill="#ef572f" stroke="#0b143c" stroke-width="5" d="M60 105L81 72 75 13Q89 -42 108 -41Q121 -40 123 -27L132 -33Q148 -40 154 -21L163 -25Q184 -28 182 -1L176 45 153 92 112 123Z"/>
+      <path d="M89 27L111 -24 104 16 119 -12 126 -21 114 45 143 -13 138 46 166 -11 154 61 106 97Z" fill="#f884a5"/>
+      <path d="M83 55L91 19 121 -26 96 29ZM108 65L121 18 149 -19 127 28ZM135 68L149 32 172 -13 155 47Z" fill="#0b143c"/>
+    </g>
+  </g>
+  <path fill="#fa6334" d="M363 669L422 624 463 661 425 736 271 900 208 819Z"/>
+  <path fill="#ff8cad" d="M363 669L412 632 390 686 229 850 197 816Z"/>
+  <path fill="url(#rede)" d="M257 874L454 663 423 741 275 905Z"/>
+  <path fill="#0b143c" d="M-52 960L9 826 85 790 206 820 260 852 297 954 456 934 531 977 756 915V1260H-52Z"/>
+</g>
+<g id="astros">
+  <use href="#astro" id="a1" fill="#fff5d8"/>
+  <use href="#astro" id="a2" fill="#f678af"/>
+  <use href="#astro" id="a3" fill="#ffde47"/>
+  <use href="#astro" id="a4" fill="#fff5d8"/>
+</g>
+<path d="M-41 950L762 920V1343H-41Z" fill="#0b143c"/>
+<g id="atracao">
+  <text x="40" y="1063" font-size="131" fill="#ffda44" textLength="640" lengthAdjust="spacingAndGlyphs">TRIO LUME</text>
+</g>
+<g id="linha"><path d="M42 1086H678" stroke="#f780b3" stroke-width="5"/></g>
+<g id="data">
+  <text x="39" y="1240" font-size="154" fill="#fff0d8" textLength="297" lengthAdjust="spacingAndGlyphs">17 JUL</text>
+</g>
+<g id="local">
+  <text x="372" y="1160" font-size="61" fill="#f980b1" textLength="300" lengthAdjust="spacingAndGlyphs">19 HORAS</text>
+  <text x="372" y="1237" font-size="65" fill="#fff0d8" textLength="308" lengthAdjust="spacingAndGlyphs">PRAÇA DO FAROL</text>
+</g>
+</svg>
+<canvas id="grao" width="720" height="1280" aria-hidden="true"></canvas>
+</main>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const set = (id, atributo, valor) => el(id).setAttribute(atributo, valor);
+  const pose = (id, valor) => set(id, 'transform', valor);
+  const add = (id, desenho) => el(id).insertAdjacentHTML('beforeend', desenho);
+  const clip = p => Math.min(1, Math.max(0, p));
+  const ease = p => clip(p) ** 2 * (3 - 2 * clip(p));
+  const entra = p => (1 - clip(p)) ** 3 * (1 - 2.62 * clip(p));
+
+  // Grão de impressão fixo. A mesma folha em qualquer ordem de captura.
+  let semente = 450318;
+  function acaso() {
+    semente = (Math.imul(semente, 1664525) + 1013904223) >>> 0;
+    return semente / 4294967296;
+  }
+  const ctx = el('grao').getContext('2d');
+  const tinta = ctx.createImageData(720, 1280);
+  for (let i = 0; i < tinta.data.length; i += 4) {
+    const cinza = 255 * acaso();
+    tinta.data[i] = tinta.data[i + 1] = tinta.data[i + 2] = cinza;
+    tinta.data[i + 3] = 255;
+  }
+  ctx.putImageData(tinta, 0, 0);
+
+  window.mostrar = function mostrar(segundos) {
+    const t = Math.min(4.42, Math.max(0, segundos));
+    const repouso = 1 - ease((t - 3.59) / .8);
+    const batida = Math.sin(t * 10.9) * repouso;
+    const abertura = 1 - ease(t / 1.39);
+    const nome = entra((t + .11) / .9);
+    pose('nome','translate(360 176) scale(' + (1 + .15 * nome) + ') translate(-360 -176)');
+    const assinatura = entra((t - .12) / .94);
+    pose('solar','translate(' + (-746 * assinatura) + ' ' + (130 * assinatura) + ')');
+    const sol = 1 - .87 * entra((t + .11) / 1.08);
+    pose('sol','translate(187 666) scale(' + sol + ') translate(-187 -666)');
+    const musico = entra((t - .05) / 1.39);
+    pose('musica','translate(' + (-296 * musico) + ' ' + (499 * musico) + ') rotate(' + (7 * musico + 1.7 * batida) + ' 244 845)');
+    pose('metal','translate(332 580) rotate(' + (-18 + 6 * abertura + 1.7 * batida) + ')');
+    pose('dedos','translate(0 ' + (5 * batida) + ')');
+    pose('som','translate(668 474) scale(' + ((1 - entra((t - .97) / .77)) * (1 + .25 * batida)) + ') translate(-668 -474)');
+    const estrelas = [[584,739,1.14],[657,673,.65],[600,854,.55],[64,367,.58]];
+    estrelas.forEach(([x,y,s],i) => {
+      const p = 1 - entra((t - .78 - i * .21) / .85);
+      pose('a' + (i + 1),'translate(' + x + ' ' + y + ') rotate(' + (i * 11 - 38 * (1 - p) + 12 * batida) + ') scale(' + s * p * (1 + .1 * batida) + ')');
+    });
+    pose('atracao','translate(' + (748 * entra((t - 1.04) / 1.16)) + ' 0)');
+    pose('linha','translate(360 0) scale(' + ease((t - 1.8) / .74) + ' 1) translate(-360 0)');
+    pose('data','translate(0 ' + (264 * entra((t - 2.11) / 1.03)) + ')');
+    pose('local','translate(0 ' + (264 * entra((t - 2.49) / 1.08)) + ')');
+  };
+  window.mostrar(0);
+})();
+</script>
+</html>

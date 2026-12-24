@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Uma ilha na xícara?</title>
+<style>
+  @font-face{font-family:Montserrat;font-weight:100 900;src:url(/fontes/montserrat-latin-wght-normal.woff2) format("woff2")}
+  html,body{margin:0;width:720px;height:1280px;overflow:hidden}
+  body{background:radial-gradient(ellipse 90% 66% at 28% 41%,#fff6c8 0,#ffe99a 52%,#f9bd58 100%)}
+  canvas,svg{position:absolute;inset:0;display:block}
+  text{font:900 103px Montserrat;letter-spacing:-4px;fill:#073349;text-anchor:middle}
+</style>
+<body>
+<canvas width="720" height="1280" aria-label="Maquete de uma ilha com farol, veleiro e pinheiros dentro de uma xícara de porcelana."></canvas>
+<svg width="720" height="1280" viewBox="0 0 720 1280" aria-label="Uma ilha na xícara?">
+  <text x="357" y="145" textLength="558" lengthAdjust="spacingAndGlyphs">UMA ILHA</text>
+  <text id="resposta" x="357" y="248" textLength="634" lengthAdjust="spacingAndGlyphs" opacity="0">NA XÍCARA?</text>
+</svg>
+<script type="module">
+import * as T from '/three.module.js';
+const cena = new T.Scene();
+const camera = new T.OrthographicCamera(-360,360,640,-640,1,5200);
+const renderer = new T.WebGLRenderer({
+  canvas:document.querySelector('canvas'), antialias:true, alpha:true, preserveDrawingBuffer:true
+});
+renderer.setSize(720,1280,false);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = T.PCFSoftShadowMap;
+const resposta = document.querySelector('#resposta');
+const pi = Math.PI;
+const cor = {
+  gelo:0xfaf7de, vermelha:0xec3224, tijolo:0xcb3625, marinho:0x103950, espuma:0xe0ffff,
+  mar:0x12b8cc, areia:0xffd379, pinho:0x128065, broto:0x42a86a, pedra:0x637989
+};
+const materiais = new Map();
+function tinta(c,brilho=false) {
+  const id = c+'-'+brilho;
+  if (!materiais.has(id)) materiais.set(id,new T.MeshStandardMaterial({
+    color:c, roughness:brilho ? .24 : .71, metalness:brilho ? .055 : 0
+  }));
+  return materiais.get(id);
+}
+function por(pai,m,x,y,z) {
+  m.position.set(x,y,z);
+  pai.add(m);
+  return m;
+}
+const grupo = (pai,...xyz) => por(pai,new T.Group(),...xyz);
+function solido(pai,geo,c,x,y,z) {
+  const m = por(pai,new T.Mesh(geo,c.isMaterial?c:tinta(c)),x,y,z);
+  m.receiveShadow = m.castShadow = true;
+  return m;
+}
+const disco = (p,x,y,z,a,b,h,c,n=48) => solido(p,new T.CylinderGeometry(a,b,h,n),c,x,y,z);
+const caixa = (p,x,y,z,a,b,h,c) => solido(p,new T.BoxGeometry(a,b,h),c,x,y,z);
+function aro(p,x,y,z,r,t,c,volta=2*pi) {
+  const m = solido(p,new T.TorusGeometry(r,t,8,80,volta),c,x,y,z);
+  m.rotation.x = -pi/2;
+  return m;
+}
+function torneado(p,perfil,c) {
+  const pontos = perfil.map(([x,y])=>new T.Vector2(x,y));
+  return solido(p,new T.LatheGeometry(pontos,96),tinta(c,true),0,0,0);
+}
+function seixo(p,x,y,z,a,b,d,c) {
+  const m = solido(p,new T.DodecahedronGeometry(1,0),c,x,y,z);
+  m.scale.set(a,b,d);
+  m.rotation.y = x*.16;
+  return m;
+}
+cena.add(new T.HemisphereLight(0xfffaee,0xe4cfb4,1.87));
+const sol = por(cena,new T.DirectionalLight(0xffefcd,2.38),-530,820,440);
+sol.castShadow = true;
+Object.assign(sol.shadow.camera,{left:-560,right:560,top:640,bottom:-560,near:10,far:2200});
+sol.shadow.camera.updateProjectionMatrix();
+sol.shadow.mapSize.set(1024,1024);
+sol.shadow.normalBias = .7;
+sol.shadow.bias = -.00035;
+por(cena,new T.DirectionalLight(0xc0faff,1.54),340,310,-520);
+const chao = solido(cena,new T.PlaneGeometry(4200,4200),new T.ShadowMaterial({
+  color:0x703926,opacity:.23
+}),0,-304,0);
+chao.rotation.x = -pi/2;
+chao.castShadow = false;
+
+// A alça, a borda e o pires só entram no enquadramento quando a câmera recua.
+torneado(cena,[[0,-303],[153,-303],[167,-300],[173,-291],[250,-279],
+  [290,-262],[296,-255],[293,-249],[286,-248],[254,-254],[205,-270],[135,-278],[0,-278]],0xeb4824);
+aro(cena,0,-253,0,274,2.8,0xffac43);
+torneado(cena,[[0,-278],[102,-278],[110,-274],[115,-260],[149,-236],
+  [177,-199],[201,-145],[217,-78],[222,-16],[222,0],[220,8],[214,12],[206,11],
+  [202,6],[201,-12],[191,-88],[146,-183],[0,-214]],cor.gelo);
+const alca = solido(cena,new T.TorusGeometry(83,21,14,56),tinta(cor.gelo,true),209,-107,0);
+alca.scale.y = 1.07;
+aro(cena,0,7,0,218.7,3.5,cor.marinho);
+aro(cena,0,-23,0,221.4,3.4,cor.marinho);
+aro(cena,0,-36,0,220.3,1.8,cor.marinho);
+aro(cena,0,-251,0,127.8,4,cor.marinho);
+const selo = grupo(cena,0,-134,207);
+selo.rotation.x = .33;
+aro(selo,0,0,0,34,4,cor.marinho).rotation.x=0;
+for (const sinal of [-1,1]) {
+  const ponta = disco(selo,0,14*sinal,3,0,10,30,sinal===1?cor.vermelha:cor.marinho,4);
+  ponta.rotation.z = sinal===1?-.45:pi-.45;
+  ponta.position.x = 6*sinal;
+}
+disco(cena,0,-11,0,201,201,10,tinta(cor.mar,true),96);
+const marolas = grupo(cena,0,-4,0);
+for (let i=0;i<18;i++) {
+  const ondinha = grupo(marolas,0,0,0);
+  ondinha.rotation.y = i*2.4;
+  const onda = aro(ondinha,0,0,0,128+(i%5)*15,1.3,i%3?0x84e6de:cor.espuma,.10+(i%4)*.06);
+  onda.castShadow = false;
+}
+const terra = grupo(cena,-16,0,-26);
+disco(terra,0,13,0,109,135,46,cor.areia,16);
+disco(terra,0,37,0,96,106,13,0x8fc653,16);
+for (let i=0;i<19;i++) {
+  const a = i*2*pi/19;
+  const r = 112+10*Math.sin(5*a);
+  seixo(terra,r*Math.cos(a),7,r*Math.sin(a),29+(i%4)*4,20+(i%5)*5,32,
+    [cor.pedra,0x9e9f96,0x859999][i%3]);
+}
+for (const [x,z,r] of [[-41,3,62],[-69,-29,55],[-64,38,33],[-17,54,23]]) {
+  seixo(terra,x,40,z,r,40,r*.86,0x89918d);
+}
+disco(terra,-29,77,0,56,61,13,cor.gelo,16);
+const farol = grupo(terra,-29,83,0);
+for(let i=0;i<5;i++) disco(farol,0,27+54*i,0,47-(i+1)*3,47-i*3,54,
+  i%2?cor.vermelha:cor.gelo);
+disco(farol,0,5,0,50,51,10,cor.marinho);
+for (const [i,y] of [29,133,237].entries()) {
+  const janela = grupo(farol,0,y,0);
+  janela.rotation.y = i%2 ? .50 : .04;
+  const z = 46-i*6;
+  caixa(janela,0,0,z,17,30,4,cor.marinho);
+  caixa(janela,0,0,z+2.4,11,24,2,i===0?0xd97e38:0x51c9d5);
+  caixa(janela,0,0,z+4,12,2,2,cor.marinho);
+}
+disco(farol,0,271,0,55,36,13,cor.marinho);
+disco(farol,0,280,0,56,56,6,cor.gelo);
+aro(farol,0,304,0,53,2.3,cor.marinho);
+for(let i=0;i<14;i++) {
+  const a = i*pi/7;
+  disco(farol,53*Math.cos(a),294,53*Math.sin(a),1.45,1.45,24,cor.marinho,6);
+}
+disco(farol,0,292,0,35,35,18,cor.vermelha,12);
+disco(farol,0,325,0,33,33,49,new T.MeshStandardMaterial({
+  color:0xffce42, emissive:0xffb119, emissiveIntensity:.65, roughness:.28
+}),12);
+for(let i=0;i<8;i++) {
+  const a = (i+.5)*pi/4;
+  disco(farol,33*Math.cos(a),325,33*Math.sin(a),2.7,2.7,50,cor.marinho,6);
+}
+disco(farol,0,350,0,45,45,6,cor.marinho,24);
+disco(farol,0,370,0,4,47,37,cor.vermelha,16);
+disco(farol,0,394,0,2,3,17,cor.marinho);
+seixo(farol,0,404,0,5,6,5,cor.vermelha);
+
+const casa = grupo(terra,52,43,-2);
+casa.rotation.y = -.34;
+caixa(casa,0,22,0,63,44,52,cor.gelo);
+for(const lado of [-1,1]) {
+  caixa(casa,0,56,15*lado,78,7,43,cor.tijolo).rotation.x=lado*.68;
+  caixa(casa,19*lado,24,26,11,17,3,cor.marinho);
+}
+caixa(casa,0,15,26,13,30,3,cor.vermelha);
+caixa(casa,18,64,-15,12,32,11,cor.gelo);
+for(const [x,z,h] of [[-101,2,101],[-83,51,74],[1,-64,134],[57,-62,94],[98,-35,110],
+  [90,32,78],[8,64,52],[-64,75,37]]) {
+  disco(terra,x,45,z,4,5,35,0x724034,7);
+  for(let k=0;k<3;k++) disco(terra,x,52+h*(.24+.215*k),z,0,h*(.29-.056*k),h*.58,k===2?cor.broto:cor.pinho,8);
+}
+
+// Veleiro em órbita curta, com as duas velas separadas pelo mastro.
+const barco = grupo(cena,0,-4,0);
+const casco = disco(barco,0,4,0,27,19,13,cor.vermelha,12);
+casco.scale.z=.41;
+disco(barco,0,11,0,26,26,3,cor.gelo,12).scale.z=.4;
+disco(barco,0,38,0,1.25,1.25,55,cor.marinho,8);
+for (const lado of [-1,1]) {
+  const vela = new T.Shape();
+  vela.moveTo(2*lado,17);
+  vela.lineTo(lado*23,17);
+  vela.lineTo(lado*2,lado<0?64:51);
+  vela.closePath();
+  solido(barco,new T.ExtrudeGeometry(vela,{depth:1.8,bevelEnabled:false}),lado<0?cor.gelo:0xff9317,0,0,0);
+}
+const gaivotas = [[-164,369,-110,1],[137,340,-128,1.23],[181,371,-111,.82]]
+  .map(([x,y,z,s])=>{
+    const g = grupo(cena,x,y,z);
+    g.scale.setScalar(s);
+    seixo(g,0,0,0,6,3.4,10,cor.marinho);
+    const asas = [-1,1].map(lado=>{
+      const asa = grupo(g,0,0,0);
+      caixa(asa,11*lado,2,0,24,4,9,cor.marinho).rotation.z=lado*.18;
+      caixa(asa,29*lado,1,-1,17,3.6,7,cor.marinho).rotation.z=-lado*.38;
+      return asa;
+    });
+    return {g,x,y,asas};
+  });
+
+function curva(a,b,t) {
+  const p=T.MathUtils.clamp((t-a)/(b-a),0,1);
+  return p*p*(3-2*p);
+}
+window.mostrar = function mostrar(tempo) {
+  const t = Math.min(tempo,4.3);
+  const abrir = curva(.23,3.79,t);
+  const revelar = curva(2.4,3.14,t);
+  const angulo = -.42*(1-curva(0,4.22,t));
+  const elevacao = .17+.273*abrir;
+  const alvo = new T.Vector3(-45+67*abrir,319-161*abrir,-26+26*abrir);
+  camera.position.setFromSphericalCoords(2430,pi/2-elevacao,angulo).add(alvo);
+  camera.lookAt(alvo);
+  camera.zoom = 2.12 - 1.12*abrir;
+  camera.updateProjectionMatrix();
+  marolas.rotation.y = .21*t;
+  const rumo = -.34+.264*t;
+  barco.position.set(165*Math.sin(rumo),-4+1.4*Math.sin(t*4.8),165*Math.cos(rumo));
+  barco.rotation.set(0,rumo,.09*Math.sin(4.3*t));
+  gaivotas.forEach(({g,x,y,asas},i)=>{
+    g.position.x = x+(4.3-t)*(i===0? -38:27);
+    g.position.y = y+10*Math.cos(t*2+i*.82);
+    asas.forEach((asa,j)=>asa.rotation.z=(j?1:-1)*(.19+.28*Math.sin(5*t+i*1.45)));
+  });
+  resposta.setAttribute('opacity',revelar);
+  resposta.setAttribute('transform','translate(0 '+(-25*(1-revelar))+')');
+  renderer.render(cena,camera);
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Uma bota?!</title>
+<style>
+@font-face { font-family: Bangers; src: url("/fontes/bangers-latin-400-normal.woff2") format("woff2"); }
+  * { margin: 0; }
+  body { display: grid; place-items: center; width: 100vw; height: 100vh; overflow: hidden; background: #f7f2df; }
+  main { position: relative; width: min(100vw, 56.25vh); aspect-ratio: 9/16; isolation: isolate; }
+  svg, canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+  canvas { pointer-events: none; mix-blend-mode: overlay; opacity: 0.17; }
+  text { font: 167px Bangers, sans-serif; letter-spacing: 3px; text-anchor: middle; fill: #ffca15; paint-order: stroke; stroke: #111614; stroke-width: 23; stroke-linejoin: round; }
+</style>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Uma bota?!">
+<defs>
+  <pattern id="pontos" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
+    <circle cx="5" cy="5" r="2.8" fill="#111614"/>
+  </pattern>
+  <pattern id="risco" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">
+    <path d="M0 0V8" stroke="#101516" stroke-width="4"/>
+  </pattern>
+  <clipPath id="acima"><rect x="-500" y="-600" width="1900" height="1520"/></clipPath>
+  <path id="silhueta" d="M64 445L44 278 162 365Q192 355 237 363L336 258 332 430Q407 550 305 628Q168 718 78 600Q27 533 64 445Z"/>
+  <path id="bota" d="M-61 2L73 -5 53 96 67 128 76 183 4 191 -3 170Q-28 203 -119 193Q-165 185 -142 143Q-127 119 -63 112L-48 104 -61 2Z"/>
+  <g id="gotinha">
+    <path d="M0 0Q-30 42 0 43Q24 40 0 0Z" fill="#faf4db" stroke="#111614" stroke-width="5"/>
+  </g>
+</defs>
+<g id="camera">
+  <rect x="-400" y="-550" width="1750" height="2200" fill="#f7f2df"/>
+  <path fill="#ffca15" d="M-96 613C-154 188 222 54 431 283Q578 448 434 716L117 858 -50 804Z"/>
+  <path d="M-95 597Q-111 279 148 207Q-78 296 -88 572ZM476 346Q579 534 434 716Q542 542 476 346Z" fill="#151815"/>
+  <path fill="url(#pontos)" d="M-81 298Q68 159 236 219Q66 239 25 445L-76 518ZM-62 679L513 531 447 827 -62 838Z"/>
+  <g id="explosao" fill="#131515"/>
+  <g id="nuvens" fill="#151817">
+    <path d="M-104 136L61 121 281 129 61 137ZM34 164L186 157 118 168ZM520 345L717 332 887 338ZM400 379L679 373 512 386Z"/>
+    <path d="M100 53Q140 50 157 79Q180 47 224 47Q189 63 159 101Q130 70 100 53ZM248 100Q283 98 299 119Q311 95 350 87Q322 101 301 137Z"/>
+  </g>
+  <path fill="#121718" d="M-260 816L424 811 1110 800V1600H-260Z"/>
+  <path fill="#65b6b1" d="M-250 830L369 824 1100 818V1500H-250Z"/>
+  <g id="ondas" fill="#121718"/>
+  <g fill="#faf4de">
+    <path d="M356 870L492 860 419 874ZM460 881L713 874 587 891ZM587 985L779 968 610 993ZM390 972L577 965 523 978Z"/>
+  </g>
+  <g id="pier" stroke="#111614" stroke-width="10" stroke-linejoin="round">
+    <path fill="#f9f1d9" d="M-214 914L389 913 484 1036 -215 1076Z"/>
+    <path fill="#f9f1d9" d="M-172 1057L484 1036 483 1106 -171 1130Z"/>
+    <path fill="#111614" d="M310 1111L375 1108 384 1461 308 1462Z"/>
+    <path d="M154 923L144 1047M323 919L365 1040M-33 972L423 959M-47 1026L463 1001" fill="none" stroke-width="7"/>
+    <path d="M-61 1057L434 1037 211 1066 -62 1078ZM20 996L226 982 158 996ZM215 1017L437 1006 260 1027ZM53 936L266 929 175 939Z" fill="#111614" stroke="none"/>
+    <circle cx="417" cy="1080" r="6"/><circle cx="56" cy="1097" r="5"/>
+  </g>
+  <g id="gato" fill="#111614">
+    <path id="cauda" d="M147 816Q-25 911 29 651Q45 601 69 630Q82 643 63 695Q26 844 132 772Z"/>
+    <ellipse cx="210" cy="922" rx="191" ry="24"/>
+    <path d="M130 590Q4 819 83 922L177 926Q266 929 270 790L285 606Z"/>
+    <path d="M99 864Q151 796 214 843L269 901Q305 898 319 933L165 942 105 924Z"/>
+    <path d="M224 894Q300 882 316 922L222 925Z" fill="#faf4de"/>
+    <path d="M157 835Q92 813 82 898Q74 815 155 825ZM246 899L259 930 250 929ZM278 899L293 924 282 923Z"/>
+    <path d="M144 652Q200 735 243 823L279 640Z" fill="#faf4de"/>
+    <path d="M115 635Q177 683 301 626L302 655Q234 708 105 665Z" fill="#ffca15" stroke="#111614" stroke-width="7"/>
+    <circle cx="238" cy="686" r="18" fill="#ffca15" stroke="#111614" stroke-width="6"/>
+    <g id="cabeca">
+      <use href="#silhueta"/>
+      <use id="pincel" href="#silhueta" stroke="#111614" stroke-width="18" stroke-linejoin="round" fill="none" stroke-dasharray="1600 1600"/>
+      <path d="M50 290L130 367 81 396Z M270 368L329 282 310 400Z" fill="#f8f1dd"/>
+      <path d="M50 290L130 367 81 396Z M270 368L329 282 310 400Z" fill="url(#risco)"/>
+      <path fill="#fbf1db" d="M63 433L150 378 140 394 89 418 53 513ZM223 369L260 375 228 380 191 376ZM304 406L337 448 322 442Z"/>
+      <g id="olhos">
+        <ellipse cx="162" cy="507" rx="65" ry="76" fill="#fff8df"/>
+        <ellipse cx="297" cy="498" rx="50" ry="70" fill="#fff8df"/>
+        <g id="pupilas">
+          <ellipse id="pupila1" cx="191" cy="514" rx="16" ry="40"/>
+          <ellipse id="pupila2" cx="319" cy="505" rx="15" ry="37"/>
+          <circle cx="197" cy="504" r="5" fill="#fff8df"/><circle cx="325" cy="495" r="5" fill="#fff8df"/>
+        </g>
+      </g>
+      <path id="sobrancelha" d="M85 443L231 495 229 411 85 387ZM239 485L364 419 328 382 233 393Z"/>
+      <path d="M129 581Q156 538 225 564Q298 541 310 588Q314 637 240 620Q149 661 129 581Z" fill="#fff8df"/>
+      <path d="M208 562L252 557Q239 590 231 586Z"/>
+      <path d="M229 580Q220 603 196 590M229 580Q245 601 262 588" stroke="#111614" stroke-width="6" fill="none"/>
+      <path id="susto" d="M205 595Q239 577 259 602Q257 633 229 630Q202 624 205 595Z"/>
+      <g id="bigode">
+        <path d="M168 576L-30 524 74 561ZM157 593L-46 594 58 607ZM160 610L21 662 103 619ZM300 572L422 510 373 550ZM311 585L435 582 394 594ZM302 598L412 648 350 628Z"/>
+      </g>
+    </g>
+    <path d="M83 735Q108 872 261 817L248 760 160 784Z" stroke="#111614" stroke-width="12"/>
+    <path d="M99 742Q145 788 183 772Q124 797 99 742Z" fill="#faf1d9"/>
+  </g>
+  <g id="vara" fill="none" stroke-linecap="round">
+    <path d="M217 881Q485 80 579 201" stroke="#111614" stroke-width="19"/>
+    <path d="M217 881Q485 80 579 201" stroke="#ffca15" stroke-width="8"/>
+    <path d="M216 885L257 765M570 192L581 205" stroke="#111614" stroke-width="25"/>
+    <path d="M363 452L393 462M442 291L466 305M520 184L532 205" stroke="#111614" stroke-width="9"/>
+  </g>
+  <path fill="#fff7de" stroke="#111614" stroke-width="11" d="M201 767Q236 732 262 747Q306 748 286 809Q281 831 220 829Q183 819 201 767ZM259 686Q273 629 318 650Q354 659 330 699Q295 734 259 713Z"/>
+  <path fill="#111614" d="M246 775Q276 770 290 790L284 796ZM241 799L284 806 278 814ZM295 671Q335 665 335 682ZM288 690L330 695 325 701Z"/>
+  <g clip-path="url(#acima)">
+    <path id="linha" stroke="#101516" stroke-width="5" fill="none"/>
+    <g id="pesca">
+      <path d="M0 -51Q43 -29 8 -1L6 18M-9 -36L0 -57 10 -37Z" stroke="#111614" stroke-width="6" fill="none"/>
+      <use href="#bota" fill="#ffca15" stroke="#111614" stroke-width="12" stroke-linejoin="round"/>
+      <path d="M-67 -7L79 -13 75 19 -66 25Z" fill="#ffca15" stroke="#111614" stroke-width="9"/>
+      <path fill="#111614" d="M-145 153Q-110 182 -21 148L57 135 78 159 77 183 7 194 -9 171Q-156 238 -145 153ZM-40 54L39 45 34 57ZM-27 86L43 67 4 84 22 91Z"/>
+      <path d="M18 21L65 16 52 99 69 138 25 141 41 107Z" fill="url(#risco)"/>
+      <path d="M-121 147Q-108 122 -75 128L-108 141ZM-45 43L-32 97 -44 100Z" fill="#fff7de"/>
+      <path d="M-47 96L-44 123M-69 105L-62 132M-89 113L-85 136" stroke="#111614" stroke-width="7"/>
+      <use href="#gotinha" id="gota1"/><use href="#gotinha" id="gota2"/><use href="#gotinha" id="gota3"/>
+    </g>
+  </g>
+  <g id="splash" fill="#faf5df" stroke="#111614" stroke-width="5">
+    <path d="M451 912L402 835 485 891Q442 759 500 806L553 891 596 786 614 884 703 827 661 904 575 931Z"/>
+  </g>
+  <g id="espanto" fill="#ffca15" stroke="#111614" stroke-width="7">
+    <path d="M345 285L347 161 394 189ZM388 322L437 239 466 281ZM77 263L25 199 64 190Z"/>
+  </g>
+</g>
+<g id="legenda">
+  <path d="M-70 1191L785 1095 775 1268 -60 1329Z" fill="#111614"/>
+  <text id="inicio" x="360" y="1200" textLength="563" lengthAdjust="spacingAndGlyphs" transform="rotate(-5 360 1140)">FISGUEI!</text>
+  <text id="fim" x="360" y="1200" textLength="633" lengthAdjust="spacingAndGlyphs" transform="rotate(-5 360 1140)">UMA BOTA?!</text>
+</g>
+</svg>
+<canvas id="grao" width="720" height="1280" aria-hidden="true"></canvas>
+</main>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const set = (id, atributo, valor) => el(id).setAttribute(atributo, valor);
+  const pose = (id, valor) => set(id, 'transform', valor);
+  const add = (id, desenho) => el(id).insertAdjacentHTML('beforeend', desenho);
+  const clip = p => Math.min(1, Math.max(0, p));
+  const ease = p => clip(p) ** 2 * (3 - 2 * clip(p));
+  const entra = p => (1 - clip(p)) ** 3 * (1 - 2.62 * clip(p));
+
+  // Grão de impressão fixo. A mesma folha em qualquer ordem de captura.
+  let semente = 450318;
+  function acaso() {
+    semente = (Math.imul(semente, 1664525) + 1013904223) >>> 0;
+    return semente / 4294967296;
+  }
+  const ctx = el('grao').getContext('2d');
+  const tinta = ctx.createImageData(720, 1280);
+  for (let i = 0; i < tinta.data.length; i += 4) {
+    const cinza = 255 * acaso();
+    tinta.data[i] = tinta.data[i + 1] = tinta.data[i + 2] = cinza;
+    tinta.data[i + 3] = 255;
+  }
+  ctx.putImageData(tinta, 0, 0);
+
+  for (let i = 0; i < 62; i++) {
+    const a = i * 360 / 62, r = 386 + 200 * acaso();
+    add('explosao', '<path transform="rotate(' + a + ')" d="M-7 -970L0 -' + r + ' 10 -970Z"/>');
+  }
+  for (let i = 0; i < 95; i++) {
+    const x = acaso() * 1090 - 160, y = 816 + acaso() * 502;
+    add('ondas', '<path transform="translate(' + x + ' ' + y + ')" d="M0 0L' + (20 + acaso() * 106) + ' -4 19 5Z"/>');
+  }
+  window.mostrar = function mostrar(segundos) {
+    const t = Math.min(4.43, Math.max(0, segundos));
+    const rosto = 1 - ease((t - .68) / .79);
+    const detalhe = ease((t - 2.12) / .36) * (1 - ease((t - 2.98) / .39));
+    const reacao = ease((t - 3.04) / .37), fim = 1 - ease((t - 3.7) / .69);
+    const x = 360 - 144 * rosto + 169 * detalhe, y = 640 - 128 * rosto - 82 * detalhe;
+    const z = 1 + (1.04 + .12 * t) * rosto + 1.35 * detalhe;
+    pose('camera', 'translate(360 640) scale(' + z + ') translate(' + -x + ' ' + -y + ')');
+    pose('explosao', 'translate(264 534) rotate(' + t * 1.7 + ') scale(' + (1.33 - .46 * reacao) + ')');
+    pose('ondas', 'translate(' + (18 * Math.sin(t * 2.7)) + ' 0)');
+    pose('cauda','rotate(' + 8 * Math.sin(t * 5) * fim + ' 112 812)');
+    set('pincel', 'stroke-dashoffset', 1600 * (1 - ease(t / .91)));
+    pose('bigode', 'translate(222 570) scale(' + (1 - entra(t / .82)) + ' 1) translate(-222 -570)');
+    pose('cabeca', 'rotate(' + (4 * rosto - 7 * reacao + Math.sin(5 * t) * fim * 1.8) + ' 195 597)');
+    const piscar = Math.max(.04, 1 - Math.max(0, 1 - Math.abs(t - .59) * 9));
+    pose('olhos', 'translate(227 508) scale(1 ' + piscar * (1 + .09 * reacao) + ') translate(-227 -508)');
+    pose('pupilas', 'translate(' + (7 * reacao) + ' ' + (13 - 18 * reacao) + ')');
+    set('sobrancelha', 'opacity', 1 - reacao);
+    set('susto', 'opacity', reacao);
+    for (const id of ['pupila1','pupila2']) {
+      set(id, 'rx', 17 - 8 * reacao);
+      set(id, 'ry', 39 - 22 * reacao);
+    }
+    const lance = ease((t - 1.36) / .94);
+    const puxao = 5 * Math.sin(10 * t) * (1 - lance) - 1.7 * Math.sin(5 * t) * fim;
+    pose('vara', 'rotate(' + puxao + ' 286 707)');
+    const a = puxao * Math.PI / 180;
+    const pontaX = 286 + 293 * Math.cos(a) + 506 * Math.sin(a);
+    const pontaY = 707 + 293 * Math.sin(a) - 506 * Math.cos(a);
+    const px = 563 + 44 * Math.sin(5 * t) * lance * fim;
+    const py = 1003 - 544 * lance + 17 * Math.cos(8 * t) * fim;
+    set('linha', 'd', 'M' + pontaX + ' ' + pontaY + 'Q' + (621 - 38 * lance) + ' ' + (340 + 194 * (1 - lance)) + ' ' + px + ' ' + (py - 40));
+    pose('pesca', 'translate(' + px + ' ' + py + ') rotate(' + (-9 + 16 * Math.sin(t * 6.3) * fim) + ')');
+    for (let i = 1; i <= 3; i++) {
+      const p = (t * 1.72 + .33 * i) % 1;
+      pose('gota' + i, 'translate(' + (-190 + 78 * i) + ' ' + (184 + 160 * p * p) + ') scale(.73)');
+      set('gota' + i, 'opacity', 1 - p ** 3);
+    }
+    const splash = clip((t - 1.53) / .65);
+    pose('splash', 'translate(545 912) scale(' + Math.sin(splash * Math.PI) + ') translate(-545 -912)');
+    const impacto = 1 - entra((t - 3.13) / .66);
+    pose('espanto','translate(292 267) scale(' + impacto + ') translate(-292 -267)');
+    set('inicio', 'opacity', 1 - ease((t - 1.28) / .24));
+    set('fim', 'opacity', ease((t - 3.19) / .15));
+    const saida = ease((t - 1.26) / .35) * entra((t - 3.23) / .91);
+    pose('legenda', 'translate(0 ' + (326 * saida + 30 * entra(t / .64)) + ')');
+  };
+  window.mostrar(0);
+})();
+</script>
+</html>

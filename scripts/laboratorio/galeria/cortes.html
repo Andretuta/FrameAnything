@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Defendeu com o rabo?!</title>
+<style>
+  @font-face{font-family:Bebas;src:url(/fontes/bebas-neue-latin-400-normal.woff2) format("woff2")}
+  html,body,svg{margin:0;display:block;width:720px;height:1280px;overflow:hidden;background:#241650}
+  text{font:149px Bebas;text-anchor:middle;fill:white;stroke:#211536;paint-order:stroke;
+    stroke-width:21;stroke-linejoin:round;letter-spacing:3px}
+  .tinta{stroke:#211536;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+  .fino{stroke-width:4}
+  .sombra{filter:drop-shadow(0 9px 0 #211536)}
+</style>
+<svg viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="O goleiro felino pula para o lado errado e desvia a bola com a ponta da cauda.">
+  <defs>
+    <linearGradient id="noite" x2="0" y2="1">
+      <stop stop-color="#1b1448"/><stop offset=".42" stop-color="#743bb6"/><stop offset="1" stop-color="#f95892"/>
+    </linearGradient>
+    <linearGradient id="grama" x2=".12" y2="1">
+      <stop stop-color="#42d195"/><stop offset="1" stop-color="#078278"/>
+    </linearGradient>
+    <pattern id="rede" width="66" height="76" patternUnits="userSpaceOnUse">
+      <path d="M0 0L66 76M66 0L0 76" stroke="#ccdbff" stroke-width="3"/>
+    </pattern>
+    <pattern id="torcida" width="106" height="69" patternUnits="userSpaceOnUse">
+      <path fill="#352266" d="M0 0H106V69H0Z"/>
+      <g fill="#faad76"><circle cx="19" cy="18" r="11"/><circle cx="80" cy="47" r="10"/></g>
+      <circle fill="#f85986" cx="52" cy="14" r="12"/><circle fill="#ffee83" cx="88" cy="10" r="9"/>
+      <circle fill="#ebddff" cx="31" cy="48" r="12"/>
+      <path stroke="#713890" stroke-width="16" d="M17 34H65M79 65H110"/>
+    </pattern>
+    <g id="refletor" fill="#fff5c7" stroke="#221449" stroke-width="6">
+      <rect width="194" height="94" rx="9" fill="#5543a3"/>
+      <path stroke="#fffcc8" stroke-width="29" stroke-dasharray="34 10" d="M14 28H184M14 68H184"/>
+      <path d="M92 95V228" fill="none" stroke-width="14"/>
+    </g>
+    <g id="luva" class="tinta">
+      <path fill="#0b9f9b" d="M-21 -2L-19 16L-7 69H19L21 -3Z"/>
+      <rect x="-25" y="34" width="49" height="29" rx="8" fill="#f54468"/>
+      <path fill="#fff8d9" d="M-24 35L-31 3Q-32 -9 -23 -11L-22 -26Q-15 -37 -8 -28Q-3 -39 5 -31Q16 -35 20 -25L21 -6Q35 -19 39 -5Q40 6 19 34Z"/>
+      <path class="fino" d="M-9 -28L-9 -9M6 -29L6 -8M20 -7L11 4" fill="none"/>
+    </g>
+    <g id="chuteira" class="tinta">
+      <path d="M-13 0V55H16V0" fill="#ff9830"/>
+      <path d="M-15 39H16V78H-15Z" fill="#ffde38"/>
+      <path d="M-15 61Q-41 62 -48 78L-47 86L18 85L14 61Z" fill="#6341af"/>
+      <path stroke="white" stroke-width="4" d="M-22 68L-16 73M-12 66L-7 71"/>
+    </g>
+    <path id="curva" d="M0 0"/>
+    <g id="olho">
+      <ellipse cx="0" cy="0" rx="29" ry="35" fill="#fffbe6" class="tinta"/>
+      <g id="pupila">
+        <ellipse rx="13" ry="20" fill="#241531"/>
+        <ellipse rx="4" ry="6" cx="-4" cy="-7" fill="white"/>
+      </g>
+    </g>
+    <g id="bola" class="tinta">
+      <circle r="58" fill="#fffaf0"/>
+      <path fill="#beb6ee" stroke="none" d="M41 -36A57 57 0 0 1 -45 36Q38 58 41 -36"/>
+      <path fill="#26183f" d="M-3 -23L18 -9L11 16H-14L-21 -8ZM-33 -46L-20 -36L7 -45L6 -56Q-17 -59 -33 -46ZM38 -39L36 -16L54 -6L56 -17ZM48 29L25 34L20 52Q40 47 48 29ZM-17 54L-18 35L-40 27L-49 32ZM-56 -11L-37 -12L-35 -33L-49 -29Z" stroke-width="3"/>
+      <path fill="none" class="fino" d="M-3 -23L-7 -40M18 -9L38 -17M12 15L25 35M-14 16L-21 36M-20 -8L-41 -14"/>
+    </g>
+  </defs>
+  <g id="estadio">
+    <path d="M-300 -400H1020V800H-300Z" fill="url(#noite)"/>
+    <use href="#refletor" transform="translate(-21 48) rotate(-13)"/>
+    <use href="#refletor" transform="translate(563 9) rotate(13)"/>
+    <path d="M0 92L167 70L706 711H283ZM720 86L561 64L30 711H446Z" fill="#fffddc" opacity=".13"/>
+    <path d="M-300 250Q360 441 1020 250V785H-300Z" fill="url(#torcida)" stroke="#211536" stroke-width="19"/>
+    <path d="M-300 473Q360 587 1020 473M-300 659Q360 746 1020 659" stroke="#ff6a72" stroke-width="22" fill="none"/>
+    <path d="M-300 729H1020V1540H-300Z" fill="url(#grama)"/>
+    <path d="M-300 870H1020V945H-300ZM-300 1110H1020V1224H-300Z" fill="#274f64" opacity=".2"/>
+    <path d="M-320 813H1050M-65 965H785" stroke="#eeffe9" stroke-width="13"/>
+    <path fill="#201a4b" opacity=".4" d="M46 251H674V804H46Z"/>
+    <path fill="url(#rede)" opacity=".75" d="M46 251H674V804H46Z"/>
+    <path stroke="#20163a" stroke-width="43" fill="none" d="M46 821V233H674V821"/>
+    <path stroke="#c8beff" stroke-width="31" fill="none" d="M46 821V233H674V821"/>
+    <path stroke="#fffbe2" stroke-width="19" fill="none" d="M42 821V229H670V821"/>
+  </g>
+  <ellipse id="sombra" cx="360" cy="813" rx="131" ry="24" fill="#182043" opacity=".43"/>
+  <g fill="none" stroke-linecap="round">
+    <use href="#curva" stroke="#211536" stroke-width="54"/>
+    <use href="#curva" stroke="#ff952f" stroke-width="39"/>
+    <use href="#curva" stroke="#9a4024" stroke-width="39" stroke-linecap="butt" stroke-dasharray="20 42"/>
+  </g>
+  <g id="gato">
+    <use id="peE" href="#chuteira"/>
+    <use id="peD" href="#chuteira"/>
+    <use id="bracoE" href="#luva"/>
+    <use id="bracoD" href="#luva"/>
+    <g class="tinta">
+      <path fill="#422f83" d="M-53 32L-63 81L-9 88L0 73L9 88L63 81L53 32Z"/>
+      <path fill="#46edc2" d="M-33 -48L-76 -36L-90 17L-58 20L-54 56H54L58 20L90 17L76 -36L33 -48Z"/>
+      <path stroke="#118b8c" fill="none" stroke-width="11" d="M-47 15L0 36L47 15"/>
+      <path fill="#ffe136" d="M-22 -6L0 -16L22 -6V15L0 30L-22 15Z" stroke-width="5"/>
+      <path fill="#211536" stroke="none" d="M-10 0H10L-2 21H-10L2 5H-10Z"/>
+    </g>
+    <g id="cabeca">
+      <g class="tinta">
+        <path fill="#ff982d" d="M-90 -35L-82 -108Q-76 -113 -34 -64Q-4 -73 29 -65Q72 -115 79 -107L88 -36Q110 2 88 39Q52 80 0 73Q-59 78 -91 41Q-109 11 -90 -35Z"/>
+        <path fill="#f66971" d="M-75 -52L-73 -86L-48 -58ZM46 -57L69 -84L73 -51Z" stroke-width="4"/>
+        <path fill="#9c421e" stroke="none" d="M-30 -63L-20 -38L-11 -65ZM-6 -66L1 -37L12 -66ZM19 -63L27 -39L37 -65ZM-95 0L-73 12L-96 16ZM95 0L73 12L96 16Z"/>
+        <path fill="#fff0bd" stroke="none" d="M-71 33Q-44 -2 0 22Q45 -3 73 32Q53 68 0 70Q-51 67 -71 33Z"/>
+        <g id="olhos">
+          <use href="#olho" x="-36" y="-8"/>
+          <use href="#olho" x="36" y="-8"/>
+        </g>
+        <path id="boca" fill="#72254b" d="M-25 36Q0 49 25 36Q0 55 -25 36Z" stroke-width="4"/>
+        <path d="M-11 20L0 28L11 20Z" fill="#45192f" stroke-width="5"/>
+        <path stroke-width="4" d="M-65 25L-107 20M-63 34L-107 42M65 25L107 20M63 34L107 42"/>
+      </g>
+    </g>
+  </g>
+  <g id="impacto" transform="translate(462 515)">
+    <path d="M0 -115L25 -45L101 -75L54 -17L135 14L54 31L77 110L17 59L-26 132L-36 47L-116 79L-65 13L-119 -38L-45 -30L-65 -101L-15 -55Z" fill="#ffdc22" stroke="#231637" stroke-width="7"/>
+    <path d="M0 -80L23 -21L77 5L21 22L0 79L-20 20L-83 0L-20 -25Z" fill="white"/>
+  </g>
+  <path id="rastro" stroke="#ffffcd" fill="none" stroke-linecap="round" opacity=".71" stroke-width="16"/>
+  <use href="#bola" id="chute"/>
+  <g id="susto" class="tinta" fill="#ffdc2d">
+    <path d="M557 196L599 200L580 285H555ZM620 219L662 232L614 301L591 290Z"/>
+    <circle r="15" cx="561" cy="316"/><circle r="14" cx="601" cy="327"/>
+  </g>
+  <g class="sombra">
+    <text id="antes" x="360" y="1181" textLength="525" lengthAdjust="spacingAndGlyphs">É PÊNALTI!</text>
+    <text id="durante" x="360" y="1135" textLength="550" lengthAdjust="spacingAndGlyphs">DEFENDEU!</text>
+    <g id="depois">
+      <text x="360" y="1041" textLength="323" lengthAdjust="spacingAndGlyphs">COM O</text>
+      <text x="360" y="1194" style="fill:#ffda27;font-size:182px" textLength="492" lengthAdjust="spacingAndGlyphs">RABO?!</text>
+    </g>
+  </g>
+</svg>
+
+<script type="module">
+const nome=id=>document.querySelector('#'+id);
+const mover=(id,v)=>nome(id).setAttribute('transform',v);
+const aparece=(id,v)=>nome(id).setAttribute('visibility',v?'visible':'hidden');
+const pos=(x,y)=>'translate('+x+' '+y+')';
+const gira=r=>' rotate('+r+')';
+const escala=s=>' scale('+s+')';
+function curva(a,b,t) {
+  const p=Math.max(0,Math.min(1,(t-a)/(b-a)));
+  return p*p*(3-2*p);
+}
+function membro(id,x,y,angulo,lado) {
+  mover(id,pos(x,y)+gira(angulo)+' scale('+lado+' 1)');
+}
+window.mostrar=function mostrar(tempo) {
+  const t=Math.min(4.35,tempo);
+  const corte=t>=2.80;
+  const salto=curva(.54,1.55,t);
+  const queda=curva(1.92,2.66,t);
+  const toque=curva(1.73,2.03,t);
+  const reagir=curva(2.8,3.12,t);
+  const parar=curva(3.38,4.21,t);
+  const pulso=Math.sin(Math.PI*curva(2.8,3.43,t));
+  const a=corte?-.035+pulso*.092:-.60*salto+.33*queda;
+  const x=corte?330:360-135*salto;
+  const y=corte?695-23*pulso:635-75*salto+106*queda;
+  const s=corte?1.84+.13*reagir:1.05;
+  mover('estadio',corte?'translate(-108 -55) scale(1.30)':'translate(0 0)');
+  mover('gato',pos(x,y)+gira(a*180/Math.PI)+escala(s));
+  mover('cabeca',pos(0,-100)+gira(corte?6+pulso*5-10*parar:15*salto-5));
+  mover('sombra',pos(x-360,0)+escala(corte?1.4:1));
+  aparece('sombra',!corte);
+  membro('peE',-27,71,22+salto*17,1);
+  membro('peD',27,71,-16-salto*35,-1);
+  membro('bracoE',-100-(corte?5:23*salto),corte?-57+pulso*9:-33-24*salto,-43,1);
+  membro('bracoD',97+(corte?5:20*salto),corte?-24:-38+salto*9,53,-1);
+
+  const tx=x+s*(36*Math.cos(a)-39*Math.sin(a));
+  const ty=y+s*(36*Math.sin(a)+39*Math.cos(a));
+  const pontaX=corte?596+pulso*18:563-130*salto+61*toque;
+  const pontaY=corte?441+20*parar:665-164*salto-99*toque+150*queda;
+  nome('curva').setAttribute('d','M'+tx+' '+ty+' C'+(tx+135)+' '+(ty+93)+' '+
+    (pontaX+52)+' '+(pontaY+82)+' '+pontaX+' '+pontaY);
+  for (const [i,largura] of [54,39,39].entries())
+    document.querySelectorAll('use[href="#curva"]')[i].setAttribute('stroke-width',largura*(corte?1.34:1));
+  const olhar=corte?10-4*parar:8*salto;
+  mover('pupila',pos(olhar,corte?-4:8));
+  const piscar=Math.max(0,1-Math.abs(t-3.56)*11);
+  mover('olhos','scale(1 '+(1-.9*piscar)+')');
+  nome('boca').setAttribute('d',corte
+    ? 'M-22 34Q0 '+(29-3*parar)+' 22 34C27 75 -27 75 -22 34Z'
+    : 'M-25 36Q0 49 25 36Q0 55 -25 36Z');
+
+  // A ponta da cauda toca a bola no quadro 52. A defesa troca a direção do chute.
+  const hit=52/30;
+  const u=Math.min(1,t/hit), v=Math.max(0,t-hit);
+  const bx=202+294*u+436*v;
+  const by=1002-478*u-576*v+129*v*v;
+  const raio=91-50*u;
+  mover('chute',pos(bx,by)+gira(328*t)+escala(raio/58));
+  aparece('chute',!corte);
+  aparece('rastro',t>.44&&!corte);
+  const dx=v>0?86:51,dy=v>0?94:91;
+  nome('rastro').setAttribute('d','M'+(bx-dx)+' '+(by+dy)+'L'+bx+' '+by+
+    ' M'+(bx-dx-28)+' '+(by+dy-12)+'l32 -46');
+  const explosao=Math.sin(Math.PI*curva(hit-.025,hit+.33,t));
+  mover('impacto',pos(463,516)+escala(explosao));
+  aparece('impacto',explosao>.01);
+  aparece('susto',corte);
+  mover('susto',pos(596,267)+escala(1+.17*pulso)+pos(-596,-267));
+  aparece('antes',t<1.43);
+  aparece('durante',t>=hit&&!corte);
+  aparece('depois',corte);
+};
+</script>
+</html>

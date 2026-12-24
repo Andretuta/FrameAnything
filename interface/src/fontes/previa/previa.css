@@ -1,0 +1,120 @@
+/* Fontsource. Subconjuntos latinos. Origem e avisos em docs/FONTES-INTERFACE.md. */
+@font-face {
+  font-family: "Anton";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./anton-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Archivo Black";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./archivo-black-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Arimo";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./arimo-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Baloo 2";
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("./baloo-2-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bangers";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./bangers-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bebas Neue";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./bebas-neue-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("./jetbrains-mono-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Luckiest Guy";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./luckiest-guy-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("./montserrat-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Oswald";
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./oswald-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Permanent Marker";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./permanent-marker-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./poppins-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("./poppins-latin-800-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Rubik";
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("./rubik-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Sora";
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("./sora-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "TikTok Sans";
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("./tiktok-sans-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Titan One";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./titan-one-latin-400-normal.woff2") format("woff2");
+}

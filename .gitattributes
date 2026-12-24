@@ -1,0 +1,4 @@
+# Keep the shipped prompts and their migration samples identical across checkouts.
+/server/ia/instrucoes*.md text eol=lf
+/server/ia/fixtures/instrucoes*.md text eol=lf
+/recursos/skills/**/*.md text eol=lf

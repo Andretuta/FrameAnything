@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FrameAnything · Edit video in chat</title>
+<link rel="icon" type="image/svg+xml" href="../interface/src/estilo/marca.svg">
+<style>
+:root{color-scheme:dark;--foreground:#fffaf3;--muted-foreground:#c4bfba;--border:#40403e;--ring:#ff9e64;--secondary:#30302f;--radius:9px;background:#111212}
+main{margin:auto;width:min(1240px,94vw,max(650px,calc((100dvh - 232px) * 16 / 9)));padding:16px 0 28px}
+header{display:flex;align-items:center;gap:8px;margin:0 0 15px}
+h1{font:700 18px/1.3 system-ui;letter-spacing:-.05em;margin:0}
+header a{margin-left:auto;color:inherit;text-underline-offset:4px;text-decoration-color:#aa9c90;font-size:13px;display:inline-flex;align-items:center;min-height:36px}
+header a:hover{color:#ff9e64}
+a:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+@media(max-width:500px){main{width:92vw;padding-top:8px}header{margin-bottom:8px}h1{font-size:16px}header a{font-size:12px}}
+*{box-sizing:border-box}
+html,body,figure{margin:0;padding:0}
+body{font:14px/1.36 var(--font-sans,system-ui);color:var(--foreground)}
+video{display:block;max-width:100%;height:auto;width:100%;aspect-ratio:16/9;border-radius:var(--radius,10px);background:#111;object-fit:contain}
+video::cue{font:normal 86% var(--font-sans,system-ui)}
+button{color:inherit;font:inherit;border:0;background:none;cursor:pointer;text-align:left;letter-spacing:-.014em;appearance:none;touch-action:manipulation}
+button:focus-visible,video:focus-visible{outline:2px solid var(--ring,currentColor);outline-offset:2px}
+#segments{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:18px;margin-top:11px;}
+#segments button{border-top:1px solid var(--border,#8886);padding:10px 0;align-items:center;display:flex;gap:9px;position:relative;min-height:44px;font-size:14px;}
+#segments button::before{position:absolute;content:"";inset:-1px 0 auto 0;height:2px;background:#f68136;transform-origin:left;transform:scaleX(var(--completion,0))}
+time{font:12px var(--font-mono,monospace);letter-spacing:-.035em;color:var(--muted-foreground,currentColor)}
+#segments button[aria-current=true]{font-weight:700}
+#segments button[aria-current=true] time{color:var(--foreground)}
+#segments button:hover span{text-decoration:underline;text-underline-offset:4px}
+footer{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:38px;margin-top:5px}
+#listen{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:37px;font-size:13px;font-weight:560;border:1px solid var(--border,#8886);border-radius:var(--radius,9px);padding:6px 11px;line-height:1.2}
+#listen svg{display:block;height:17px;width:18px;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.7;fill:none}
+#listen[aria-pressed=false] .waves,#listen[aria-pressed=true] .cross{display:none}
+#listen:hover{background-color:var(--secondary)}
+#time{font:12px var(--font-mono,monospace);white-space:nowrap;color:var(--muted-foreground,currentColor)}
+#time b{color:var(--foreground);font-weight:620}
+@media(max-width:650px){#segments{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:15px;margin-top:9px}#segments button{font-size:13px;padding:8px 0;gap:8px}}
+@media(max-width:285px){#segments button{font-size:12px;flex-direction:column;align-items:start;gap:2px}#time{font-size:11px}footer{gap:5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../interface/src/estilo/marca.svg" width="24" height="24" alt="">
+  <h1>Frame<span style="color:#ff963e">Anything</span></h1>
+  <a href="FrameAnything.mp4" download>Download MP4</a>
+</header>
+<figure>
+  <video controls muted playsinline preload="auto" poster="poster.jpg" width="1920" height="1080" aria-label="FrameAnything, Orbit Vinyl Night. Product film in English.">
+    <source src="FrameAnything.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English">
+    <a href="FrameAnything.mp4">Play the film</a>
+  </video>
+  <figcaption>
+    <nav id="segments" aria-label="Jump to a chapter"></nav>
+    <footer>
+      <button id="listen" aria-pressed="false" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="cross" d="M16 10l5 5m0-5-5 5"/></svg>
+        <span>Sound off</span>
+      </button>
+      <span id="time"><b>00:00</b> &nbsp;/&nbsp; 00:52</span>
+    </footer>
+  </figcaption>
+</figure>
+</main>
+<!-- Inline captions also work in a local file without a server. -->
+<script type="text/vtt" id="english">
+WEBVTT
+
+00:00:00.000 --> 00:00:02.200
+[Stylus drops. A funk groove starts.]
+FrameAnything. Edit video in chat.
+
+00:00:02.520 --> 00:00:04.380
+[Keys click. Backspace replaces 5 with 6.]
+
+00:00:04.380 --> 00:00:07.920
+Make a 6s teaser for Orbit Vinyl Night.
+[Enter]
+
+00:00:08.160 --> 00:00:10.040
+Which look fits Orbit Vinyl Night?
+
+00:00:10.080 --> 00:00:11.920
+[Click] Bold poster. Send answer.
+
+00:00:12.080 --> 00:00:14.230
+[A record scratch and paper flicks.]
+39 video styles.
+
+00:00:14.260 --> 00:00:17.850
+[Four covers flip to the beat.]
+Orbit Vinyl Night.
+
+00:00:18.080 --> 00:00:20.780
+[A draft appears in chat.]
+Edit in chat.
+
+00:00:21.260 --> 00:00:24.290
+[Typing adds the time to the poster.]
+FRIDAY 8 PM
+
+00:00:24.840 --> 00:00:27.110
+Preview motion.
+[Click] Open a seam.
+
+00:00:27.170 --> 00:00:29.870
+[Two clicks] Advancing matte.
+Moving bands.
+
+00:00:30.120 --> 00:00:33.750
+Mix the sound.
+[Music drops to 28% and swells back.]
+
+00:00:34.340 --> 00:00:38.420
+Compare edits. The divider reveals
+the color version and new caption.
+
+00:00:38.720 --> 00:00:40.090
+Save &amp; export MP4.
+
+00:00:40.130 --> 00:00:42.670
+[Click] Add Feed 4:5 to Portrait 9:16.
+
+00:00:42.720 --> 00:00:44.140
+[Double click. Export time compressed.]
+
+00:00:44.320 --> 00:00:47.220
+[Both MP4s play side by side.]
+One cut. Two sizes.
+
+00:00:47.280 --> 00:00:49.910
+[The record spins in both formats.]
+Saved locally.
+
+00:00:50.050 --> 00:00:51.980
+[The last chord rings out.]
+FrameAnything. From chat to final cut.
+</script>
+<script>
+const parts=[[0,'Brief'],[12,'Styles'],[18,'Edit in chat'],[25,'Motion'],[30,'Audio'],[34,'Compare'],[39,'Export'],[44,'Results']];
+const film=document.querySelector('video');
+const text = document.querySelector('#english').textContent.trim();
+const url = URL.createObjectURL(new Blob([text + '\n'], {type: 'text/vtt'}));
+film.querySelector('track').src = url;
+const display=document.querySelector('#time b');
+const clock=sec=>'00:'+String(Math.floor(sec)).padStart(2,'0');
+const playFilm=()=>{const promise=film.play();if(promise)promise.catch(()=>{});};
+const buttons=parts.map(([sec,label],i)=>{
+  const b=document.createElement('button');
+  b.type='button';
+  b.setAttribute('aria-label','Play '+label+' from '+sec+' seconds');
+  b.innerHTML='<time>'+clock(sec)+'</time><span>'+label+'</span>';
+  b.onclick=()=>{film.currentTime=sec;playFilm();};
+  document.querySelector('#segments').appendChild(b);
+  return b;
+});
+function sync(){
+  display.textContent=clock(Math.min(52,film.currentTime));
+  buttons.forEach((b,i)=>{
+    const start=parts[i][0],end=parts[i+1]?.[0]??52;
+    const ratio=(film.currentTime-start)/(end-start);
+    const active=ratio>=0&&ratio<1;
+    b.setAttribute('aria-current',String(active));
+    b.style.setProperty('--completion',active?Math.max(.06,ratio):0);
+  });
+}
+const toggle=document.querySelector('#listen');
+function state(){
+  const audible=!film.muted&&film.volume>0;
+  toggle.querySelector('span').textContent=audible?'Sound on':'Sound off';
+  toggle.setAttribute('aria-pressed',String(audible));
+}
+toggle.onclick=()=>{
+  if(film.volume===0){film.volume=.75;film.muted=false;}else film.muted=!film.muted;
+  state(); if(!film.muted)playFilm();
+};
+film.addEventListener('timeupdate',sync);
+film.addEventListener('seeked',sync);
+film.addEventListener('volumechange',state);
+sync();state();
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)playFilm();
+</script>
+</body>
+</html>

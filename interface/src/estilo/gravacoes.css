@@ -1,0 +1,256 @@
+/* A superfície do diálogo vem de materiais.css. O vídeo tem fundo neutro e
+   nenhum filtro, relevo ou grão sobre os pixels da entrega. */
+:scope.st-grv {
+  width:min(620px,calc(100vw - 26px));max-width:none;max-height:calc(100dvh - 36px);
+  font-size:14px;line-height:1.48;font-variant-numeric:tabular-nums;
+}
+:scope.st-grv[data-fila=true] { width:min(880px,calc(100vw - 26px)) }
+:scope.st-grv[data-fila=true]:not(:has(.st-grv-lista)) {width:min(635px,calc(100vw - 26px))}
+:where(h2,h3,p,dl,dd) {margin:0}
+h2 {font-size:21px;letter-spacing:-.035em;line-height:1.3}
+h3 {font-size:18px;letter-spacing:-.025em;line-height:1.32;overflow-wrap:anywhere}
+small {font-size:12px;color:var(--st-muted)}
+.st-dialog-head {padding:17px 22px;gap:10px;flex:none}
+.st-dialog-head small {font-weight:650;color:var(--st-accent);display:block;margin-bottom:2px}
+.st-grv-corpo {display:grid;gap:18px;padding:20px 22px;overflow:auto;min-height:0;overscroll-behavior:contain}
+.st-grv-corpo>* {min-width:0}
+.st-grv-comandos,.st-grv-rodape,.st-grv-titulo,.st-grv-som,.st-grv-ficha label,.st-grv-etapa,.st-grv-etapa span,.st-grv-recibo>strong {
+  display:flex;align-items:center;gap:9px
+}
+.st-grv-titulo,.st-grv-etapa {justify-content:space-between}
+.st-grv-link {
+  min-height:32px;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:none;
+  color:var(--st-muted);font:inherit;font-weight:600;font-size:12px;text-decoration:none;cursor:pointer;
+  border:none;border-radius:8px;padding:4px;
+}
+.st-grv-link:is(:hover,:focus-visible,[aria-pressed=true]) { color:var(--st-accent) }
+.st-grv-rodape {justify-content:flex-end;border-top:1px solid var(--st-border);padding:14px 22px;flex-wrap:wrap;flex:none}
+.st-grv-rodape>small {margin-right:auto;flex:1 1 135px}
+.st-grv-rodape .st-btn {min-height:38px}
+.st-grv-fichas {border-bottom:1px solid var(--st-border);padding-bottom:16px}
+.st-grv-lote {margin-top:-10px;max-height:min(32dvh,246px);overflow:auto;padding-right:10px;scrollbar-gutter:stable}
+.st-grv-ficha + .st-grv-ficha {border-top:1px solid var(--st-border);margin-top:10px;padding-top:10px}
+.st-grv-ficha label>span,.st-grv-som div {flex:1;display:grid;min-width:0;overflow-wrap:anywhere;gap:2px}
+.st-grv-ficha label strong {font-size:15px}
+.st-grv-ficha label svg,.st-grv-recibo>strong svg {color:var(--st-accent);flex:none}
+.st-grv-ficha p,.st-grv-ficha details,.st-grv-trabalho p {color:var(--st-muted);font-size:13px;margin-top:7px}
+.st-grv-ficha p.st-grv-problema,.st-grv-trabalho p.st-grv-problema,.st-grv-avisos {color:var(--st-accent-hover)}
+.st-grv-ficha summary {cursor:pointer}
+.st-grv-pendentes {margin-top:9px}
+.st-grv-pendentes>summary {color:var(--st-muted);cursor:pointer;font-size:13px;line-height:32px}
+.st-grv-pendentes>summary:hover {color:var(--st-text)}
+.st-grv-pendentes[open]>summary {margin-bottom:6px}
+.st-grv-titulo {flex-wrap:wrap}
+.st-grv-titulo small {flex:1 1 160px}
+.st-grv-avisos {padding:9px 22px;background:#100e0b5c;max-height:20dvh;overflow:auto;overflow-wrap:anywhere}
+.st-grv-formatos {padding:0;border:0;margin:0}
+.st-grv-formatos legend {font-weight:700;padding:0;margin:0 0 10px}
+.st-grv-formatos>div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.st-grv-formatos>div button,.st-grv-lista button {
+  position:relative;padding:12px;display:flex;gap:10px;align-items:center;
+  border:1px solid var(--st-border-strong);border-radius:13px;background:var(--st-chapa);
+  color:var(--st-text);font:inherit;cursor:pointer;text-align:left;box-shadow:var(--st-relevo);
+}
+.st-grv-formatos>div button:hover,.st-grv-lista button:hover {border-color:var(--st-muted)}
+.st-grv-formatos>div button[aria-pressed=true],.st-grv-lista button[aria-pressed=true] {
+  border-color:var(--st-accent);box-shadow:inset 0 0 0 1px var(--st-accent);
+  background:linear-gradient(#ff9d3514,#ff9d350a),var(--st-chapa)
+}
+.st-grv-formatos strong,.st-grv-formatos small {display:block;font-size:12px}
+.st-grv-formatos small {margin-top:2px;font-size:11px}
+.st-grv-formatos svg {position:absolute;right:8px;bottom:10px;color:var(--st-accent)}
+.st-grv-formatos button[aria-pressed=false] svg {visibility:hidden}
+.st-grv-formatos .st-grv-link {position:relative;padding-inline:0;margin-top:4px}
+.st-grv-formatos .st-grv-link svg {position:static}
+.st-grv-moldura {width:26px;height:32px;display:grid;place-items:center;flex:none}
+.st-grv-moldura i {width:100%;max-height:32px;display:block;border:1.7px solid currentColor;border-radius:3px}
+.st-grv-formatos button:first-child i,.st-grv-formatos button:nth-child(2) i {height:32px;width:auto}
+[aria-pressed=true] .st-grv-moldura {color:var(--st-accent)}
+.st-grv-som {gap:14px;padding:2px 0}
+.st-grv-som>svg {color:var(--st-muted)}
+.st-grv-switch {border:1px solid var(--st-border-strong);background:var(--st-surface-3);height:25px;width:44px;flex:none;
+  display:flex;align-items:center;justify-content:flex-start;border-radius:18px;padding:3px;cursor:pointer}
+.st-grv-switch span {display:block;border-radius:50%;width:17px;height:17px;background:var(--st-text)}
+.st-grv-switch[aria-checked=true] {background:var(--st-accent);justify-content:flex-end}
+.st-grv-switch[aria-checked=true] span {background:#221609}
+.st-grv-termo,.st-grv-nota {display:flex;gap:9px;font-size:13px;align-items:flex-start}
+.st-grv-nota {color:var(--st-muted);font-size:12px}
+.st-grv-nota svg {flex:none;margin-top:1px}
+input[type=checkbox] {accent-color:var(--st-accent);width:17px;height:17px;flex:none}
+.st-grv-historico {display:grid;gap:20px}
+.st-grv-historico:has(.st-grv-lista) {grid-template-columns:minmax(160px,215px) minmax(0,1fr)}
+.st-grv-lista {display:flex;flex-direction:column;gap:6px;overflow:auto;max-height:min(56dvh,480px);padding:4px}
+.st-grv-lista button {flex:none;display:grid;gap:3px;grid-template-columns:minmax(0,1fr);padding:11px 13px}
+.st-grv-lista b {font-size:13px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.st-grv-lista span,.st-grv-lista small {font-size:11px}
+.st-grv-lista span {color:var(--st-accent-hover)}
+.st-grv-lista-motores {color:var(--st-muted);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.st-grv-trabalho {min-width:0}
+.st-grv-motores-usados {
+  display:grid;gap:6px;margin-top:10px;padding:10px 12px;border:1px solid var(--st-border);
+  border-radius:12px;background:var(--st-chapa);min-width:0
+}
+.st-grv-motores-usados strong {display:flex;align-items:center;gap:6px;font-size:12px;color:var(--st-muted)}
+.st-grv-motores-usados strong svg {color:var(--st-accent);flex:none}
+.st-grv-motores-usados ul {list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.st-grv-motores-usados li {
+  display:flex;align-items:baseline;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;
+  font-size:12px;min-width:0
+}
+.st-grv-motores-usados li .st-mono {font-size:12px;color:var(--st-accent-hover);overflow-wrap:anywhere}
+.st-grv-etapa {margin:24px 0 12px;font-weight:600}
+.st-grv-trabalho progress {display:block;width:100%;height:8px;border:0;accent-color:var(--st-accent)}
+.st-grv-trabalho>.st-grv-comandos {margin-top:20px;flex-wrap:wrap}
+.st-grv-vazia {padding:32px 12px;text-align:center;justify-items:center;gap:12px;display:grid}
+.st-grv-vazia p {color:var(--st-muted);width:min(350px,100%);font-size:13px}
+.st-grv-entrega {display:grid;grid-template-columns:minmax(0,1fr) minmax(215px,1fr);gap:20px;margin-top:16px;align-items:center}
+.st-grv-reprodutor {position:relative;display:grid;min-width:0;place-items:center;border-radius:14px;overflow:hidden;background:#08090a}
+.st-grv-reprodutor video {width:100%;max-height:min(50dvh,444px);display:block;aspect-ratio:9/16;object-fit:contain}
+.st-grv-reprodutor video:fullscreen {height:100%;max-height:none}
+.st-grv-recibo {display:flex;flex-direction:column;gap:10px;min-width:0}
+.st-grv-alternar {display:flex;gap:6px}
+.st-grv-alternar button[aria-pressed=true] {border-color:var(--st-accent);color:var(--st-accent-hover)}
+.st-grv-recibo dl {font-size:12px;margin:0 0 6px}
+.st-grv-recibo dl div {display:flex;justify-content:space-between;gap:4px;border-bottom:1px solid var(--st-border);padding:8px 0}
+.st-grv-recibo dt {color:var(--st-muted)}
+.st-grv-recibo dd {text-align:right;margin:0}
+.st-grv-recibo a {text-decoration:none}
+.st-grv-disco {display:grid;gap:6px;font-size:13px;font-weight:650}
+.st-grv-disco .st-select {min-height:40px;width:100%;font-variant-numeric:tabular-nums}
+.st-grv-disco small {font-weight:400}
+.st-grv-motores {
+  display:grid;gap:10px;border:1px solid var(--st-border);border-radius:14px;
+  padding:13px 15px;background:var(--st-chapa);font-size:13px;min-width:0
+}
+.st-grv-motores-topo {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;min-width:0}
+.st-grv-motores-topo strong {display:inline-flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:14px;min-width:0}
+.st-grv-motores-topo strong svg {color:var(--st-accent);flex:none}
+.st-grv-motores-acoes {display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;min-width:0}
+.st-grv-tag {
+  font-size:11px;font-weight:650;line-height:1.2;padding:2px 7px;border-radius:999px;
+  border:1px solid var(--st-border-strong);color:var(--st-accent-hover);background:var(--st-surface-2)
+}
+.st-grv-tag-3d {border-color:var(--st-accent);color:var(--st-accent-hover);background:color-mix(in srgb,var(--st-accent) 14%,var(--st-surface-2))}
+.st-grv-motores-nota,.st-grv-motores-status,.st-grv-motores-caminho {overflow-wrap:anywhere;line-height:1.45}
+.st-grv-motores-estado {display:grid;gap:6px;min-width:0}
+.st-grv-motores-chips {display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.st-grv-motor-chip {
+  font-size:11px;line-height:1.35;padding:3px 8px;border-radius:8px;border:1px solid var(--st-border);
+  background:var(--st-surface-2);color:var(--st-muted);max-width:100%;overflow-wrap:anywhere
+}
+.st-grv-motor-chip[data-pronto=true] {border-color:var(--st-accent);color:var(--st-accent-hover)}
+.st-grv-motores-atalho {
+  min-height:24px;padding:2px 4px;vertical-align:baseline;text-decoration:underline;
+  text-underline-offset:2px;color:var(--st-accent)
+}
+.st-grv-motores-lista,.st-grv-motor-grupo {display:grid;gap:8px;min-width:0}
+.st-grv-motores-lista {gap:10px}
+.st-grv-motor-grupo + .st-grv-motor-grupo {border-top:1px solid var(--st-border);padding-top:10px}
+.st-grv-motor-video {display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;min-width:0}
+.st-grv-motor-video b {font-size:13px;overflow-wrap:anywhere}
+.st-grv-motor-cena {
+  display:grid;grid-template-columns:minmax(88px,auto) minmax(0,1fr);align-items:center;
+  gap:6px 12px;min-width:0
+}
+.st-grv-motor-cena[data-detalhe=true] {
+  padding:9px 11px;border:1px solid var(--st-border);border-radius:11px;background:var(--st-surface-2)
+}
+.st-grv-motor-cena[data-bloqueado=true] {border-color:color-mix(in srgb,var(--st-accent) 45%,var(--st-border))}
+.st-grv-motor-cena label,.st-grv-motor-cena-rotulo {
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;font-weight:600;min-width:0
+}
+.st-grv-motor-travado {
+  display:flex;align-items:center;gap:7px;min-height:38px;padding:6px 11px;border-radius:10px;
+  border:1px solid var(--st-border-strong);background:var(--st-chapa);color:var(--st-text);
+  font-size:12px;font-weight:600;min-width:0;max-width:100%;overflow-wrap:anywhere
+}
+.st-grv-motor-travado svg {color:var(--st-accent);flex:none}
+.st-grv-quadro {grid-column:1/-1;min-width:0;font-size:12px}
+.st-grv-quadro summary {cursor:pointer;padding:5px 0;color:var(--st-accent);font-weight:600}
+.st-grv-quadro-controles {display:flex;align-items:end;flex-wrap:wrap;gap:8px 12px;padding:4px 0}
+.st-grv-quadro-controles label {display:grid;gap:4px;flex:1 1 180px;min-width:0}
+.st-grv-quadro input {width:100%;accent-color:var(--st-accent)}
+.st-grv-quadro small {display:block;color:var(--st-muted);line-height:1.45}
+.st-grv-quadro img {display:block;margin-top:8px;max-width:100%;max-height:360px;border-radius:9px;border:1px solid var(--st-border)}
+.st-grv-motor-escolha {grid-column:1/-1;display:grid;gap:4px;min-width:0;padding-top:2px}
+.st-grv-motor-escolha-topo {display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;min-width:0;font-size:12px}
+.st-grv-motor-ia-badge {font-weight:650;color:var(--st-text)}
+.st-grv-motor-ia-id {font-size:12px;color:var(--st-accent-hover);overflow-wrap:anywhere}
+.st-grv-motor-manual {
+  font-size:11px;font-weight:600;padding:1px 6px;border-radius:999px;border:1px solid var(--st-border-strong);
+  color:var(--st-muted);background:var(--st-chapa)
+}
+.st-grv-motor-voltar-ia {min-height:26px;padding:2px 4px;text-decoration:underline;text-underline-offset:2px;color:var(--st-accent)}
+.st-grv-motor-motivo {margin:0;font-size:12px;line-height:1.45;color:var(--st-muted);overflow-wrap:anywhere}
+.st-grv-motor-bloqueio {grid-column:1/-1;margin:0;font-size:12px;line-height:1.45;color:var(--st-accent-hover);overflow-wrap:anywhere}
+.st-grv-motores-bloqueio {
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;
+  padding:10px 12px;border-radius:11px;border:1px solid color-mix(in srgb,var(--st-accent) 45%,var(--st-border));
+  background:#100e0b5c;min-width:0
+}
+.st-grv-motores-bloqueio-texto {
+  display:flex;align-items:flex-start;gap:8px;flex:1 1 180px;min-width:0;font-size:12px;line-height:1.45;
+  color:var(--st-accent-hover);overflow-wrap:anywhere
+}
+.st-grv-motores-bloqueio-texto svg {flex:none;margin-top:1px}
+.st-grv-btn-config {min-height:34px;flex:none}
+.st-grv-motores .st-select {min-height:38px;width:100%;min-width:0;max-width:100%;text-overflow:ellipsis}
+.st-grv-privacidade {
+  display:grid;gap:7px;border:1px solid var(--st-border);border-radius:14px;
+  padding:13px 15px;background:var(--st-chapa);font-size:13px;min-width:0
+}
+.st-grv-privacidade strong {display:flex;align-items:center;gap:8px;font-size:14px}
+.st-grv-privacidade strong svg {color:var(--st-accent);flex:none}
+.st-grv-privacidade .st-grv-termo {min-height:36px;cursor:pointer}
+.st-grv-opcoes {display:flex;gap:6px;flex-wrap:wrap}
+.st-grv-opcoes .st-btn {flex:1;min-width:112px;min-height:38px;justify-content:center}
+.st-grv-opcoes .st-btn[aria-pressed=true] {color:var(--st-accent-hover);border-color:var(--st-accent)}
+.st-grv-limites {display:grid;grid-template-columns:50px minmax(0,1fr);align-items:center;gap:8px 16px}
+.st-grv-limites small {grid-column:1/-1}
+.st-grv-limites label {display:grid;gap:1px;font-size:12px;font-weight:600}
+.st-grv-limites input {width:100%;min-height:28px;accent-color:var(--st-accent)}
+.st-grv-diagrama {height:88px;border-radius:7px;overflow:hidden;position:relative;border:1px solid var(--st-muted)}
+.st-grv-diagrama i {position:absolute;inset-inline:0;min-height:1px;background:var(--st-accent)}
+@media(pointer:coarse) {
+  .st-grv-privacidade .st-grv-termo,.st-grv-opcoes .st-btn,.st-grv-limites input,.st-grv-motores .st-select,.st-grv-btn-config {min-height:44px}
+  .st-grv-motores-atalho,.st-grv-motor-voltar-ia {min-height:36px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .st-grv-giro {animation:st-grv-rodar 1.2s linear infinite}
+}
+@keyframes st-grv-rodar {to{transform:rotate(1turn)}}
+@media(max-width:760px) {
+  .st-grv-historico:has(.st-grv-lista) {grid-template-columns:minmax(0,1fr);gap:12px}
+  .st-grv-lista {flex-direction:row;width:100%}
+  .st-grv-lista button {width:170px}
+}
+@media(max-width:600px){
+  :scope.st-grv {max-height:calc(100dvh - 16px)}
+  .st-grv-corpo {padding:14px;gap:14px}
+  .st-grv-rodape,.st-dialog-head {padding:12px 14px;gap:6px}
+  .st-grv-rodape small {flex:1 1 100%}
+  .st-dialog-head h2 {font-size:17px}
+  .st-dialog-head .st-btn {padding-inline:8px}
+  .st-grv-formatos>div {grid-template-columns:minmax(0,1fr);gap:6px}
+  .st-grv-formatos>div button {padding:8px 12px;gap:16px}
+  .st-grv-formatos>div button>span:nth-child(2) {display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
+  .st-grv-formatos>div svg {bottom:auto;right:12px}
+  .st-grv-entrega {grid-template-columns:minmax(0,1fr);gap:14px}
+  .st-grv-reprodutor video {max-height:35dvh}
+  .st-grv-recibo .st-btn {order:-1}
+  .st-grv-rodape .st-btn {min-height:40px}
+}
+@media(max-width:480px){
+  .st-grv-motores {padding:11px 12px;gap:9px}
+  .st-grv-motor-cena {grid-template-columns:minmax(0,1fr);gap:5px}
+  .st-grv-motores .st-select,.st-grv-motor-travado,.st-grv-btn-config,.st-grv-quadro :is(summary,input,button) {min-height:44px}
+  .st-grv-motores-bloqueio .st-grv-btn-config {width:100%;justify-content:center}
+  .st-grv-motores-usados li {flex-direction:column;gap:1px}
+}
+@media(max-width:370px){
+  .st-dialog-head .st-btn svg:first-child:not(:only-child) {display:none}
+  .st-grv-comandos {gap:4px}
+  .st-dialog-head small {font-size:11px}
+  .st-grv-rodape {padding:8px 12px}
+  .st-grv-motores-topo .st-grv-link,.st-grv-motores-atalho,.st-grv-motor-voltar-ia {justify-content:flex-start;text-align:left}
+}

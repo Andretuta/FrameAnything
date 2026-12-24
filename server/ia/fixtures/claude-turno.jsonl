@@ -1,0 +1,3 @@
+{"type":"system","subtype":"init","session_id":"00000000-0000-4000-8000-000000000001","tools":["mcp__estudio__abrir_tela","mcp__estudio__corrigir_variacao","mcp__estudio__criar_roteiros","mcp__estudio__editar_campanha","mcp__estudio__editar_variacao","mcp__estudio__excluir_variacao","mcp__estudio__listar_opcoes","mcp__estudio__ver_estado","mcp__estudio__ver_variacao"],"mcp_servers":[{"name":"estudio","status":"connected","source":"dynamic"}]}
+{"type":"stream_event","event":{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"pronto"}}}
+{"type":"result","is_error":false,"result":"pronto"}

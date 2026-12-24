@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Sessão · Lua de papel</title>
+<style>
+  @font-face { font-family: Rubik; font-weight: 300 900; src: url('/fontes/rubik-latin-wght-normal.woff2') }
+  html, body, svg { margin: 0; display: block; width: 720px; height: 1280px; overflow: hidden; background: #17131f }
+  text { fill: #fff7e9; font: 500 36px Rubik, sans-serif; letter-spacing: -.9px }
+  .traco { fill: none; stroke: #fff7e9; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round }
+  .ouro { fill: #ffca51 }
+  .chip { text-anchor: middle; font-weight: 600 }
+  .filme { font-weight: 750; letter-spacing: -1.5px }
+  .info { fill: #beb5ca; font-size: 31px }
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="No catálogo Sessão, a busca por Lua e o filtro Curtas encontram Lua de papel. O filme é adicionado à lista.">
+  <defs>
+    <linearGradient id="noite" x1=".48" y1="0" x2=".55" y2="1">
+      <stop stop-color="#231654"/><stop offset=".36" stop-color="#694899"/>
+      <stop offset=".65" stop-color="#fb8279"/><stop offset="1" stop-color="#ffbd89"/>
+    </linearGradient>
+    <linearGradient id="lago" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#bc73a1"/><stop offset=".44" stop-color="#674592"/><stop offset="1" stop-color="#241750"/>
+    </linearGradient>
+    <linearGradient id="lua" x2=".42" y2="1">
+      <stop stop-color="#ffeba6"/><stop offset=".65" stop-color="#ffca56"/><stop offset="1" stop-color="#ff9d3c"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#ffc254" stop-opacity=".53"/><stop offset="1" stop-color="#ffc254" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ceuB" x1=".1" y1=".1" x2=".91" y2=".9">
+      <stop stop-color="#f94456"/><stop offset="1" stop-color="#fe986a"/>
+    </linearGradient>
+    <g id="estrela" fill="#fff2be">
+      <path d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12Z"/>
+    </g>
+    <clipPath id="cartaz"><rect id="janela" width="307" height="554" rx="26"/></clipPath>
+    <clipPath id="cartazB"><rect width="307" height="554" rx="26"/></clipPath>
+    <g id="primeiro">
+      <rect width="640" height="554" fill="url(#noite)"/>
+      <circle cx="317" cy="192" r="274" fill="url(#aura)"/>
+      <g id="estrelas"></g>
+      <g id="brilhos">
+        <use href="#estrela" x="124" y="170"/><use href="#estrela" x="193" y="92"/>
+        <use href="#estrela" x="384" y="104"/><use href="#estrela" x="342" y="165"/>
+        <use href="#estrela" x="453" y="173"/><use href="#estrela" x="497" y="83"/>
+      </g>
+      <!-- Um crescente recortado no próprio céu, refletido no lago. -->
+      <path d="M326 36A157 157 0 1 0 477 210A128 128 0 0 1 326 36Z" fill="url(#lua)"/>
+      <path d="M277 52Q158 136 209 252Q182 137 277 52Z" fill="#fffdd0" opacity=".52"/>
+      <path d="M329 224Q335 219 344 218Q329 214 325 219Q317 208 304 210Q321 216 329 224ZM387 150Q399 144 412 145Q394 139 387 145Q382 133 364 133Q381 139 387 150" fill="#3a235e"/>
+      <path d="M0 193L81 134L169 241L208 212L313 339L447 244L469 261L544 156L640 227V420H0Z" fill="#974f91"/>
+      <path d="M0 193L81 134L60 199L115 274ZM192 235L208 212L212 283ZM544 156L640 227V278L592 226L604 249L543 198Z" fill="#ce7191"/>
+      <path d="M0 236L86 207L166 297L195 268L272 340L354 366L416 309L483 274L538 211L586 250L640 198V398H0Z" fill="#5c397f"/>
+      <path d="M0 277L86 207L79 256L116 298ZM483 274L538 211L522 281L555 303Z" fill="#875494"/>
+      <path d="M0 221L73 305L118 280L209 351L306 366L422 349L483 315L518 326L640 240V395H0Z" fill="#32215f"/>
+      <path d="M0 296L120 333L179 357L261 369L381 372L528 349L640 299V377H0Z" fill="#1d1646"/>
+      <rect y="372" width="640" height="182" fill="url(#lago)"/>
+      <g fill="#ffb96b">
+        <path d="M180 373H434L344 377H230ZM232 380H397L417 385H249ZM275 388H371L354 392H257ZM217 395H404L337 402H258ZM245 406H403L356 413H290ZM278 423H355L365 426H251ZM207 435H380L320 443H270ZM253 462H358L341 467H290ZM225 472H370L346 476H274ZM255 483H405L346 491H302ZM305 499H421L326 504ZM257 511H388L357 514H276ZM307 525H399L354 529Z" opacity=".84"/>
+        <path d="M61 387H169L106 391ZM469 396H580L543 400ZM139 464H194L169 468ZM411 471H490L446 474ZM131 430H182L179 432H122Z" opacity=".68"/>
+      </g>
+      <path d="M0 383L197 408L0 401ZM640 388L442 410L640 397ZM640 427L443 441L640 437ZM0 449L220 462L0 460Z" fill="#311b5c" opacity=".6"/>
+      <g id="barco">
+        <ellipse cx="328" cy="460" rx="108" ry="5" fill="#251447" opacity=".62"/>
+        <path d="M222 410L284 416L323 325L368 411L438 396L392 456L276 460Z" fill="#ffe6ac"/>
+        <path d="M323 325L317 441L362 416Z" fill="#fffced"/>
+        <path d="M323 325L276 421L318 436Z" fill="#ffce7d"/>
+        <path d="M222 410L323 443L438 396L392 456L276 460Z" fill="#fff4cf"/>
+        <path d="M222 410L323 443L276 460Z" fill="#ffb85b"/>
+        <path d="M276 460L438 396L392 456Z" fill="#ffe1a0"/>
+        <path d="M276 460L390 451L438 396L392 456Z" fill="#ed8c53"/>
+      </g>
+      <path d="M0 431Q97 498 222 516L102 522L215 554H0ZM640 447L524 479L466 509L560 505L413 554H640Z" fill="#1c1544"/>
+    </g>
+    <g id="segundo">
+      <rect width="307" height="554" fill="url(#ceuB)"/>
+      <circle cx="167" cy="189" r="121" fill="#ffdc8d"/>
+      <circle id="eclipse" cx="216" cy="149" r="107" fill="#471b46"/>
+      <path d="M0 228L307 293V554H0Z" fill="#9c2d54"/>
+      <path d="M0 333Q53 274 128 300T307 231V554H0Z" fill="#6e2355"/>
+      <path d="M0 333Q80 290 166 363T307 307V554H0Z" fill="#471b46"/>
+      <path d="M0 393Q55 340 137 388T307 361V554H0Z" fill="#301737"/>
+      <path d="M0 456Q53 372 161 450T307 416V554H0Z" fill="#22132c"/>
+      <path d="M-14 302Q53 259 118 285M182 345Q259 381 317 280M113 383Q186 411 247 403M-5 461L21 439M6 476L65 434" fill="none" stroke="#ff9263" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="720" height="1280" fill="#17131f"/>
+  <g transform="translate(44 42)">
+    <path d="M0 29L28 0H53L24 29ZM0 58L28 29H53L24 58Z" class="ouro"/>
+    <text x="71" y="48" style="font-weight:800;font-size:57px;letter-spacing:-3px">Sessão</text>
+    <path id="favorito" d="M587 7H626V54L606 41L587 54Z" class="traco" />
+  </g>
+  <rect x="39" y="139" width="642" height="97" rx="49" fill="#302939" stroke-width="4" id="campo"/>
+  <g class="traco"><circle cx="94" cy="182" r="17"/><path d="M107 196L120 209"/></g>
+  <text id="termo" x="148" y="202">Buscar filmes</text>
+  <path id="caret" d="M0 162V211" stroke="#ffca51" stroke-width="4"/>
+  <path id="limpar" class="traco" d="M603 175L629 201M603 201L629 175"/>
+  <g transform="translate(39 266)">
+    <rect width="189" height="76" rx="38" fill="#302939"/>
+    <rect x="208" width="199" height="76" rx="38" fill="#302939"/>
+    <rect x="426" width="216" height="76" rx="38" fill="#302939"/>
+    <rect width="189" height="76" rx="38" class="ouro" id="filtro"/>
+    <text x="95" y="51" class="chip" id="todos">Todos</text>
+    <text x="308" y="51" class="chip" id="curtas">Curtas</text>
+    <text x="534" y="51" class="chip">Longas</text>
+  </g>
+  <text id="titulo" x="40" y="437" style="font-weight:750;font-size:53px">Em cartaz</text>
+  <g id="outro">
+    <g clip-path="url(#cartazB)"><use href="#segundo"/></g>
+    <text class="filme" x="1" y="614" id="tituloB" style="font-size:43px">Maré alta</text>
+    <text class="info" x="2" y="662">Drama · 94 min</text>
+  </g>
+  <g id="filme">
+    <g clip-path="url(#cartaz)"><use href="#primeiro" id="imagem"/></g>
+    <text id="nome" x="0" y="614" class="filme">Lua de papel</text>
+    <text class="info" id="duracao" x="2" y="662">Animação · 12 min</text>
+  </g>
+  <g id="lista">
+    <rect id="botao" width="642" height="112" rx="56" class="ouro"/>
+    <path id="acao" d="M149 56H189M169 36V76" fill="none" stroke="#17131f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="359" y="71" id="rotulo" text-anchor="middle" style="font-size:42px;font-weight:700;fill:#17131f">Minha lista</text>
+  </g>
+  <circle id="clique" stroke="#fff" fill="none" stroke-width="6"/>
+  <g id="cursor">
+    <path d="M0 0L14 92L36 69L60 109L81 96L59 58L91 49Z" fill="#fff" stroke="#1b1327" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>
+<script>
+  const el = id => document.getElementById(id)
+  const attr = (id, chave, valor) => el(id).setAttribute(chave, valor)
+  const mover = (id, x, y) => attr(id, 'transform', 'translate(' + x + ' ' + y + ')')
+  const fase = (f, a, b) => Math.max(0, Math.min(1, (f - a) / (b - a)))
+  const curva = x => x * x * (3 - 2 * x)
+  for (let i = 0; i < 96; i++) {
+    const ponto = document.createElementNS('http://www.w3.org/2000/svg', 'circle')
+    ponto.setAttribute('cx', (i * 7919 + 223) % 638)
+    ponto.setAttribute('cy', (i * i * 17 + 19 * i + 29) % 242)
+    ponto.setAttribute('r', .55 + (i % 5) * .33)
+    ponto.setAttribute('fill', '#fff9d7')
+    el('estrelas').append(ponto)
+  }
+
+  window.mostrar = function (t) {
+    const f = Math.max(0, Math.min(135, t * 30))
+    const vezes = Math.floor(3 * fase(f, 10, 34))
+    const consulta = 'Lua'.slice(0, vezes)
+    const foco = f >= 9 && f < 40
+    const filtrado = f >= 58
+    const detalhe = curva(fase(f, 58, 81))
+    const salvo = f >= 111
+    const confirmar = curva(fase(f, 111, 122))
+    el('termo').textContent = consulta || (foco ? '' : 'Buscar filmes')
+    el('termo').style.fill = consulta ? '#fff7e9' : '#bfb6c9'
+    attr('campo', 'stroke', foco ? '#ffca51' : 'none')
+    attr('caret', 'opacity', foco ? 1 : 0)
+    mover('caret', [148,170,191,212][vezes], 0)
+    attr('limpar', 'opacity', consulta ? 1 : 0)
+    el('titulo').textContent = vezes ? '2 filmes' : 'Em cartaz'
+    attr('titulo', 'opacity', 1 - fase(f, 58, 65))
+    el('tituloB').textContent = vezes ? 'Lua rubra' : 'Maré alta'
+    attr('eclipse', 'opacity', curva(fase(f, 18, 30)))
+    const selecao = curva(fase(f, 57, 65))
+    attr('filtro', 'x', 208 * selecao)
+    attr('filtro', 'width', 189 + 10 * selecao)
+    el('todos').style.fill = f >= 61 ? '#fff7e9' : '#17131f'
+    el('curtas').style.fill = f >= 61 ? '#17131f' : '#fff7e9'
+    mover('outro', 374 + 347 * curva(fase(f, 58, 71)), 474)
+    mover('filme', 39, 474 - 98 * detalhe)
+    attr('janela', 'width', 307 + 335 * detalhe)
+    mover('imagem', -166 * (1 - detalhe), 0)
+    attr('nome', 'y', 614 + 16 * detalhe)
+    el('nome').style.fontSize = (43 + 27 * detalhe) + 'px'
+    attr('duracao', 'y', 662 + 21 * detalhe)
+    el('duracao').style.fontSize = (31 + 4 * detalhe) + 'px'
+    attr('brilhos', 'opacity', .7 + .3 * Math.sin(f * .09))
+    attr('barco', 'transform', 'translate(' + (-11 + 21 * fase(f, 0, 135)) + ' ' +
+      (4 * Math.cos(f * .112)) + ') rotate(' + (2 * Math.sin(f * .115)) + ' 325 445)')
+    mover('lista', 39, 1286 - 171 * curva(fase(f, 74, 90)))
+    el('botao').style.fill = salvo ? '#fff7e9' : '#ffca51'
+    el('favorito').style.fill = salvo ? '#ffca51' : 'none'
+    el('favorito').style.stroke = salvo ? '#ffca51' : '#fff7e9'
+    attr('acao', 'd', salvo ? 'M105 56L120 71L151 39' : 'M149 56H189M169 36V76')
+    attr('acao', 'opacity', salvo ? confirmar : 1)
+    el('rotulo').textContent = salvo ? 'Na minha lista' : 'Minha lista'
+    const busca = curva(fase(f, 0, 9)), filtro = curva(fase(f, 38, 58))
+    const listar = curva(fase(f, 84, 111)), sair = curva(fase(f, 116, 133))
+    const x = 530 - 303 * busca + 139 * filtro + 193 * listar + 200 * sair
+    const y = 366 - 178 * busca + 125 * filtro + 861 * listar + 102 * sair
+    const proximo = filtrado ? (salvo ? 111 : 58) : 9
+    const pulso = fase(f, proximo, proximo + 12)
+    const pressao = Math.max(0, 1 - Math.min(Math.abs(f - 9), Math.abs(f - 58), Math.abs(f - 111)) / 4)
+    mover('clique', salvo ? 559 : filtrado ? 366 : 227, salvo ? 1174 : filtrado ? 313 : 188)
+    attr('clique', 'r', 57 * pulso)
+    attr('clique', 'opacity', Math.sin(Math.PI * pulso))
+    attr('cursor', 'transform', 'translate(' + x + ' ' + y + ') scale(' + (.81 - .18 * pressao) + ')')
+  }
+  window.mostrar(0)
+</script>
+</html>

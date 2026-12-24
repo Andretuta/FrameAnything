@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=FrameAnything
+Comment=Write scripts, edit scenes and export video locally
+Comment[pt_BR]=Crie roteiros, edite cenas e exporte vídeos localmente
+Exec=/opt/adstudio/AdStudio
+Icon=adstudio
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+StartupNotify=false

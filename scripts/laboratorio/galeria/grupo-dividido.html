@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Três mochilas · Tela dividida</title>
+<style>
+  @font-face { font-family: Archivo; src: url('/fontes/archivo-black-latin-400-normal.woff2') }
+  @font-face { font-family: Arimo; font-weight: 700; src: url('/fontes/arimo-latin-700-normal.woff2') }
+  html, body, svg { margin: 0; width: 720px; height: 1280px; display: block; overflow: hidden; background: #f7f3e9 }
+  text { font-family: Arimo, sans-serif; font-size: 42px; font-weight: 700; letter-spacing: -1.3px; fill: #152c2c }
+  .mostra { font-family: Archivo, sans-serif; font-weight: 400; text-anchor: middle }
+  .linha { fill: none; stroke-linejoin: round; stroke-linecap: round }
+  .costura { fill: none; stroke: #fffcea; stroke-opacity: .52; stroke-width: 1.7; stroke-dasharray: 5 4 }
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="As mochilas de vinte litros mudam de cor acima enquanto as ofertas correspondentes se destacam abaixo. Coral por 89, azul por 79 e verde por 69 reais.">
+  <defs>
+    <linearGradient id="luz" x1=".14" y1=".12" x2=".89" y2=".83">
+      <stop stop-color="#fff6cc" stop-opacity=".48"/><stop offset=".21" stop-color="#fff8dd" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#3c2522" stop-opacity=".09"/><stop offset=".83" stop-color="#141129" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#140c1b" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="volume" x2=".24" y2="1">
+      <stop stop-color="#fffbe2" stop-opacity=".28"/><stop offset=".32" stop-color="#fff8dd" stop-opacity=".04"/>
+      <stop offset=".72" stop-color="#331d20" stop-opacity=".08"/><stop offset="1" stop-color="#170e20" stop-opacity=".48"/>
+    </linearGradient>
+    <radialGradient id="sombra">
+      <stop stop-color="#160b1f" stop-opacity=".61"/><stop offset="1" stop-color="#140f1d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="nylon" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+      <path d="M1 0V5" stroke="white" stroke-opacity=".17"/><path d="M3 0V5" stroke="#1c1823" stroke-opacity=".12"/>
+    </pattern>
+    <pattern id="rede" width="12" height="16" patternUnits="userSpaceOnUse">
+      <path d="M6 0L12 8L6 16L0 8Z" fill="none" stroke="#0f1421" stroke-opacity=".5" stroke-width="3"/>
+    </pattern>
+    <g id="fecho">
+      <rect x="-10" y="-15" width="20" height="28" rx="8" fill="#272321" stroke="#d4ac82" stroke-width="3"/>
+      <path d="M0 7Q-23 51 -5 50Q13 49 0 7" fill="none" stroke="#282323" stroke-width="6"/>
+      <rect x="-12" y="39" width="18" height="18" rx="4" fill="#3f3430"/>
+    </g>
+    <g id="bolso">
+      <path d="M-131 9L-173 17Q-195 23 -190 85L-180 151Q-177 173 -131 177Z" fill="currentColor"/>
+      <path d="M-131 9L-173 17Q-195 23 -190 85L-180 151Q-177 173 -131 177Z" fill="url(#rede)"/>
+      <path d="M-185 41L-125 32" stroke="#2d2522" stroke-width="15" class="linha"/>
+      <path d="M-180 48L-125 39" class="costura"/>
+    </g>
+    <path id="corpo" d="M-160 126L-154 -56Q-152 -178 -45 -188L41 -187Q160 -174 161 -48L163 134Q163 196 120 211Q17 239 -118 214Q-163 208 -160 126Z"/>
+    <path id="frente" d="M-152 131L-149 -59Q-147 -163 -46 -166L31 -163Q111 -158 117 -56L120 142Q118 199 82 204L-112 204Q-153 199 -152 131Z"/>
+    <path id="bolsao" d="M-126 48Q-125 3 -89 0L58 -2Q100 -2 102 48L105 145Q104 179 77 182L-103 184Q-129 179 -129 151Z"/>
+    <g id="mochila">
+      <!-- Alça tubular, tiras acolchoadas e bolsos de tela. -->
+      <path d="M-44 -171Q-46 -231 0 -229Q45 -229 46 -169" class="linha" stroke="#362823" stroke-width="21"/>
+      <path d="M-50 -169Q-43 -218 0 -220Q40 -219 44 -175" class="linha" stroke="#756051" stroke-width="5"/>
+      <path d="M-56 -160Q-174 -201 -160 26M57 -161Q180 -205 166 30" fill="none" stroke="#272120" stroke-width="32"/>
+      <path d="M-53 -161Q-170 -199 -164 36M60 -160Q179 -200 171 32" fill="none" stroke="currentColor" stroke-width="26"/>
+      <path d="M-91 -168Q-170 -179 -164 25M94 -171Q179 -180 172 30" class="costura"/>
+      <use href="#corpo" fill="currentColor"/><use href="#corpo" fill="url(#luz)"/>
+      <use href="#bolso"/><use href="#bolso" transform="scale(-1 1)"/>
+      <path d="M-150 16Q-155 -157 -76 -174Q54 -206 112 -134Q143 -99 144 15" class="linha" stroke="#372426" stroke-width="10"/>
+      <path d="M-150 16Q-155 -157 -76 -174Q54 -206 112 -134Q143 -99 144 15" class="linha" stroke="#9b785f" stroke-width="5" stroke-dasharray="2 5"/>
+      <use href="#frente" fill="currentColor"/><use href="#frente" fill="url(#luz)"/>
+      <use href="#frente" fill="url(#nylon)"/>
+      <path d="M-142 22L-138 -58Q-135 -154 -45 -156L29 -154Q101 -152 105 -53L112 146" class="costura"/>
+      <use href="#fecho" transform="translate(101 -143) rotate(-19)"/>
+      <path d="M-51 -116L18 -116Q31 -116 31 -103V-54Q31 -41 18 -41H-51Q-64 -41 -64 -54V-103Q-64 -116 -51 -116Z" fill="#f9e3ba" stroke="#65432f" stroke-width="3"/>
+      <path d="M-54 -106H21V-51H-54Z" stroke-dasharray="4 3" stroke="#8a6341" fill="none" stroke-width="2"/>
+      <path d="M-47 -61L-20 -98L-5 -78L4 -87L14 -61Z" fill="#304328"/>
+      <path d="M-32 -81L-20 -98L-8 -81L-18 -85L-25 -80L-26 -85Z" fill="white"/>
+      <path d="M-157 140Q0 159 162 134L159 183Q151 226 48 222L-100 222Q-159 221 -157 140Z" fill="#543629"/>
+      <path d="M-155 157Q-26 173 156 148L151 190Q129 226 -73 212Q-159 219 -155 157Z" fill="url(#luz)"/>
+      <path d="M-150 169Q-15 183 149 161M-149 181Q4 194 145 174" class="costura"/>
+      <use href="#bolsao" fill="currentColor" transform="translate(5 7)" opacity=".8"/>
+      <use href="#bolsao" fill="currentColor" stroke="#271b1b" stroke-width="3" stroke-opacity=".45"/>
+      <use href="#bolsao" fill="url(#volume)"/><use href="#bolsao" fill="url(#nylon)"/>
+      <path d="M-117 84Q-118 165 -98 173L71 171Q94 170 93 131L92 87" class="costura"/>
+      <path d="M-126 40Q-32 50 102 36L101 64Q12 83 -127 68Z" fill="#211813" opacity=".3"/>
+      <path d="M-123 48Q-33 59 99 46" stroke="#352822" stroke-width="10" fill="none"/>
+      <path d="M-123 48Q-33 59 99 46" stroke="#c6a779" stroke-width="4.5" stroke-dasharray="2 4" fill="none"/>
+      <use href="#fecho" transform="translate(63 52) rotate(11)"/>
+      <path d="M-114 102L-81 156L-114 142ZM-105 15L-45 27L-105 21ZM86 154L47 159L78 143Z" fill="#36251b" opacity=".16"/>
+    </g>
+    <clipPath id="vitrine"><rect width="720" height="640"/></clipPath>
+    <clipPath id="lista"><rect y="749" width="720" height="531"/></clipPath>
+  </defs>
+  <g clip-path="url(#vitrine)">
+    <rect id="cenário" width="720" height="640"/>
+    <path d="M0 513L720 364V641H0Z" fill="#fff8ce" opacity=".38"/>
+    <ellipse cx="356" cy="592" rx="302" ry="41" fill="url(#sombra)"/>
+    <text x="360" y="144" id="cor" class="mostra" style="font-size:167px;letter-spacing:-11px" textLength="620" lengthAdjust="spacingAndGlyphs">CORAL</text>
+    <use id="produto" href="#mochila"/>
+    <g id="etiqueta">
+      <path d="M-32 0Q-148 -95 -152 -97Q-213 -114 -159 -56L-23 13" class="linha" stroke="#342522" stroke-width="3.5"/>
+      <path d="M-71 -48L66 -48V48H-71L-97 0Z" fill="#ffd143" stroke="#322622" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="-70" r="7" fill="#392e2a"/>
+      <text class="mostra" x="-1" y="18" style="font-size:51px;letter-spacing:-4px">20 L</text>
+    </g>
+  </g>
+  <rect y="640" width="720" height="640" fill="#edece4"/>
+  <rect y="640" width="720" height="110" fill="#123e39"/>
+  <g transform="translate(81 695)" fill="#c0f6a9">
+    <circle cx="-12" cy="-10" r="13"/><path d="M-36 24Q-36 5 -12 5Q10 5 10 24Z"/>
+    <circle cx="16" cy="-12" r="10"/><path d="M5 5Q34 -4 34 16H14Z"/>
+  </g>
+  <text x="137" y="713" style="font-size:52px;fill:#fffdf0">Mochilas do grupo</text>
+  <g clip-path="url(#lista)">
+    <g id="opcoes"/>
+  </g>
+</svg>
+<script>
+  const el = id => document.getElementById(id)
+  const attr = (id, nome, v) => el(id).setAttribute(nome, v)
+  const fase = (ms, a, b) => Math.max(0, Math.min(1, (ms - a) / (b - a)))
+  const curva = x => x * x * (3 - 2 * x)
+  const modelos = [
+    ['Coral', 89, '#f65c3f', '#ffcaad', '#932e24'],
+    ['Azul', 79, '#3978e2', '#c4e4ff', '#184783'],
+    ['Verde', 69, '#399875', '#b4e9bc', '#0e5342']
+  ]
+  function criar(pai, tipo, atributos, texto) {
+    const no = document.createElementNS('http://www.w3.org/2000/svg', tipo)
+    for (const [chave, valor] of Object.entries(atributos)) no.setAttribute(chave, valor)
+    if (texto) no.textContent = texto
+    pai.append(no)
+    return no
+  }
+  const linhas = modelos.map(([nome, preco, cor, fundo]) => {
+    const linha = criar(el('opcoes'), 'g', {})
+    const caixa = criar(linha, 'rect', {x:24, y:0, width:672, height:148, rx:31, 'stroke-width':5})
+    criar(linha, 'rect', {x:45, y:14, width:122, height:120, rx:24, fill:fundo})
+    criar(linha, 'use', {href:'#mochila', color:cor, transform:'translate(106 76) scale(.232)'})
+    criar(linha, 'text', {x:193, y:68, style:'font-size:49px'}, nome)
+    criar(linha, 'text', {x:194, y:113, style:'font-size:31px;fill:#507068'}, '20 litros')
+    criar(linha, 'text', {x:650, y:96, 'text-anchor':'end', style:'font-size:63px;letter-spacing:-3px'}, 'R$ ' + preco)
+    return {linha, caixa}
+  })
+
+  window.mostrar = function (t) {
+    const ms = Math.min(4500, Math.max(0, t * 1000))
+    const indice = ms < 1560 ? 0 : ms < 3080 ? 1 : 2
+    const [nome,,cor,fundo,tinta] = modelos[indice]
+    const origem = [0, 1560, 3080][indice]
+    const entrada = (1 - fase(ms, origem, origem + 500)) ** 3
+    const saida = indice === 2 ? 0 : fase(ms, origem + 1290, origem + 1550) ** 3
+    const giro = (indice % 2 ? 1 : -1) * (3.2 + 7 * entrada - 7 * saida)
+    const x = 350 + 123 * entrada - 162 * saida
+    const y = 377 + 17 * entrada + 4 * Math.sin(ms * .006)
+    const escala = .94 + .05 * Math.sin(ms * .0031) - .10 * saida
+    attr('cenário', 'fill', fundo)
+    el('cor').textContent = nome.toUpperCase()
+    el('cor').style.fill = tinta
+    attr('cor','transform','translate(' + (-42 * entrada + 48 * saida) + ' 0)')
+    attr('produto','color',cor)
+    attr('produto','transform','translate(' + x + ' ' + y + ') rotate(' + giro + ') scale(' + escala + ')')
+    attr('etiqueta','transform','translate(' + (x + 232) + ' ' + (y - 17) + ') rotate(' +
+      (14 - 16 * entrada + 5 * Math.sin(ms * .008)) + ')')
+    const posicao = curva(fase(ms, 1320, 1800)) + curva(fase(ms, 2840, 3320))
+    linhas.forEach(({linha, caixa}, i) => {
+      const ativa = i === indice
+      const y = 789 + 169 * i - 20 * posicao
+      linha.setAttribute('transform', 'translate(' + (ativa ? 0 : 19) + ' ' + y + ') scale(' +
+        (ativa ? 1 : .95) + ')')
+      caixa.setAttribute('fill', ativa ? '#dffac5' : '#fffef7')
+      caixa.setAttribute('stroke', ativa ? '#1e7250' : '#dcded6')
+    })
+  }
+  window.mostrar(0)
+</script>
+</html>

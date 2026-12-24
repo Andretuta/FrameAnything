@@ -1,0 +1,5 @@
+{
+  "name": "FrameAnything",
+  "description": "A local video studio for editing in chat and exporting finished cuts with Cinetic.",
+  "requestFramePermissions": []
+}

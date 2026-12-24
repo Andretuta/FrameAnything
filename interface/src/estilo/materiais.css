@@ -1,0 +1,364 @@
+/* Materiais do AdStudio. O grão fica no fundo de cada peça, sem filtros sobre
+   a tela ou sobre o quadro exportável. Os atalhos leves usam o fundo do grupo. */
+.studio-shell {
+  --st-painel-luz: oklch(0.261 0.009 257);
+  --st-painel-sombra: oklch(0.216 0.006 262);
+  --st-tecla-luz: oklch(0.36 0.011 257);
+  --st-tecla-sombra: oklch(0.276 0.008 263);
+  --st-sulco: oklch(0.192 0.005 261);
+  --st-fio: oklch(0.39 0.009 256 / .65);
+  --st-contorno: inset 0 1px #ffffff0b,inset 0 -1px #06070a44,0 2px 4px #08080924;
+  --st-luz-fria: radial-gradient(ellipse 64% 120% at 4% -52%,#dceaff1c,transparent 86%);
+  --st-luz-quente: radial-gradient(ellipse 35% 110% at 97% 148%,#ffce9e12,transparent 88%);
+  /* Um só ladrilho de ruído fixo. O contraste vem do grafite sob o grão. */
+  --st-micrograo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='132'%3E%3Cfilter id='g' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.91' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0' intercept='.053'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --st-chapa:var(--st-micrograo),var(--st-luz-fria),var(--st-luz-quente),linear-gradient(149deg,var(--st-painel-luz),var(--st-painel-sombra) 84%);
+  --st-flutuante:var(--st-micrograo),var(--st-luz-fria),var(--st-luz-quente),linear-gradient(157deg,#303237,#202126 76%);
+  --st-rebaixo:var(--st-micrograo),linear-gradient(172deg,#0e0f13,var(--st-sulco) 85%);
+  --st-tecla:var(--st-micrograo),var(--st-luz-fria),linear-gradient(160deg,var(--st-tecla-luz),var(--st-tecla-sombra) 88%);
+  --st-sobre:var(--st-micrograo),var(--st-luz-fria),linear-gradient(160deg,#494d53,#313338);
+  --st-marcado:var(--st-micrograo),linear-gradient(155deg,#42362c,#302924 86%);
+  --st-confirmar:var(--st-micrograo),linear-gradient(167deg,#ffca88 -18%,var(--st-accent-hover) 40%,var(--st-accent));
+  --st-seta-campo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23c6c7cd' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* Superfícies de trabalho e conteúdo. */
+.studio-shell .studio-topbar,
+.studio-shell .st-conversa[data-principal=false] {
+  background-color:var(--st-topbar);
+  background-image:var(--st-micrograo),linear-gradient(134deg,#17191d,#111215 62%,#141416);
+  border-color:var(--st-fio);
+  box-shadow:inset 0 1px #ffffff0b;
+}
+
+.studio-shell :is(
+  .st-panel-box,.st-voz-linha,.st-clip-item,.st-table-wrap,.st-kpi-strip,
+  .st-gates-bar,.st-stage-panel,.st-monitor-head,.st-inspector .st-tabs,.st-nle-deck,.st-contas-grupo,
+  .st-conta-detalhes,.st-previa-resposta,.st-proposta,.st-conv-exemplo,
+  .st-mesa-chat,.st-mesa-rodape,.st-conv-msg[data-dono=true],
+  .st-alert:not(.st-alert-block,.st-alert-warn)
+) {
+  background-image:var(--st-chapa);
+  border-color:var(--st-fio);
+  box-shadow:var(--st-contorno);
+}
+
+.studio-shell :is(.st-contas-grupo>header,.st-table th,.st-abas-mesa,.st-modo-mesa,.st-opcoes-formato,
+  .st-segmented:not(.st-recursos .st-segmented,.st-cores-legenda .st-segmented),
+  .st-nle-tracks,.st-skill-ficha pre,.st-bloco-leitura) {
+  background-image:var(--st-rebaixo);
+}
+
+.st-bloco-leitura {
+  padding:12px;
+  border-radius:var(--st-raio-controle);
+  border:1px solid var(--st-border);
+  background-color:var(--st-bg);
+}
+
+/* A cor identifica a trilha. A textura fica no segmento, nunca na mídia. */
+.st-nle-clip {
+  background-color:oklch(.33 .026 246);
+  background-image:var(--st-micrograo),linear-gradient(#ffffff09,#07080b11);
+  color:var(--st-text);
+  box-shadow:inset 0 1px #ffffff14,inset -1px 0 #0006;
+}
+.st-nle-row[data-faixa="texto"] .st-nle-clip {background-color:oklch(.33 .036 67)}
+.st-nle-row .st-nle-clip + .st-nle-clip {background-color:oklch(.28 .012 255)}
+.st-nle-row[data-faixa="audio"] .st-nle-clip {background-color:oklch(.27 .032 54);color:var(--st-accent-hover)}
+
+.studio-shell :is(.st-story-card,.st-estilo-item) {
+  background-image:var(--st-chapa);
+  border-radius:var(--st-raio-painel);
+  box-shadow:0 0 0 1px var(--st-fio),var(--st-contorno);
+}
+
+.studio-shell :is(.st-story-card,.st-estilo-item):focus-within {
+  box-shadow:0 0 0 1px var(--st-accent),var(--st-contorno);
+}
+
+.studio-shell :is(.st-popover:popover-open,dialog.st-dialog[open],.st-pergunta) {
+  background-color:var(--st-surface-2);
+  background-image:var(--st-flutuante);
+  border-color:oklch(.435 .01 256);
+  box-shadow:inset 0 1px #ffffff17,var(--st-contato);
+}
+
+/* Campos. Nas buscas, apenas o invólucro recebe relevo. O seletor mantém a seta. */
+.studio-shell :is(
+  .st-input,.st-textarea,.st-editor-destino,.st-select,.st-lote-busca,.st-voz-busca,
+  .st-estilos-busca,.st-modelo-busca,.st-skill-filtros>label,.st-busca-acoes>label,
+  .st-atributo :where(input[type=text],select,textarea),.st-cabecalho-mesa input,.st-parametros>*
+) {
+  background-color:var(--st-sulco);
+  background-image:var(--st-rebaixo);
+  border-color:oklch(.476 .009 257 / .94);
+  box-shadow:inset 0 2px 3px #090a0c80,0 1px #ffffff0b;
+}
+.studio-shell select.st-select {
+  background-image:var(--st-seta-campo),var(--st-rebaixo);
+  background-position:right 10px center,0 0,0 0;
+  background-repeat:no-repeat,repeat,no-repeat;
+  background-size:14px 14px,auto,100% 100%;
+}
+.studio-shell :is(
+  .st-input,.st-textarea,.st-select,.st-editor-destino,.st-lote-busca,.st-voz-busca,
+  .st-estilos-busca,.st-modelo-busca,.st-busca-acoes>label,.st-skill-filtros>label,
+  .st-atributo :where(input[type=text],select,textarea),.st-cabecalho-mesa input
+):focus-within {
+  border-color:var(--st-accent);
+  outline:2px solid var(--st-accent);
+  outline-offset:1px;
+}
+.studio-shell :is(.st-field:has([data-invalid=true]),.st-atributo) [aria-invalid=true],
+.studio-shell .st-field:has([data-invalid=true]) :is(.st-input,.st-textarea,.st-select) {
+  border-color:var(--st-block);
+}
+
+/* Ações secundárias. Os controles acima do vídeo continuam independentes da imagem. */
+.studio-shell :is(
+  .st-btn:not(.st-btn-primary,.st-btn-ghost,.st-btn-danger),
+  .st-voz-ouvir,.st-colecao-setas button,.st-icone-chat.st-ouvir-play,.st-compositor-barra>button,
+  .st-atalho-mesa,.st-biblioteca-atalho,.st-compositor .st-modo-compositor,
+  .st-cores-legenda .st-segmented button,.st-cena-faixas button,
+  .st-compositor .st-modelo-gatilho,
+  .st-respostas button,.st-planos-tempo button,.st-acoes-cena button:last-child
+):not(:disabled) {
+  background-color:var(--st-tecla-sombra);
+  background-image:var(--st-tecla);
+  border-color:oklch(.46 .011 259 / .64);
+  color:var(--st-text);
+  box-shadow:var(--st-relevo);
+}
+.studio-shell :is(.st-atalho-mesa,.st-biblioteca-atalho) {border-radius:var(--st-raio-controle)}
+
+@media (hover:hover) {
+  .studio-shell .st-clip-item:hover:not([data-selected=true]) {
+    background-image:var(--st-sobre);
+    border-color:var(--st-subtle);
+  }
+  .studio-shell :is(
+    .st-icone-chat,.st-btn:not(.st-btn-primary,.st-btn-danger),.st-studio-menu-item,.st-compositor-menu button,
+    .st-segmented button,.st-lote-estados button,.st-tab,.st-estilos-colecoes button,.st-respostas button,
+    .st-estilos-filtros button,.st-conv-exemplo,.st-voz-ouvir,.st-colecao-setas button,
+    .st-compositor .st-modo-compositor,.st-compositor .st-modelo-gatilho,
+    .st-compositor-barra>button,.st-atalho-mesa,.st-biblioteca-atalho,.st-cena-faixas button
+  ):hover:not(:disabled,[aria-pressed=true],[aria-current=page],[aria-selected=true],[aria-expanded=true]) {
+    background-image:var(--st-sobre);
+    border-color:var(--st-subtle);
+  }
+}
+
+/* Ação principal quente. Os filtros pressionados conservam a aparência de seleção. */
+.studio-shell .st-btn.st-btn-primary:not(:disabled),
+.studio-shell .st-conversa .st-envio-compositor :is(.st-mandar,.st-parar):enabled,
+.studio-shell .st-estilo-item:is(:hover,:focus-within,[data-escolhido=true]) .st-estilo-aplicar:not(:disabled) {
+  background-color:var(--st-accent);
+  background-image:var(--st-confirmar);
+  color:var(--st-accent-ink);
+  border-color:transparent;
+  box-shadow:inset 0 1px #fff7,inset 0 -1px #72330570,0 1px 3px #0007;
+}
+.studio-shell .st-btn.st-btn-primary:enabled:hover,
+.studio-shell .st-conversa .st-envio-compositor :is(.st-mandar,.st-parar):enabled:hover {
+  background-image:var(--st-micrograo),linear-gradient(157deg,#ffd09d,var(--st-accent-hover));
+}
+
+.studio-shell :is(
+  .st-segmented button,.st-tab,.st-lote-estados button,.st-estilos-colecoes button,
+  .st-estilos-filtros button,.st-clip-item,.st-btn:not(.st-btn-ghost),.st-abas-mesa button,
+  .st-modo-mesa button,.st-opcoes-formato button,.st-voz-ouvir,.st-respostas button,.st-planos-tempo button,
+  .st-cores-legenda .st-segmented button,.st-cena-faixas button
+):is([aria-selected=true],[aria-pressed=true],[aria-current=page],[aria-expanded=true]):not(:disabled),
+.studio-shell .st-clip-item[data-selected=true],
+.studio-shell .st-config>.st-tabs .st-tab[aria-current=page],
+.studio-shell .st-voz-linha[data-ativa=true] {
+  color:var(--st-accent-hover);
+  background-color:var(--st-tinta);
+  background-image:var(--st-marcado);
+  box-shadow:inset 0 0 0 1px #ffbe705c,inset 0 2px 3px #0f0a061f;
+  border-color:transparent;
+}
+.studio-shell .st-voz-linha[data-ativa=true] {color:var(--st-text)}
+.studio-shell .st-estilo-favorito {
+  background-image:var(--st-micrograo),linear-gradient(154deg,#ffffff17,transparent);
+  box-shadow:inset 0 1px #fff2,0 1px 3px #0005;
+}
+.studio-shell :is(.st-alert-block,.st-alert-warn,.st-conv-erro,.st-modelos-pendentes,
+  .st-avisos,.st-conta-cuidado,.st-voz-favorita[aria-pressed=true]) {
+  background-image:var(--st-micrograo);
+}
+.studio-shell :is(.st-modelo-auto,.st-opcao-modelo)[aria-pressed=true] {
+  background-image:var(--st-marcado);
+  color:var(--st-accent-hover);
+}
+.studio-shell :is(.st-lote-ficha>div,.st-conta[data-aberto=true] .st-conta-linha,
+  .st-table tbody tr:hover,.st-modelo-linha[data-foco=true]) {background-image:var(--st-chapa)}
+.studio-shell .st-arquivo[data-arrastando=true] .st-arquivo-botao {
+  color:var(--st-accent-hover);
+  border-color:currentColor;
+  border-style:dashed;
+}
+.studio-shell :is(.st-range,.st-busca-video)::-webkit-slider-thumb {
+  background-image:var(--st-confirmar);
+  box-shadow:inset 0 1px #fff8,0 1px 3px #0007;
+}
+.studio-shell :is(.st-range,.st-busca-video)::-moz-range-thumb {
+  background-image:var(--st-confirmar);
+  box-shadow:inset 0 1px #fff8,0 1px 3px #0007;
+}
+.studio-shell :is(.st-btn,.st-voz-ouvir,.st-icone-chat,.st-conv-exemplo,.st-tab,.st-segmented button):active:enabled {
+  box-shadow:inset 0 1px 4px #0007;
+}
+.studio-shell :is(.st-btn,.st-envio-compositor .st-mandar,.st-icone-chat,.st-voz-ouvir,.st-colecao-setas button):disabled {
+  opacity:1;
+  color:var(--st-subtle);
+  background-color:var(--st-surface);
+  background-image:var(--st-micrograo);
+  box-shadow:inset 0 1px #ffffff09;
+  border-color:var(--st-border);
+  cursor:not-allowed;
+}
+@media (max-width:600px),(pointer:coarse) {
+  .studio-shell {--st-altura:44px}
+  .studio-shell .st-page :is(.st-btn,.st-voz-ouvir,.st-lote-estados button,.st-segmented button,
+    .st-tabs .st-tab,.st-colecao-todos,.st-colecao-setas button,.st-estilo-favorito,.st-story-estilo,
+    .st-estilos-colecoes button,.st-estilos-filtros button,.st-input,.st-select,.st-estilos-busca,.st-voz-busca,
+    .st-lote-busca,.st-clip-item button,.st-lote-ficha summary) {
+    min-height:44px;
+  }
+  .studio-shell .st-page :is(.st-colecao-setas button,.st-estilo-favorito,.st-voz-ouvir,
+    .st-voz-favorita,.st-conta-seta,.st-voltar,.st-estilos-opcoes .st-btn,.st-lote-opcoes .st-segmented button) {
+    min-width:44px;
+  }
+  .studio-shell .st-lote-cabecalho .st-actions .st-lote-doc {min-width:44px;padding-inline:4px}
+  .studio-shell .st-monitor-head .st-alternar-capa {min-width:44px}
+  .studio-shell .st-voz-alvo .st-select {min-width:0}
+  .studio-shell .st-lote-opcoes .st-segmented {height:auto;padding:0}
+  .studio-shell .st-lote-ficha summary {line-height:44px}
+  .studio-shell .st-lote-ficha[open] summary {line-height:1.45;padding-block:10px}
+  .studio-shell .st-table-wrap .st-btn {min-width:44px}
+  .studio-shell .st-campanhas .st-story-foot .st-btn-ghost {width:44px;padding:0;flex:none}
+  .studio-shell :is(dialog[open],.st-popover:popover-open) :is(.st-btn,button.st-studio-menu-item) {min-height:44px}
+}
+/* O menu é a lista do próprio select na camada superior do navegador. O
+   teclado, os leitores de tela e o toque conservam a semântica de seleção. */
+@supports (appearance:base-select) and selector(::picker(select)) {
+  @media (forced-colors:none) {
+    .studio-shell select:not([multiple],[size]),
+    .studio-shell select:not([multiple],[size])::picker(select) {
+      appearance:base-select;
+    }
+    .studio-shell select.st-select::picker-icon,
+    .st-modo-compositor select::picker-icon { display:none; }
+    .studio-shell select.st-select:not([multiple],[size]) {
+      display:inline-block;
+      align-content:center;
+      overflow:clip;
+      overflow-clip-margin:content-box;
+      white-space:nowrap;
+    }
+    .studio-shell select.st-select selectedcontent {
+      display:block;
+      overflow:hidden;
+      white-space:nowrap;
+      text-overflow:ellipsis;
+    }
+    .studio-shell select:open {border-color:var(--st-accent)}
+    .studio-shell select:not([multiple],[size])::picker(select) {
+      color:var(--st-text);
+      font-family:inherit;
+      font-size:13px;
+      font-weight:550;
+      line-height:1.4;
+      border:1px solid var(--st-border-strong);
+      border-radius:var(--st-raio-painel);
+      padding:5px;
+      margin-block:6px;
+      background-color:var(--st-surface-2);
+      background-image:var(--st-flutuante);
+      box-shadow:inset 0 1px #fff2,var(--st-contato);
+      min-inline-size:min(max(anchor-size(width),12rem),calc(100vw - 24px));
+      max-inline-size:min(26rem,calc(100vw - 24px));
+      max-block-size:min(350px,55dvh);
+      overflow:auto;
+      overscroll-behavior:contain;
+      scrollbar-width:thin;
+      scrollbar-color:var(--st-border-strong) transparent;
+      text-align:start;
+      text-transform:none;
+      opacity:1;
+    }
+    .studio-shell select:not([multiple],[size]) option {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:8px;
+      min-height:36px;
+      padding:7px 10px;
+      border-radius:var(--st-raio-controle);
+      color:var(--st-text);
+      background:transparent;
+      cursor:pointer;
+      white-space:normal;
+      overflow-wrap:anywhere;
+      font-size:13px;
+      line-height:1.4;
+      font-weight:550;
+      outline-offset:-2px;
+    }
+    .studio-shell select:not([multiple],[size]) option:hover {background-image:var(--st-sobre)}
+    .studio-shell select:not([multiple],[size]) option:checked {
+      background-image:var(--st-marcado);
+      box-shadow:inset 0 0 0 1px #ffbe705c;
+      color:var(--st-accent-hover);
+      font-weight:700;
+    }
+    .studio-shell select:not([multiple],[size]) option:focus-visible {outline:2px solid var(--st-accent)}
+    .studio-shell select:not([multiple],[size]) option:disabled {color:var(--st-subtle);cursor:not-allowed}
+    .studio-shell select:not([multiple],[size]) option::checkmark {
+      content:"";
+      flex:none;
+      order:1;
+      inline-size:11px;
+      block-size:6px;
+      border:solid currentColor;
+      border-width:0 0 2px 2px;
+      rotate:-45deg;
+      margin:-3px 2px 0 auto;
+    }
+    .studio-shell .st-modo-compositor select.st-escolher-modo::picker(select) {
+      inline-size:min(236px,calc(100vw - 24px));
+      position-area:block-start span-inline-end;
+      position-try-fallbacks:flip-inline,flip-block,flip-block flip-inline;
+    }
+    .studio-shell select.st-escolher-modo option[data-dica] {
+      display:grid;
+      grid-template-columns:1fr 16px;
+      gap:2px 6px;
+      padding:9px 12px;
+    }
+    .st-escolher-modo option::checkmark {grid-area:1/2/3/3}
+    .st-escolher-modo option::after {
+      content:attr(data-dica);
+      grid-area:2/1;
+      color:var(--st-muted);
+      font-size:12px;
+      font-weight:500;
+    }
+    @media (pointer:coarse),(max-width:600px) {
+      .studio-shell select:not([multiple],[size]) option {min-height:44px}
+    }
+  }
+}
+@media (forced-colors:active) {
+  .studio-shell :is(.st-btn,.st-voz-ouvir,.st-select,.st-input,.st-textarea,.st-tab,.st-segmented button,[aria-pressed]) {
+    background-image:none;
+    border:1px solid ButtonText;
+  }
+  .studio-shell :is(button,a):is([aria-selected=true],[aria-pressed=true],[aria-current=page]) {
+    outline:2px solid Highlight;
+    outline-offset:-3px;
+  }
+  .studio-shell select.st-select {appearance:auto}
+}

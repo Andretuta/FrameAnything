@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Fone sem fio · Oferta narrada</title>
+<style>
+  @font-face { font-family: Anton; src: url('/fontes/anton-latin-400-normal.woff2') }
+  @font-face { font-family: Sora; font-weight: 100 800; src: url('/fontes/sora-latin-wght-normal.woff2') }
+  html, body, svg { margin: 0; width: 720px; height: 1280px; display: block; overflow: hidden; background: #083c38 }
+  text { font: 750 36px Sora, sans-serif; letter-spacing: -1.4px; fill: #073c36 }
+  .alto { font-family: Anton, sans-serif; font-weight: 400; text-anchor: middle; letter-spacing: 0 }
+  .arco { fill: none; stroke-linecap: round }
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Fone sem fio. No grupo, só quarenta reais. Uma mensagem de oferta mostra o produto e o preço.">
+  <defs>
+    <radialGradient id="parede">
+      <stop stop-color="#19ab85"/><stop offset=".55" stop-color="#08685d"/><stop offset="1" stop-color="#073934"/>
+    </radialGradient>
+    <linearGradient id="arco" x1="0" y1="1" x2=".88" y2=".1">
+      <stop stop-color="#c73912"/><stop offset=".32" stop-color="#fa5723"/><stop offset=".53" stop-color="#ffb549"/>
+      <stop offset=".74" stop-color="#ff8033"/><stop offset="1" stop-color="#db451b"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#883024"/><stop offset=".22" stop-color="#fc6721"/><stop offset=".43" stop-color="#ffb246"/>
+      <stop offset=".54" stop-color="#ffa82b"/><stop offset="1" stop-color="#d4480d"/>
+    </linearGradient>
+    <radialGradient id="cobre" cx=".34" cy=".26" r=".72">
+      <stop stop-color="#ffb342"/><stop offset=".56" stop-color="#ff731c"/><stop offset=".96" stop-color="#de4910"/>
+      <stop offset="1" stop-color="#ae3413"/>
+    </radialGradient>
+    <linearGradient id="couro" x1=".28" y1="0" x2=".68" y2="1">
+      <stop stop-color="#55494b"/><stop offset=".14" stop-color="#362834"/><stop offset=".58" stop-color="#201c26"/>
+      <stop offset=".83" stop-color="#3f3237"/><stop offset="1" stop-color="#160e1c"/>
+    </linearGradient>
+    <radialGradient id="espuma" cx=".27" cy=".32" r=".8">
+      <stop stop-color="#544552"/><stop offset=".35" stop-color="#251c2d"/><stop offset=".62" stop-color="#14141c"/>
+      <stop offset=".83" stop-color="#3c313d"/><stop offset="1" stop-color="#0e111d"/>
+    </radialGradient>
+    <radialGradient id="sombra">
+      <stop stop-color="#0c1d23" stop-opacity=".75"/><stop offset="1" stop-color="#092327" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="malha" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.3" fill="black"/>
+    </pattern>
+    <path id="haste" d="M-206 54C-313 -369 301 -351 203 55"/>
+    <g id="extensao">
+      <path d="M-239 -38L-225 -112L-196 -102L-184 -36L-165 39L-218 60Z" fill="#91351f"/>
+      <rect x="-240" y="-76" width="49" height="128" fill="url(#metal)" rx="15" transform="rotate(-9 -218 -38)"/>
+      <path d="M-235 -35L-191 -43M-233 -26L-189 -34" stroke="#942e13" stroke-width="3"/>
+      <circle cx="-201" cy="46" r="35" fill="#752519"/><circle cx="-196" cy="42" r="30" fill="url(#cobre)"/>
+    </g>
+    <g id="fone">
+      <path d="M-173 -117Q-21 -277 176 -117" stroke="#291e2b" stroke-width="43" class="arco"/>
+      <path d="M-165 -120Q-4 -263 169 -119" stroke="#493c43" stroke-width="14" class="arco"/>
+      <use href="#haste" stroke="#922c1b" stroke-width="67" class="arco"/>
+      <use href="#haste" stroke="url(#arco)" stroke-width="62" transform="translate(0 -11)" class="arco"/>
+      <path d="M-225 -68C-203 -207 -56 -269 47 -236" stroke="#ffe69c" opacity=".85" stroke-width="7" class="arco"/>
+      <path d="M-227 -63L-192 -54M201 -52L235 -62" stroke="#a93618" stroke-width="5"/>
+      <use href="#extensao"/><use href="#extensao" transform="scale(-1 1)"/>
+      <g transform="translate(-185 132) rotate(-19)">
+        <ellipse cx="-27" rx="87" ry="138" fill="url(#cobre)"/>
+        <ellipse cx="-11" rx="81" ry="134" fill="url(#metal)"/>
+        <ellipse cy="5" cx="13" rx="86" ry="134" fill="url(#couro)"/>
+        <ellipse cx="40" cy="6" rx="78" ry="130" fill="url(#espuma)"/>
+        <ellipse cx="40" cy="6" rx="70" ry="119" fill="none" stroke="#cf9d84" stroke-dasharray="3 6" stroke-width="2" opacity=".52"/>
+        <ellipse cx="43" cy="6" rx="39" ry="81" fill="#181421" stroke="#413442" stroke-width="5"/>
+        <ellipse cx="38" cy="6" rx="34" ry="75" fill="url(#malha)"/>
+        <path d="M-103 -67Q-92 -114 -54 -130" class="arco" stroke="#ffb644" stroke-width="7"/>
+        <rect x="-101" y="35" width="12" height="33" fill="#642019" rx="4"/>
+        <circle cx="-95" cy="22" r="4" fill="#caff94"/>
+      </g>
+      <g transform="translate(171 127) rotate(17)">
+        <ellipse cx="-43" cy="7" rx="74" ry="134" fill="url(#couro)"/>
+        <ellipse cx="-31" cy="7" rx="74" ry="125" stroke="#887078" stroke-width="3" stroke-dasharray="4 5" fill="none"/>
+        <ellipse cx="-4" rx="83" ry="139" fill="#9c3217"/>
+        <ellipse cx="14" cy="-2" rx="88" ry="140" fill="url(#metal)"/>
+        <ellipse cx="38" rx="84" ry="131" fill="url(#cobre)" stroke="#ba4113" stroke-width="4"/>
+        <ellipse cx="40" rx="77" ry="123" fill="none" stroke="#ffc465" stroke-width="3" opacity=".76"/>
+        <ellipse cx="40" rx="67" ry="111" fill="none" stroke="#d34810" stroke-width="3"/>
+        <path d="M-7 -99Q27 -154 73 -111" class="arco" stroke="#ffdc77" stroke-width="6"/>
+        <g class="arco" stroke="#fff6ce" stroke-width="9">
+          <path d="M7 -9V7M22 -22V23M37 -39V39M52 -18V18M67 -7V6"/>
+        </g>
+        <path d="M-43 105L-24 119M-19 118L-2 124" class="arco" stroke="#9c2a0f" stroke-width="7"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="720" height="1280" fill="url(#parede)"/>
+  <g id="pulso" stroke="#77f9c3" opacity=".40" stroke-width="9" stroke-linecap="round"/>
+  <g id="orbita" fill="none" stroke="#76ffca" opacity=".3">
+    <circle r="327" stroke-width="2"/><circle r="352" stroke-width="3"/><circle r="393" stroke-width="6"/>
+  </g>
+  <ellipse id="apoio" cx="360" cy="899" rx="246" ry="41" fill="url(#sombra)"/>
+  <use href="#fone" id="produto"/>
+  <g id="grupo">
+    <path d="M100 0H618Q680 0 680 62V254Q680 316 618 316H118L35 338L51 278Q39 263 39 227V62Q39 0 100 0Z" fill="#fffbe6"/>
+    <circle cx="109" cy="62" r="34" fill="#0f6d57"/>
+    <path d="M89 59L100 48L113 63L131 42M120 42H131V55" fill="none" stroke="#faffcb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="163" y="76" style="font-size:42px">Grupo de ofertas</text>
+    <path d="M76 117H642" stroke="#d2d8bd" stroke-width="3"/>
+    <g id="digitando" fill="#407f63">
+      <circle cx="302" cy="212" r="13"/><circle cx="360" cy="212" r="13"/><circle cx="418" cy="212" r="13"/>
+    </g>
+    <g id="mensagem">
+      <text x="84" y="175" style="font-size:39px">Fone sem fio</text>
+      <text x="81" y="279" style="font-size:73px;font-weight:800">R$</text>
+      <text x="201" y="281" style="font-size:125px;font-weight:800;letter-spacing:-9px">40</text>
+      <rect x="458" y="137" width="181" height="157" rx="29" fill="#b2e6c9"/>
+      <use href="#fone" transform="translate(548 215) rotate(-10) scale(.256)"/>
+    </g>
+  </g>
+  <g id="legenda"/>
+</svg>
+<script>
+  const el = id => document.getElementById(id)
+  const attr = (id, chave, valor) => el(id).setAttribute(chave, valor)
+  const curva = x => x * x * (3 - 2 * x)
+  const fase = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)))
+  function criar(tipo, pai) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tipo)
+    el(pai).append(node)
+    return node
+  }
+  // Entradas de palavras em milissegundos, medidas na voz local do ensaio.
+  const falas = [
+    [240, 'FONE', 213], [543, 'SEM', 174], [890, 'FIO', 127],
+    [1850, 'NO', 139], [1998, 'GRUPO', 342],
+    [2659, 'SÓ', 73], [2885, 'QUARENTA', 287], [3566, 'REAIS!', 166]
+  ]
+  const ondas = Array.from({length: 40}, () => criar('path', 'pulso'))
+  const fundo = criar('rect', 'legenda')
+  fundo.setAttribute('fill', '#f5ff64')
+  fundo.setAttribute('rx', 16)
+  const palavras = falas.map(([, nome, largura]) => {
+    const letra = criar('text', 'legenda')
+    letra.textContent = nome
+    letra.setAttribute('class', 'alto')
+    letra.setAttribute('textLength', largura)
+    letra.setAttribute('lengthAdjust', 'spacingAndGlyphs')
+    return letra
+  })
+  window.mostrar = function (t) {
+    const ms = Math.max(0, Math.min(4500, t * 1000))
+    const abrir = curva(fase(ms, 1300, 1780))
+    const oferta = curva(fase(ms, 2560, 2940))
+    const finalizar = curva(fase(ms, 4142, 4500))
+    const inicio = (1 - fase(ms, 0, 720)) ** 3
+    const [de, ate] = ms < 1850 || ms > 4142 ? [0, 3] : ms < 2659 ? [3, 5] : [5, 8]
+    const ultimo = falas.reduce((indice, [tempo], i) => ms >= tempo ? i : indice, -1)
+    const atual = ms > 4142 || (ms > 1280 && ms < 1850) || (ms > 2455 && ms < 2659) ? -1 : ultimo
+    const golpe = atual < 0 ? 0 : (1 - fase(ms - falas[atual][0], 0, 155)) ** 2
+    const tam = de === 5 ? 85 : 113
+    const largura = falas.slice(de, ate).reduce((s, a) => s + a[2], 0) + (ate - de - 1) * 42
+    let x = (720 - largura) / 2
+    fundo.setAttribute('opacity', atual < 0 ? 0 : 1)
+    fundo.setAttribute('x', 0)
+    fundo.setAttribute('y', 172 - .86 * tam - 19)
+    fundo.setAttribute('width', 0)
+    fundo.setAttribute('height', .86 * tam + 41)
+    palavras.forEach((letra, i) => {
+      const visivel = i >= de && i < ate
+      letra.setAttribute('visibility', visivel ? 'visible' : 'hidden')
+      letra.setAttribute('x', visivel ? x + falas[i][2] / 2 : 0)
+      letra.setAttribute('y', 172)
+      letra.setAttribute('font-size', tam)
+      letra.style.fontSize = tam + 'px'
+      letra.style.fill = i === atual ? '#083d36' : '#fffadf'
+      if (i === atual) {
+        fundo.setAttribute('x', x - 15)
+        fundo.setAttribute('width', falas[i][2] + 30)
+      }
+      if (visivel) x += falas[i][2] + 42
+    })
+    const y = 692 - 145 * abrir + 12 * Math.cos(ms * .003) - 9 * golpe
+    const grau = -17 + 23 * abrir - 15 * oferta + 3 * Math.sin(ms * .004)
+    const escala = 1.13 + .32 * inicio - .15 * abrir + .033 * golpe + .034 * finalizar
+    attr('produto','transform','translate(360 ' + y + ') rotate(' + grau + ') scale(' + escala + ')')
+    attr('orbita','transform','translate(360 ' + y + ') scale(' + (.93 + .06 * golpe) + ')')
+    attr('apoio', 'cy', y + 305 * escala)
+    ondas.forEach((path, i) => {
+      const amplitude = (42 + 108 * Math.sin(.42 * i + .004 * ms) ** 2) * (1 + .34 * golpe)
+      path.setAttribute('d', 'M' + (9 + i * 18) + ' ' + (y - amplitude) + 'v' + 2 * amplitude)
+    })
+    attr('grupo','transform','translate(0 ' + (1301 - 394 * abrir) + ')')
+    attr('digitando', 'opacity', 1 - fase(ms, 2480, 2570))
+    attr('digitando','transform','translate(0 ' + (10 * Math.cos(ms * .018)) + ')')
+    attr('mensagem', 'opacity', oferta)
+    attr('mensagem','transform','translate(0 ' + (30 * (1 - oferta)) + ')')
+  }
+  window.mostrar(0)
+</script>
+</html>

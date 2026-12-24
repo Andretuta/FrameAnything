@@ -1,0 +1,126 @@
+name: FrameAnything CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Studio / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      npm_config_fund: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+          cache: npm
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install locked Node dependencies
+        run: npm ci --no-audit
+      - name: Check syntax
+        run: npm run lint
+      - name: Check types
+        run: npm run typecheck
+      - name: Build studio
+        run: npm run build
+      - name: Check the control inventory
+        run: node scripts/mapear-controles.mjs --conferir
+      - name: Run the server, provider and MCP contracts without real accounts
+        run: npm test
+      - name: Verify the launch film timeline
+        run: node --test showcase/timeline.test.mjs
+      - name: Verify distribution contracts
+        run: npm run test:pacotes
+      - name: Test Windows credential storage with fictitious credentials
+        if: runner.os == 'Windows'
+        run: npm run test:cofre
+      - name: Test Linux credential storage in a private D-Bus session
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends dbus-daemon gnome-keyring libsecret-tools
+          home=$(mktemp -d)
+          export HOME="$home" XDG_RUNTIME_DIR="$home/run" XDG_DATA_HOME="$home/data"
+          mkdir -m 700 "$XDG_RUNTIME_DIR" "$XDG_DATA_HOME"
+          dbus-run-session -- bash -euo pipefail <<'KEYRING'
+            printf %s 'disposable-ci-only' | gnome-keyring-daemon --unlock --components=secrets >/dev/null
+            FRAMEANYTHING_TEST_KEYRING=isolated node --test scripts/qa-cofre.mjs
+          KEYRING
+      - name: Install Python test dependencies
+        run: >-
+          python -m pip install --only-binary=:all:
+          numpy==2.5.1 pillow==12.2.0 psutil==7.2.2 playwright==1.61.0
+          pyee==13.0.1 greenlet==3.5.4 typing_extensions==4.15.0
+      - name: Check review frame limits after installing Pillow
+        run: node --test server/motores/capturaVisual.test.js
+      - name: Check the scene adapters and private frame reader with synthetic data
+        run: npm run test:motores-cena
+      - name: Compare Rust pixel conversion, text regions and coverage with NumPy
+        run: npm run test:nativo
+      - name: Prepare checksum-pinned FFmpeg and the packaged Codex runtime
+        shell: python
+        run: |
+          import os, sys, tempfile
+          from pathlib import Path, PurePosixPath
+          sys.path.insert(0, str(Path("scripts/distribuicao").resolve()))
+          from dependencias import arquivo_codex, extrair
+          from fontes import obter
+          batch = Path(tempfile.mkdtemp(dir=os.environ["RUNNER_TEMP"]))
+          suffix = ".exe" if sys.platform == "win32" else ""
+          binary = "ffmpeg" + suffix
+          archive = obter("ffmpeg-" + sys.platform, batch)
+          extrair(archive, batch, lambda name: binary if PurePosixPath(name).name == binary else None)
+          (batch / binary).chmod(0o755)
+          extrair(obter("codex-" + sys.platform, batch), batch, arquivo_codex)
+          for path in (batch / "codex" / "bin").iterdir():
+              if path.is_file():
+                  path.chmod(0o755)
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as target:
+              codex = batch / "codex" / "bin" / ("codex" + suffix)
+              print("FRAMEANYTHING_QA_CODEX=" + str(codex), file=target)
+          with open(os.environ["GITHUB_PATH"], "a", encoding="utf-8") as target:
+              print(batch, file=target)
+      - name: Verify the packaged Codex tool surface with a local model fixture
+        run: node --test scripts/qa-codex.mjs
+      - name: Check the thumbnail extractor
+        run: ffmpeg -version
+      - name: Exercise typing and navigation during streaming
+        run: npm run test:fluidez
+      - name: Check the project library and tabs in Chrome
+        run: npm run test:abas
+      - name: Check chat, editor, accessibility and phone layouts in Chrome
+        run: npm run test:interface
+      - name: Check one-prompt drafts with built-in skills and vector artwork
+        run: npm run test:producao
+      - name: Verify the offline artwork syntax without running generated code
+        run: node --test scripts/laboratorio/arte-tsx.test.mjs
+      - name: Check the Pages film and bilingual notes in Chrome without deploying
+        run: npm run test:pages
+      - name: Check locked packages against npm advisories
+        if: runner.os == 'Linux'
+        run: npm audit --audit-level=high

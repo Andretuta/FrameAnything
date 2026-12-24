@@ -1,0 +1,219 @@
+/* Contas, instruções e ajustes usam os mesmos controles da bancada. */
+.st-config-atalho { padding: 0; width: 31px; }
+.st-config-atalho[aria-current] { color: var(--st-accent); border-color: var(--st-subtle); }
+.st-config { max-width: 1080px; }
+.st-config > .st-header { padding: 0; border: 0; }
+.st-config > .st-header > .st-btn { margin-inline-end: 0; }
+.st-config .st-back-short { display: none; }
+.st-config > .st-tabs { margin-top: 4px; gap: 4px; padding-bottom: 18px; }
+.st-config > .st-tabs .st-tab {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  border-radius: var(--st-raio-controle); border: 0;
+}
+.st-config > .st-tabs .st-tab[aria-current] { color: var(--st-text); background: var(--st-surface-3); }
+.st-config .st-tab[aria-current] svg, .st-contas-grupo h3 svg { color: var(--st-accent); }
+.st-config .st-tab:focus-visible { outline-offset: -3px; }
+.st-config .st-actions { min-width: 0; }
+.st-config .st-actions > .st-btn { max-width: 100%; }
+.st-config .st-actions > .st-btn:disabled, .st-conta-dialogo .st-btn:disabled { cursor: default; }
+.st-config .st-actions > .st-btn svg, .st-conta-check input { flex: none; }
+.st-instrucoes .st-field-head { gap: 10px; flex-wrap: wrap; }
+.st-instrucoes .st-field-head label { font-size: 15px; }
+.st-instrucoes p, .st-instrucoes .st-mono { font-size: 12px; color: var(--st-muted); }
+.st-instrucoes p { margin-top: -8px; }
+.st-instrucoes .st-textarea { width: 100%; line-height: 1.65; padding: 12px; }
+.st-instrucoes .st-actions { justify-content: flex-end; }
+.st-indice-prompt {border-top:1px solid var(--st-border);padding-top:16px;min-width:0}
+.st-indice-prompt h3 {font-size:15px}
+.st-indice-prompt p {font-size:13px;line-height:1.6;margin:6px 0}
+.st-indice-prompt summary {cursor:pointer;padding-block:10px;font-weight:600;font-size:13px;color:var(--st-accent-hover)}
+.st-indice-prompt pre {max-height:36dvh;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;
+  background:var(--st-bg);border-radius:12px;font:12px/1.65 var(--st-mono);color:var(--st-text);padding:15px}
+
+.st-marca-ia { position: relative; display: inline-flex; flex: none; align-items: center; justify-content: center; }
+.st-marca-ia :is(svg, img) { display: block; flex: none; width: 100%; height: 100%; }
+.st-marca-ia > span {
+  width: 45%; height: 45%; position: absolute; right: -15%; bottom: -10%;
+  border-radius: 2px; outline: 2px solid var(--st-surface);
+}
+.st-contas-topo {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 14px; margin-top: 5px;
+}
+.st-contas-topo h2 { font-size: 17px; font-weight: 720; letter-spacing: -.02em; }
+.st-contas-topo p { color: var(--st-muted); font-size: 13px; margin-top: 2px; }
+.st-contas-topo p button { display: inline-flex; align-items: center; gap: 3px; font-weight: 600; color: var(--st-text); }
+.st-contas-topo p button svg { color: var(--st-accent); }
+.st-contas-topo p button:hover { color: var(--st-accent); }
+.st-contas-grupo { border-radius: var(--st-raio-painel); border: 1px solid var(--st-border); background: var(--st-surface); }
+.st-contas-grupo > header {
+  display: flex; align-items: center; gap: 12px; padding: 12px 18px;
+  background: var(--st-topbar); border-radius: var(--st-raio-painel) var(--st-raio-painel) 0 0;
+}
+.st-contas-grupo h3 { display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 700; }
+.st-contas-grupo > header p, .st-conta-nome small, .st-conta-total,
+.st-conta-detalhes p, .st-conta-relatorios p, .st-conta-fonte small {
+  color: var(--st-muted); font-size: 12px; font-weight: 450;
+}
+.st-conta-total { margin-left: auto; white-space: nowrap; }
+.st-conta-total .st-mono { color: var(--st-text); margin-right: 3px; }
+.st-conta { border-top: 1px solid var(--st-border); scroll-margin-block: 16px; }
+.st-conta:last-child, .st-conta:last-child .st-conta-detalhes { border-radius: 0 0 var(--st-raio-painel) var(--st-raio-painel); }
+.st-conta-linha {
+  display: grid; grid-template-columns: minmax(0, 1fr) 110px 140px 114px 32px;
+  align-items: center; gap: 12px; padding: 10px 14px 10px 20px; min-height: 66px;
+}
+.st-conta[data-aberto=true] .st-conta-linha { background: var(--st-surface-2); box-shadow: inset 2px 0 var(--st-accent); }
+.st-conta-nome { display: flex; align-items: center; text-align: left; gap: 16px; min-width: 0; align-self: stretch; }
+.st-conta-nome > span:last-child { display: grid; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.st-conta-nome strong { font-size: 14px; font-weight: 680; }
+.st-conta-nome:hover strong, .st-conta-seta[aria-expanded=true] { color: var(--st-accent); }
+.st-conta-versao { font-size: 12px; color: var(--st-muted); }
+.st-conta-linha .st-conta-vinculo { justify-self: end; min-width: 104px; }
+.st-conta-vinculo:not(.st-btn-ghost) svg { color: var(--st-accent); }
+.st-conta-seta { width: 32px; padding: 0; }
+.st-conta-seta[aria-expanded=true] svg, .st-conta-relatorios[open] > summary svg { transform: rotate(180deg); }
+.st-conta-detalhes {
+  display: grid; grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr); gap: 22px;
+  padding: 18px 20px 20px; border-top: 1px solid var(--st-border); background: var(--st-topbar);
+}
+.st-conta-acoes { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; overflow-wrap: anywhere; }
+.st-conta-acoes h3 { font-size: 13px; }
+.st-conta-acoes .st-actions { margin-top: 5px; gap: 6px; }
+.st-conta-acoes > .st-field { margin-block: 4px; max-width: 100%; }
+.st-conta-acoes > .st-btn-ghost { margin-left: -9px; }
+.st-conta-acoes > .st-btn-ghost:hover { color: var(--st-block); }
+.st-conta-detalhes form { display: grid; gap: 16px; border-left: 1px solid var(--st-border); padding-left: 22px; }
+.st-conta-detalhes form .st-actions { justify-content: flex-end; }
+.st-conta-campos { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; }
+.st-conta-instalacao, .st-conta-campos .st-conta-check { grid-column: 1 / -1; }
+.st-conta-instalacao small { font-size: 11px; color: var(--st-muted); }
+.st-conta-campos :is(.st-field, .st-input), .st-conta-dialogo :is(.st-select, .st-input) { min-width: 0; width: 100%; }
+.st-conta-cores { display: flex; flex-wrap: wrap; min-height: 34px; align-items: center; gap: 4px; }
+.st-conta-cores button {
+  display: grid; place-items: center; width: 21px; height: 21px; border: 1px solid var(--st-border-strong);
+  background: var(--cor); border-radius: 4px; color: var(--st-accent-ink);
+}
+.st-conta-cores button:first-child { color: var(--st-muted); }
+.st-conta-cores button[aria-pressed=true] { outline: 1px solid var(--st-text); outline-offset: 1px; }
+.st-conta-check { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; }
+.st-conta-check input { accent-color: var(--st-accent); width: 15px; height: 15px; }
+
+.st-conta-relatorios { font-size: 13px; color: var(--st-muted); }
+.st-conta-relatorios summary { display: flex; gap: 8px; align-items: center; cursor: pointer; width: fit-content; font-weight: 600; }
+.st-conta-relatorios summary:hover, .st-conta-relatorios[open] summary { color: var(--st-text); }
+.st-conta-relatorios > :not(summary) { margin-top: 10px; }
+.st-conta-fonte { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; overflow-wrap: anywhere; }
+.st-conta-fonte span { font-weight: 600; color: var(--st-text); }
+.st-conta-fonte small { margin-right: auto; }
+.st-conta-leitura, .st-conta-aviso { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.st-conta-leitura { color: var(--st-muted); }
+.st-conta-aviso > svg { color: var(--st-pass); flex: none; }
+.st-conta-aviso[role=alert] > svg { color: var(--st-warn); }
+.st-conta-aviso span { flex: 1; overflow-wrap: anywhere; }
+.st-conta-cuidado, .st-conta-acoes .st-conta-cuidado { color: var(--st-warn); }
+dialog.st-conta-dialogo { width: min(490px, calc(100vw - 24px)); max-height: calc(100dvh - 30px); }
+.st-conta-dialogo .st-dialog-body { font-size: 13px; min-height: 0; gap: 14px; overflow-wrap: anywhere; }
+.st-conta-dialogo .st-dialog-body p:not(.st-conta-cuidado) { color: var(--st-muted); }
+.st-conta-dialogo .st-dialog-body :is(strong, code) { color: var(--st-text); }
+.st-conta-dialogo .st-dialog-foot { flex-wrap: wrap; }
+.st-conta-dialogo .st-segmented { width: fit-content; max-width: 100%; }
+.st-conta-escolha { display: flex; align-items: center; gap: 11px; }
+.st-conta-escolha .st-select { flex: 1; }
+.st-conta-codigo { display: block; font-size: 21px; letter-spacing: .1em; margin-top: 10px; }
+.st-ajustes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; overflow-wrap: anywhere; }
+.st-ajustes .st-segmented { flex-wrap: wrap; width: fit-content; max-width: 100%; }
+.st-ajustes .st-segmented button { padding-inline: 8px; flex: auto; }
+.st-ajustes-linha { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.st-ajustes .st-panel-box { min-width: 0; }
+.st-ajustes .st-kpi-label { color: var(--st-muted); }
+.st-ajustes .st-field-counter { color: var(--st-text); }
+@container st-page (max-width: 480px) {
+  .st-ajustes .st-kpi-cell { padding: 10px; }
+  .st-ajustes .st-kpi-value { font-size: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes st-girar { to { transform: rotate(1turn); } }
+  html:not(.movimento-nunca) .st-girar { animation: st-girar 1s linear infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog.st-conta-dialogo { transition: none; transform: none; }
+}
+@container st-page (max-width: 860px) {
+  .st-conta-linha { grid-template-columns: minmax(0, 1fr) 80px 120px 110px 30px; gap: 8px; padding-inline: 14px 10px; }
+  .st-conta-campos { grid-template-columns: minmax(0,1fr); }
+  .st-contas-grupo > header { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; padding-inline: 14px; }
+  .st-contas-grupo > header p { grid-column: 1/-1; grid-row: 2; }
+  .st-conta-nome { gap: 12px; }
+}
+@container st-page (max-width: 680px) {
+  .st-config .st-header-copy { flex: 1 1 auto; }
+  .st-config > .st-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    align-items: stretch;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: visible;
+  }
+  .st-config > .st-tabs .st-tab {
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+    text-wrap: balance;
+    min-width: 0;
+    min-height: 48px;
+    height: auto;
+    padding: 7px 10px;
+    font-size: 13px;
+    line-height: 1.3;
+    gap: 7px;
+    border: 1px solid var(--st-border);
+    background: var(--st-chapa);
+  }
+  .st-config > .st-tabs .st-tab:not([aria-current]):hover { background-image: var(--st-sobre); }
+  .st-config > .st-tabs .st-tab svg { flex-shrink: 0; }
+  .st-conta-linha { grid-template-columns: minmax(0,1fr) auto 44px; gap: 4px; padding-block: 12px; }
+  .st-conta-versao { display: none; }
+  .st-conta-linha .st-status { grid-column: 1; grid-row: 2; padding-left: 35px; }
+  .st-conta-vinculo { grid-column: 2; grid-row: 1 / 3; }
+  .st-conta-seta { grid-column: 3; grid-row: 1 / 3; }
+  .st-conta-nome { align-items: flex-start; }
+  .st-conta-detalhes { grid-template-columns: minmax(0, 1fr); padding: 14px; gap: 15px; }
+  .st-conta-detalhes form { padding: 14px 0 0; border: 0; border-top: 1px solid var(--st-border); }
+  .st-conta-total { font-size: 11px; }
+}
+@container st-page (max-width: 455px) {
+  .st-config > .st-tabs .st-tab svg { display: none; }
+  .st-config > .st-tabs .st-tab { font-size: 13px; padding-inline: 8px; }
+  .st-config > .st-header { gap: 7px; }
+  .st-config > .st-header .st-btn { padding-inline: 7px; font-size: 11px; }
+  .st-contas-topo .st-actions { width: 100%; gap: 6px; }
+  .st-contas-topo .st-actions .st-btn { padding-inline: 7px; flex: 1; font-size: 12px; gap: 5px; }
+  .st-contas-grupo > header { padding-inline: 12px; }
+  .st-contas-grupo h3 { font-size: 13px; gap: 6px; }
+  .st-contas-grupo > header p { font-size: 11.5px; }
+  .st-conta-linha { padding: 12px; grid-template-columns: minmax(0,1fr) auto 44px; gap: 8px; }
+  .st-conta-nome { grid-column: 1 / 3; }
+  .st-conta-seta { grid-column: 3; grid-row: 1; }
+  .st-conta-linha .st-status { padding-left: 35px; }
+  .st-conta-linha .st-conta-vinculo { grid-row: 2; grid-column: 2 / -1; }
+  .st-instrucoes .st-actions { gap: 3px; }
+  .st-instrucoes .st-actions .st-btn { font-size: 12px; padding-inline: 8px; }
+}
+@container st-page (max-width: 325px) {
+  .st-conta-linha .st-status { padding-left: 0; }
+  .st-config > .st-tabs .st-tab { font-size: 12px; letter-spacing: -.025em; padding-inline: 5px; }
+  .st-config .st-back-full { display: none; }
+  .st-config .st-back-short { display: inline; }
+  .st-config > .st-header .st-btn { padding-inline: 12px; font-size: 12px; min-width: 90px; }
+  .st-contas-topo .st-actions .st-btn { flex: 1 0 100%; }
+  .st-contas-grupo h3 svg { display: none; }
+}
+@media (max-width: 500px) {
+  .st-conta-dialogo .st-dialog-foot { padding: 10px 12px; gap: 6px; }
+  .st-conta-dialogo .st-dialog-foot .st-btn { padding-inline: 8px; font-size: 12px; }
+}

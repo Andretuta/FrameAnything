@@ -1,0 +1,9 @@
+Use $edit-by-handoff para criar um filme de lançamento de [produto] para [público]. Quero a mesma qualidade da apresentação do FrameAnything e do anúncio da IRIS 01. Use o GPT‑6.3 Astra. Parta do que o produto realmente faz.
+
+Mostre a dificuldade de [tarefa] e a ação que a resolve. Faça primeiro [demonstração] no próprio produto. Ela precisa funcionar como um filme independente, com um assunto claro, movimento convincente e um final que se sustente. Mostre o resultado em tela cheia. Depois revele o controle usado para revisar um único detalhe. Compare no mesmo enquadramento.
+
+Estude as referências da skill e qualquer link novo com o som ligado. Sinalize o que não abrir e siga adiante. Para cada corte, compare a saída com a entrada. O que leva o olhar ou o ouvido de uma para a outra? O que se perderia sem esse corte? Quando ele atrapalharia? Como reconhecer o mesmo problema em outro filme?
+
+Sincronize os gestos e as teclas com os sons. Escute os efeitos sozinhos. Deixe a música ceder onde o som real puder conduzir a cena. Use apenas material autorizado, sem novos gastos. Termine com a marca e dê tempo para ler.
+
+Entregue o anúncio em inglês com 45 segundos, em 16:9 e 9:16, e a demonstração em arquivo separado. Inclua a edição, o som em faixas separadas e as notas dos cortes. Identifique as cenas reconstituídas e o que veio do produto. Confira os vídeos com som antes de entregar. Não publique.

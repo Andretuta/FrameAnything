@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Qual era a pergunta?</title>
+<style>
+  @font-face { font-family: Titan; src: url('/fontes/titan-one-latin-400-normal.woff2') }
+  html, body, svg { display: block; margin: 0; overflow: hidden; width: 720px; height: 1280px; background: #cbabfc }
+  text { fill: #30193e; font: 400 106px Titan, sans-serif; text-anchor: middle }
+  .contorno { stroke: #30193e; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round }
+  .luz { stroke: #ffffe9; stroke-linecap: round; stroke-width: 9; fill: none }
+  .led { stroke: #c9ff65; stroke-linecap: round; stroke-width: 14; fill: none }
+  .pergunta { fill: #edff52; font-size: 192px; stroke: #30193e; stroke-width: 16; paint-order: stroke; stroke-linejoin: round }
+</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Um robô confiante afirma que sabe de tudo. Depois, confuso, pergunta qual era a pergunta.">
+  <defs>
+    <radialGradient id="palco" cx=".48" cy=".41" r=".7">
+      <stop stop-color="#fee4ef"/><stop offset=".7" stop-color="#d8b7ff"/><stop offset="1" stop-color="#bba4fa"/>
+    </radialGradient>
+    <linearGradient id="casco" x2=".28" y2="1">
+      <stop stop-color="#fffde7"/><stop offset=".5" stop-color="#fff0d0"/><stop offset=".85" stop-color="#f6c7ac"/><stop offset="1" stop-color="#c185a1"/>
+    </linearGradient>
+    <linearGradient id="terminal" x2=".2" y2="1">
+      <stop stop-color="#14243e"/><stop offset="1" stop-color="#271531"/>
+    </linearGradient>
+    <linearGradient id="rosa" x2=".3" y2="1">
+      <stop stop-color="#ff9ba0"/><stop offset=".48" stop-color="#ff5278"/><stop offset="1" stop-color="#bc2958"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".15" y2="1">
+      <stop stop-color="#b993c1"/><stop offset=".5" stop-color="#6e527e"/><stop offset="1" stop-color="#462944"/>
+    </linearGradient>
+    <pattern id="linhas" width="3" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0H3" stroke="#a4ffac" stroke-opacity=".09" stroke-width="3"/>
+    </pattern>
+    <pattern id="pontos" width="31" height="31" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <circle cx="16" cy="16" r="3" fill="#8947cd" opacity=".24"/>
+    </pattern>
+    <g id="brilho" class="contorno">
+      <path d="M0 -51Q1 -5 39 0Q4 1 0 51Q-2 3 -39 0Q-1 -5 0 -51Z" fill="#eeff52"/>
+    </g>
+    <g id="orelha" class="contorno">
+      <rect x="-30" y="-82" width="89" height="170" rx="40" fill="url(#metal)"/>
+      <rect x="-58" y="-63" width="62" height="132" rx="29" fill="url(#rosa)"/>
+      <path d="M-40 -39V-19" class="luz"/>
+      <path d="M-38 20V36M-22 12V42" stroke-width="6"/>
+    </g>
+    <g id="luva" class="contorno">
+      <rect x="-35" y="25" width="70" height="47" rx="19" fill="url(#metal)"/>
+      <path d="M-45 11L-51 -23Q-52 -41 -36 -43Q-27 -43 -21 -29L-21 -47Q-20 -63 -5 -62Q9 -62 10 -45L10 -30Q15 -51 30 -46Q42 -42 42 -24L40 -3Q59 -23 67 -9Q78 7 49 33Q7 69 -32 36Z" fill="url(#casco)"/>
+      <path d="M-21 -29V-4M10 -30L9 -5M40 -3Q19 0 15 16" fill="none" stroke-width="6"/>
+    </g>
+    <g id="olho">
+      <ellipse rx="36" ry="58" fill="#b7ff72"/>
+      <ellipse cx="-10" cy="-24" rx="11" ry="15" fill="#faffcf"/>
+    </g>
+    <path id="bracoA"/><path id="bracoB"/>
+  </defs>
+  <rect width="720" height="1280" fill="url(#palco)"/>
+  <path d="M0 380L720 0H0ZM720 706L0 1120V1280H720Z" fill="url(#pontos)"/>
+  <use href="#brilho" id="estrelaA"/>
+  <use href="#brilho" id="estrelaB"/>
+  <g id="duvida">
+    <text class="pergunta" x="131" y="235" transform="rotate(-19 131 188)">?</text>
+    <text class="pergunta" x="584" y="190" transform="rotate(17 584 142)">?</text>
+  </g>
+  <g id="torax" class="contorno">
+    <rect x="290" y="596" width="140" height="165" rx="43" fill="url(#metal)"/>
+    <path d="M204 757Q200 701 275 685L447 685Q521 700 516 765L492 882Q480 932 360 936Q239 932 228 882Z" fill="url(#casco)"/>
+    <path d="M238 844Q367 885 482 844L471 895Q365 942 249 896Z" fill="#ac6584" opacity=".45" stroke="none"/>
+    <path d="M243 764Q242 730 288 723" class="luz"/>
+    <rect x="276" y="740" width="168" height="124" rx="46" fill="url(#rosa)"/>
+    <rect x="293" y="758" width="134" height="88" rx="30" fill="#281e3b"/>
+    <g id="medidor" stroke-width="9" stroke="#cbff67"/>
+    <circle cx="203" cy="775" r="42" fill="url(#metal)"/>
+    <circle cx="517" cy="775" r="42" fill="url(#metal)"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <use href="#bracoA" stroke="#30193e" stroke-width="53"/>
+    <use href="#bracoB" stroke="#30193e" stroke-width="53"/>
+    <use href="#bracoA" id="molaA" style="stroke:#a77eb3;stroke-width:36;stroke-dasharray:3 17"/>
+    <use href="#bracoB" id="molaB" style="stroke:#a77eb3;stroke-width:36;stroke-dasharray:3 17"/>
+  </g>
+  <g id="cabeca">
+    <g id="antena" class="contorno">
+      <path d="M0 -190V-303" stroke-width="19"/>
+      <path d="M-4 -190V-303" stroke="#fcab93" stroke-width="6"/>
+      <circle cy="-303" r="35" fill="url(#rosa)"/>
+      <circle cx="-10" cy="-315" r="9" fill="#fffde7" stroke="none"/>
+      <rect x="-44" y="-226" width="88" height="47" rx="20" fill="url(#metal)"/>
+    </g>
+    <use href="#orelha" x="-235"/>
+    <use href="#orelha" transform="translate(235) scale(-1 1)"/>
+    <rect x="-258" y="-201" width="516" height="392" rx="150" fill="url(#casco)" class="contorno"/>
+    <path d="M-220 -96Q-193 -171 -86 -172L75 -172" class="luz"/>
+    <path d="M-189 123Q-156 174 0 172T189 123" stroke="#a55476" opacity=".42" stroke-width="6" fill="none"/>
+    <rect x="-221" y="-151" width="442" height="298" rx="116" fill="url(#terminal)" class="contorno"/>
+    <path d="M-184 -53Q-162 -122 -91 -121L-32 -121" stroke="#76587e" opacity=".52" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <g id="expressao">
+      <use href="#olho" id="olhoA"/><use href="#olho" id="olhoB"/>
+      <path id="sobrancelhaA" d="M-139 -97Q-109 -110 -76 -97" class="led"/>
+      <path id="sobrancelhaB" d="M76 -97Q109 -110 139 -97" class="led"/>
+      <path d="M-169 45H-126M126 45H169" stroke="#ff76a2" stroke-width="15" stroke-linecap="round"/>
+      <path id="boca" class="led" style="fill:#bcff76;stroke-width:9;stroke-linejoin:round"/>
+    </g>
+    <rect x="-217" y="-147" width="434" height="290" rx="112" fill="url(#linhas)"/>
+  </g>
+  <use href="#luva" id="maoA"/><use href="#luva" id="maoB"/>
+  <g id="legenda">
+    <text id="linhaA" x="360" y="1074" textLength="393" lengthAdjust="spacingAndGlyphs">EU SEI</text>
+    <path d="M30 1115L683 1090L702 1223L25 1242Z" fill="#edff52" class="contorno"/>
+    <text id="linhaB" x="360" y="1209" textLength="526" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 360 1163)">DE TUDO!</text>
+  </g>
+  <g id="pausa" fill="#30193e">
+    <circle cx="278" cy="1110" r="21"/><circle cx="360" cy="1110" r="21"/><circle cx="442" cy="1110" r="21"/>
+  </g>
+</svg>
+<script>
+  const el = id => document.getElementById(id)
+  const attr = (id, nome, v) => el(id).setAttribute(nome, v)
+  const mover = (id, x, y, graus=0, sx=1, sy=sx) => attr(id, 'transform',
+    'translate(' + x + ' ' + y + ') rotate(' + graus + ') scale(' + sx + ' ' + sy + ')')
+  const fase = (x, a, b) => Math.max(0, Math.min(1, (x - a) / (b - a)))
+  const curva = x => x * x * (3 - 2 * x)
+  // Milissegundos absolutos das vogais e fechamentos, a partir dos fonemas pt-br.
+  // Os dois últimos valores controlam abertura vertical e largura da boca.
+  const boca = [
+    [0,0,48],[360,0,47],[400,36,43],[510,22,25],[571,4,50],[673,36,62],[801,18,48],
+    [880,4,41],[967,19,53],[1030,1,41],[1099,0,33],[1147,31,24],[1287,11,22],
+    [1310,1,28],[1380,23,24],[1467,0,49],[1750,0,40],[2050,0,28],[2505,0,31],
+    [2578,27,24],[2700,52,47],[2810,25,23],[2880,46,52],[3039,7,39],[3091,33,40],
+    [3184,48,56],[3300,2,41],[3372,0,29],[3426,28,52],[3541,11,37],[3614,6,36],
+    [3671,3,33],[3722,42,25],[3848,25,28],[3941,7,28],[4022,0,24],[4071,30,42],
+    [4182,0,39],[4500,0,43]
+  ]
+  const barras = Array.from({length: 7}, (_, i) => {
+    const linha = document.createElementNS('http://www.w3.org/2000/svg','path')
+    el('medidor').append(linha)
+    return linha
+  })
+  window.mostrar = function (t) {
+    const ms = Math.max(0, Math.min(4500, 1000 * t))
+    const p = curva(fase(ms, 1470, 2170))
+    const perguntar = curva(fase(ms, 2220, 2540))
+    const balanco = Math.sin(ms * .0055)
+    const falar = Math.max(1, boca.findIndex(item => item[0] >= ms))
+    const [a, a1, a2] = boca[falar - 1], [b, b1, b2] = boca[falar]
+    const k = fase(ms, a, b)
+    const h = a1 + (b1 - a1) * k, w = a2 + (b2 - a2) * k
+    const sorriso = 27 - 35 * p
+    attr('boca', 'd', 'M' + -w + ' 68Q0 ' + (68 + sorriso - .66 * h) + ' ' + w +
+      ' 68Q0 ' + (68 + sorriso + 1.34 * h) + ' ' + -w + ' 68Z')
+    barras.forEach((linha, i) => {
+      const v = 5 + h * (.21 + .23 * Math.cos(ms * .028 + i * 1.7))
+      linha.setAttribute('d', 'M' + (315 + i * 15) + ' ' + (802 - v) + 'v' + 2 * v)
+    })
+    mover('torax', 0, 6 * balanco)
+    mover('cabeca', 360 + 8 * balanco, 475 + 9 * balanco + 22 * p - h / 5,
+      -5 + 15 * p + 2.3 * Math.sin(ms * .007))
+    attr('antena', 'transform', 'rotate(' + (8 * balanco - 19 * p) + ' 0 -194)')
+    const piscar = Math.min(1, Math.min(Math.abs(ms - 1610), Math.abs(ms - 2090),
+      Math.abs(ms - 3500)) / 76)
+    mover('expressao', -10 + 18 * p, 6 * p)
+    mover('olhoA', -106, -16, 0, 1 + .15 * p, .05 + piscar * (.88 + .1 * p))
+    mover('olhoB', 106, -16, 0, 1 - .14 * p, .05 + piscar * (.88 - .24 * p))
+    attr('sobrancelhaA', 'transform', 'translate(0 ' + (-12 * p) + ') rotate(' + (22 - 51 * p) + ' -108 -97)')
+    attr('sobrancelhaB', 'transform', 'translate(0 ' + (17 * p) + ') rotate(' + (-22 + 21 * p) + ' 108 -97)')
+    const palmaA = 865 - 165 * p + 10 * balanco, palmaB = 682 + 41 * p - 18 * balanco
+    attr('bracoA','d','M203 775Q127 896 96 ' + palmaA)
+    attr('bracoB','d','M517 775Q616 874 627 ' + palmaB)
+    mover('maoA', 93, palmaA, -55 + 14 * p)
+    mover('maoB', 627, palmaB, 22 + 21 * p, -1, 1)
+    mover('estrelaA', 114, 176, -18, (1 - p) * (1.2 + .13 * balanco))
+    mover('estrelaB', 595, 227, 16, (1 - p) * (1 + .16 * balanco))
+    attr('duvida', 'opacity', p)
+    mover('duvida', 0, 33 * (1 - p) + 7 * balanco)
+    const segunda = ms >= 2220
+    el('linhaA').textContent = segunda ? 'QUAL ERA' : 'EU SEI'
+    el('linhaB').textContent = segunda ? 'A PERGUNTA?' : 'DE TUDO!'
+    attr('linhaA', 'textLength', segunda ? 540 : 393)
+    attr('linhaB', 'textLength', segunda ? 606 : 526)
+    const entrada = segunda ? perguntar : 1 - curva(fase(ms, 1500, 1750))
+    mover('legenda', 0, (1 - entrada) * 307)
+    attr('pausa', 'opacity', curva(fase(ms, 1700, 1840)) * (1 - curva(fase(ms, 2200, 2340))))
+  }
+  window.mostrar(0)
+</script>
+</html>

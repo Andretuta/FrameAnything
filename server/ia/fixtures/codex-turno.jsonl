@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"00000000-0000-4000-8000-000000000002"}
+{"type":"item.completed","item":{"type":"mcp_tool_call","server":"estudio","tool":"ver_estado","status":"completed"}}
+{"type":"item.completed","item":{"type":"agent_message","text":"pronto"}}
+{"type":"turn.completed"}

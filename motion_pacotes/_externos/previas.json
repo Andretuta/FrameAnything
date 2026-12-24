@@ -1,0 +1,3216 @@
+{
+ "turner.eight-minutes": {
+  "formato": "16:9",
+  "duracao": 5.07,
+  "credito": "Eight Minutes, by Turner",
+  "fonte": "https://github.com/Andretuta/FrameAnything/blob/main/recursos/skills/eight-minutes/SKILL.md",
+  "gravada": true
+ },
+ "cinetic.light-word": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "arte.sisley": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/47_sisley.js",
+  "gravada": true
+ },
+ "cinetic.planet-pull": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "frameanything.cut-by-cut": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "FrameAnything",
+  "fonte": "https://github.com/Andretuta/FrameAnything/blob/main/showcase/iris/README.md",
+  "gravada": true
+ },
+ "cinetic.tracked-type": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "arte.chagall": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/49_chagall.js",
+  "gravada": true
+ },
+ "cinetic.iso-floor": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "explainer.3d-globe-network": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/3d-globe-network.webp"
+ },
+ "explainer.agent-swarm-orch": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/agent-swarm-orch.webp"
+ },
+ "explainer.ai-automation-pipeline": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/ai-automation-pipeline.webp"
+ },
+ "explainer.ai-risk-creature-fable": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/ai-risk-creature-fable.webp"
+ },
+ "explainer.algorithm-manim-canvas": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/algorithm-manim-canvas.webp"
+ },
+ "explainer.amerra-medical-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/amerra-medical-3d.webp"
+ },
+ "explainer.anatomy-orbit-tutorial": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/anatomy-orbit-tutorial.webp"
+ },
+ "explainer.ancient-athens-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/ancient-athens-3d.webp"
+ },
+ "explainer.ancient-civ-mapboard": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/ancient-civ-mapboard.webp"
+ },
+ "explainer.api-cost-showdown": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/api-cost-showdown.webp"
+ },
+ "explainer.astrum-space-odyssey": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/astrum-space-odyssey.webp"
+ },
+ "explainer.aviation-blackbox-radar": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/aviation-blackbox-radar.webp"
+ },
+ "explainer.aviation-design-chronicle": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/aviation-design-chronicle.webp"
+ },
+ "explainer.battle-map-tactics": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/battle-map-tactics.webp"
+ },
+ "explainer.bazbattles-war-parchment": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/bazbattles-war-parchment.webp"
+ },
+ "explainer.before-after-ux-slider": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/before-after-ux-slider.webp"
+ },
+ "explainer.bento-keynote": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/bento-keynote.webp"
+ },
+ "explainer.billion-dark-cinema": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/billion-dark-cinema.webp"
+ },
+ "explainer.bio-cellular-micro": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/bio-cellular-micro.webp"
+ },
+ "explainer.blackhole-glsl": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/blackhole-glsl.webp"
+ },
+ "explainer.border-microcartography": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/border-microcartography.webp"
+ },
+ "explainer.branch-hardware-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/branch-hardware-3d.webp"
+ },
+ "explainer.canon-ship-turntable": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/canon-ship-turntable.webp"
+ },
+ "explainer.casually-minimal-doodle": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/casually-minimal-doodle.webp"
+ },
+ "explainer.cellular-bio-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/cellular-bio-3d.webp"
+ },
+ "explainer.cgpgrey-stick-logic": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/cgpgrey-stick-logic.webp"
+ },
+ "explainer.cinema-code-diff": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/cinema-code-diff.webp"
+ },
+ "explainer.civic-infra-exploded": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/civic-infra-exploded.webp"
+ },
+ "explainer.clean-vector-explainer": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/clean-vector-explainer.webp"
+ },
+ "explainer.cli-terminal-launch": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/cli-terminal-launch.webp"
+ },
+ "explainer.clinical-procedure-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/clinical-procedure-3d.webp"
+ },
+ "explainer.coldfusion-empire": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/coldfusion-empire.webp"
+ },
+ "explainer.cosmos-ambient-odyssey": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/cosmos-ambient-odyssey.webp"
+ },
+ "explainer.crash-physics-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/crash-physics-3d.webp"
+ },
+ "explainer.cyberpunk-glitch": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/cyberpunk-glitch.webp"
+ },
+ "explainer.day30-challenge-tracker": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/day30-challenge-tracker.webp"
+ },
+ "explainer.dayone-docu-essay": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/dayone-docu-essay.webp"
+ },
+ "explainer.desktop-stickman-studio": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/desktop-stickman-studio.webp"
+ },
+ "explainer.domain-knowledge-poster": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/domain-knowledge-poster.webp"
+ },
+ "explainer.domino-chain-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/domino-chain-3d.webp"
+ },
+ "explainer.dopamine-brain-spike": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/dopamine-brain-spike.webp"
+ },
+ "explainer.eastory-frontline-map": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/eastory-frontline-map.webp"
+ },
+ "explainer.empire-rank-timeline": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/empire-rank-timeline.webp"
+ },
+ "explainer.empire-territory-timelapse": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/empire-territory-timelapse.webp"
+ },
+ "explainer.engineering-force-diagram": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/engineering-force-diagram.webp"
+ },
+ "explainer.epichistory-3d-campaign": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/epichistory-3d-campaign.webp"
+ },
+ "explainer.evolution-agent-blobs": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/evolution-agent-blobs.webp"
+ },
+ "explainer.exploded-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/exploded-3d.webp"
+ },
+ "explainer.fern-3d-crime-room": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/fern-3d-crime-room.webp"
+ },
+ "explainer.finance-diorama-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/finance-diorama-3d.webp"
+ },
+ "explainer.flotilla-track-diagram": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/flotilla-track-diagram.webp"
+ },
+ "explainer.founder-mrr-milestone": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/founder-mrr-milestone.webp"
+ },
+ "explainer.geo-puzzle-diagram": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/geo-puzzle-diagram.webp"
+ },
+ "explainer.geohistory-map-chronicle": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/geohistory-map-chronicle.webp"
+ },
+ "explainer.geopolitics-chokepoint": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/geopolitics-chokepoint.webp"
+ },
+ "explainer.github-3d-skyline": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/github-3d-skyline.webp"
+ },
+ "explainer.globaldata-3d-scale": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/globaldata-3d-scale.webp"
+ },
+ "explainer.heritage-architecture-walk": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/heritage-architecture-walk.webp"
+ },
+ "explainer.hoog-3d-monolith": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/hoog-3d-monolith.webp"
+ },
+ "explainer.illustrated-civilization-story": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/illustrated-civilization-story.webp"
+ },
+ "explainer.industrial-flow-cutaway": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/industrial-flow-cutaway.webp"
+ },
+ "explainer.inflation-basket-shrink": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/inflation-basket-shrink.webp"
+ },
+ "explainer.infographics-flat-motion": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/infographics-flat-motion.webp"
+ },
+ "explainer.intuitive-3d-physics": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/intuitive-3d-physics.webp"
+ },
+ "explainer.iphone-spatial-reel": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/iphone-spatial-reel.webp"
+ },
+ "explainer.kento-bento-blueprint": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/kento-bento-blueprint.webp"
+ },
+ "explainer.kinetic-data-poster": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/kinetic-data-poster.webp"
+ },
+ "explainer.kinetic-stomp-drums": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/kinetic-stomp-drums.webp"
+ },
+ "explainer.kurzgesagt-cosmos": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/kurzgesagt-cosmos.webp"
+ },
+ "explainer.lemmino-noir-dossier": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/lemmino-noir-dossier.webp"
+ },
+ "explainer.lesics-engineering-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/lesics-engineering-3d.webp"
+ },
+ "explainer.liquid-glass-manifesto": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/liquid-glass-manifesto.webp"
+ },
+ "explainer.llm-transformer-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/llm-transformer-3d.webp"
+ },
+ "explainer.local-vs-cloud-stack": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/local-vs-cloud-stack.webp"
+ },
+ "explainer.macbook-3d-showcase": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/macbook-3d-showcase.webp"
+ },
+ "explainer.machine-cutaway-3d": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/machine-cutaway-3d.webp"
+ },
+ "explainer.macmave-3d-mystery": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/macmave-3d-mystery.webp"
+ },
+ "explainer.macro-cycle-clock": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/macro-cycle-clock.webp"
+ },
+ "explainer.magnates-corkboard": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/magnates-corkboard.webp"
+ },
+ "explainer.metro-line-growth": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/metro-line-growth.webp"
+ },
+ "explainer.military-toe-cards": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/military-toe-cards.webp"
+ },
+ "explainer.mindset-minimal-ink": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/mindset-minimal-ink.webp"
+ },
+ "explainer.motorsport-crash-replay": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/motorsport-crash-replay.webp"
+ },
+ "explainer.nasa-cosmos-sim": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/nasa-cosmos-sim.webp"
+ },
+ "explainer.nation-animated-chronicle": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/nation-animated-chronicle.webp"
+ },
+ "explainer.nautical-diagram-cutaway": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/nautical-diagram-cutaway.webp"
+ },
+ "explainer.naval-convoy-chart": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/naval-convoy-chart.webp"
+ },
+ "explainer.old-vs-new-workflow": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/old-vs-new-workflow.webp"
+ },
+ "explainer.ops-room-track": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/ops-room-track.webp"
+ },
+ "explainer.organ-physiology-anim": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/organ-physiology-anim.webp"
+ },
+ "explainer.oversimplified-history-stage": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/oversimplified-history-stage.webp"
+ },
+ "explainer.pareto-80-20-lever": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/pareto-80-20-lever.webp"
+ },
+ "explainer.pharma-moa-whiteboard": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/pharma-moa-whiteboard.webp"
+ },
+ "explainer.polity-year-morph": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/polity-year-morph.webp"
+ },
+ "explainer.polymatter-vector-econ": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/polymatter-vector-econ.webp"
+ },
+ "explainer.ponzi-pyramid-collapse": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/ponzi-pyramid-collapse.webp"
+ },
+ "explainer.pricing-tier-magnet": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/pricing-tier-magnet.webp"
+ },
+ "explainer.product-hunt-teaser": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/product-hunt-teaser.webp"
+ },
+ "explainer.prompt-to-profit-loop": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/prompt-to-profit-loop.webp"
+ },
+ "explainer.quantum-fluid-shader": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/quantum-fluid-shader.webp"
+ },
+ "explainer.quiz-countdown-hook": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/quiz-countdown-hook.webp"
+ },
+ "explainer.quote-highlighter-reel": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/quote-highlighter-reel.webp"
+ },
+ "explainer.realdata-3d-columns": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/realdata-3d-columns.webp"
+ },
+ "explainer.receipt-expose-scroll": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/receipt-expose-scroll.webp"
+ },
+ "explainer.rich-vs-broke-cashflow": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/rich-vs-broke-cashflow.webp"
+ },
+ "explainer.rise-fall-map-essay": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/rise-fall-map-essay.webp"
+ },
+ "explainer.saas-spatial-tour": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/saas-spatial-tour.webp"
+ },
+ "explainer.satire-punch-explainer": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/satire-punch-explainer.webp"
+ },
+ "explainer.schooloflife-vintage-collage": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/schooloflife-vintage-collage.webp"
+ },
+ "explainer.science-scale-journeys": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/science-scale-journeys.webp"
+ },
+ "explainer.side-hustle-scoreboard": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/side-hustle-scoreboard.webp"
+ },
+ "explainer.siege-fortress-diagram": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/siege-fortress-diagram.webp"
+ },
+ "explainer.social-thread-viral": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/social-thread-viral.webp"
+ },
+ "explainer.spatial-command-k": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/spatial-command-k.webp"
+ },
+ "explainer.speculative-ship-systems": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/speculative-ship-systems.webp"
+ },
+ "explainer.split-timeline-heist": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/split-timeline-heist.webp"
+ },
+ "explainer.sports-telestrator": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/sports-telestrator.webp"
+ },
+ "explainer.spotlight-map-flyover": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/spotlight-map-flyover.webp"
+ },
+ "explainer.stat-chart-race": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/stat-chart-race.webp"
+ },
+ "explainer.stick-qa-history": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/stick-qa-history.webp"
+ },
+ "explainer.structural-load-sketch": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/structural-load-sketch.webp"
+ },
+ "explainer.sunnyv2-rise-fall": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/sunnyv2-rise-fall.webp"
+ },
+ "explainer.swiss-kinetic": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/swiss-kinetic.webp"
+ },
+ "explainer.system-arch-iso": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/system-arch-iso.webp"
+ },
+ "explainer.teded-editorial-cutout": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/teded-editorial-cutout.webp"
+ },
+ "explainer.token-senate-diagram": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/token-senate-diagram.webp"
+ },
+ "explainer.tool-stack-blueprint": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/tool-stack-blueprint.webp"
+ },
+ "explainer.viral-retention-hook": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/viral-retention-hook.webp"
+ },
+ "explainer.vox-halftone": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/vox-halftone.webp"
+ },
+ "explainer.wealth-compounding": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/wealth-compounding.webp"
+ },
+ "explainer.wealth-scale-skyscraper": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/wealth-scale-skyscraper.webp"
+ },
+ "explainer.year-wrapped-recap": {
+  "formato": "16:9",
+  "duracao": 3.4,
+  "credito": "doorlessai/explainer-video · MIT",
+  "fonte": "https://raw.githubusercontent.com/doorlessai/explainer-video/54a75ec737d3f184998b5efeff1e823d6253c048/docs/cards/year-wrapped-recap.webp"
+ },
+ "lemo.art-deco": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/art-deco.mp4"
+ },
+ "lemo.ascii-crt": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/ascii-crt.mp4"
+ },
+ "lemo.assembly-line-diagram": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/assembly-line-diagram.mp4"
+ },
+ "lemo.backrooms": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/backrooms.mp4"
+ },
+ "lemo.bauhaus-shapes": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/bauhaus-shapes.mp4"
+ },
+ "lemo.blueprint": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/blueprint.mp4"
+ },
+ "lemo.brick-toy": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/brick-toy.mp4"
+ },
+ "lemo.briefing-board": {
+  "formato": "16:9",
+  "duracao": 2.08,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/briefing-board.mp4"
+ },
+ "lemo.caption-news": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/caption-news.mp4"
+ },
+ "lemo.cel-anime-80s": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/cel-anime-80s.mp4"
+ },
+ "lemo.chalkboard": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/chalkboard.mp4"
+ },
+ "lemo.circuit-board": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/circuit-board.mp4"
+ },
+ "lemo.city-symphony": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/city-symphony.mp4"
+ },
+ "lemo.colored-pencil": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/colored-pencil.mp4"
+ },
+ "lemo.comic-history": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/comic-history.mp4"
+ },
+ "lemo.countdown": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/countdown.mp4"
+ },
+ "lemo.crayon-book": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/crayon-book.mp4"
+ },
+ "lemo.crayon-world": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Crayon World 3D by 2nd1st, in Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/crayon-world.mp4"
+ },
+ "lemo.dark-documentary": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/dark-documentary.mp4"
+ },
+ "lemo.dark-keynote": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/dark-keynote.mp4"
+ },
+ "lemo.data-physical": {
+  "formato": "16:9",
+  "duracao": 3.54,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/data-physical.mp4"
+ },
+ "lemo.dataviz": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/dataviz.mp4"
+ },
+ "lemo.desktop-flythrough": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/desktop-flythrough.mp4"
+ },
+ "lemo.double-exposure": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/double-exposure.mp4"
+ },
+ "lemo.engraving": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/engraving.mp4"
+ },
+ "lemo.firefly-pointillism": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/firefly-pointillism.mp4"
+ },
+ "lemo.flat-space-explainer": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/flat-space-explainer.mp4"
+ },
+ "lemo.flow-field": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/flow-field.mp4"
+ },
+ "lemo.game-show": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/game-show.mp4"
+ },
+ "lemo.gilded-illumination": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/gilded-illumination.mp4"
+ },
+ "lemo.glass-product": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/glass-product.mp4"
+ },
+ "lemo.halftone-dossier": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/halftone-dossier.mp4"
+ },
+ "lemo.hardcore-info": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/hardcore-info.mp4"
+ },
+ "lemo.hd-2d": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/hd-2d.mp4"
+ },
+ "lemo.hologram-hud": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/hologram-hud.mp4"
+ },
+ "lemo.impasto": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/impasto.mp4"
+ },
+ "lemo.ink-wash": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/ink-wash.mp4"
+ },
+ "lemo.instruction-manual": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/instruction-manual.mp4"
+ },
+ "lemo.ipad-sketch": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/ipad-sketch.mp4"
+ },
+ "lemo.iso-infographic": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/iso-infographic.mp4"
+ },
+ "lemo.isometric-picture-book": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/isometric-picture-book.mp4"
+ },
+ "lemo.lidar-survey": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/lidar-survey.mp4"
+ },
+ "lemo.living-screencast": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/living-screencast.mp4"
+ },
+ "lemo.lowpoly-island": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/lowpoly-island.mp4"
+ },
+ "lemo.manga-panels": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/manga-panels.mp4"
+ },
+ "lemo.map-explainer": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/map-explainer.mp4"
+ },
+ "lemo.marker-paper": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/marker-paper.mp4"
+ },
+ "lemo.memphis-diorama": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Memphis Diorama by EianLu, in Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/memphis-diorama.mp4"
+ },
+ "lemo.microgame": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/microgame.mp4"
+ },
+ "lemo.microscope": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/microscope.mp4"
+ },
+ "lemo.midcentury-toon": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/midcentury-toon.mp4"
+ },
+ "lemo.neon-tubes": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/neon-tubes.mp4"
+ },
+ "lemo.news-package": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/news-package.mp4"
+ },
+ "lemo.newsreel": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/newsreel.mp4"
+ },
+ "lemo.one-bit-dither": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/one-bit-dither.mp4"
+ },
+ "lemo.one-line": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/one-line.mp4"
+ },
+ "lemo.oscilloscope-math": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/oscilloscope-math.mp4"
+ },
+ "lemo.paper-lantern": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/paper-lantern.mp4"
+ },
+ "lemo.paper-popup": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/paper-popup.mp4"
+ },
+ "lemo.papercut-red": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/papercut-red.mp4"
+ },
+ "lemo.pen-plotter": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/pen-plotter.mp4"
+ },
+ "lemo.pictogram-motion": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/pictogram-motion.mp4"
+ },
+ "lemo.pip-simulation": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/pip-simulation.mp4"
+ },
+ "lemo.pixel-rpg": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/pixel-rpg.mp4"
+ },
+ "lemo.pop-art": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/pop-art.mp4"
+ },
+ "lemo.precise-mechanism": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/precise-mechanism.mp4"
+ },
+ "lemo.printed-long-take": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/printed-long-take.mp4"
+ },
+ "lemo.risograph": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/risograph.mp4"
+ },
+ "lemo.rubber-hose": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/rubber-hose.mp4"
+ },
+ "lemo.scifi-toon": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/scifi-toon.mp4"
+ },
+ "lemo.scratch-film": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/scratch-film.mp4"
+ },
+ "lemo.security-xray": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/security-xray.mp4"
+ },
+ "lemo.shadow-puppet": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/shadow-puppet.mp4"
+ },
+ "lemo.silent-film": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/silent-film.mp4"
+ },
+ "lemo.silhouette-rhythm": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/silhouette-rhythm.mp4"
+ },
+ "lemo.silkscreen-poster": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/silkscreen-poster.mp4"
+ },
+ "lemo.sketchnote": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/sketchnote.mp4"
+ },
+ "lemo.spreadsheet": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/spreadsheet.mp4"
+ },
+ "lemo.spy-titles": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/spy-titles.mp4"
+ },
+ "lemo.stained-glass": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/stained-glass.mp4"
+ },
+ "lemo.stick-explainer": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/stick-explainer.mp4"
+ },
+ "lemo.swiss-motion": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/swiss-motion.mp4"
+ },
+ "lemo.teardown": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/teardown.mp4"
+ },
+ "lemo.telestrator": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/telestrator.mp4"
+ },
+ "lemo.text-flash-cuts": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/text-flash-cuts.mp4"
+ },
+ "lemo.thermal-camera": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/thermal-camera.mp4"
+ },
+ "lemo.tilt-shift": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/tilt-shift.mp4"
+ },
+ "lemo.transit-map": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/transit-map.mp4"
+ },
+ "lemo.ukiyoe": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/ukiyoe.mp4"
+ },
+ "lemo.urban-sketch": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/urban-sketch.mp4"
+ },
+ "lemo.vintage-collage": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/vintage-collage.mp4"
+ },
+ "lemo.visual-investigation": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/visual-investigation.mp4"
+ },
+ "lemo.watercolor": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/watercolor.mp4"
+ },
+ "lemo.white-model": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/white-model.mp4"
+ },
+ "lemo.whiteboard": {
+  "formato": "16:9",
+  "duracao": 4.0,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/whiteboard.mp4"
+ },
+ "lemo.woodcut": {
+  "formato": "16:9",
+  "duracao": 3.96,
+  "credito": "Lemo-Opuscar by Lemomo (LemoLab) · CC BY 4.0",
+  "fonte": "https://lemomo-ai.github.io/lemo-opuscar/media/clip/woodcut.mp4"
+ },
+ "animacao.anthropic": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.breakdown": {
+  "formato": "9:16",
+  "duracao": 4.2,
+  "credito": "Artem Novitckii · novitckii.com",
+  "fonte": "https://novitckii.com/lib/animation-skills/breakdown.mp4"
+ },
+ "animacao.dan-koe": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.graph": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "Artem Novitckii · novitckii.com",
+  "fonte": "https://novitckii.com/lib/animation-skills/graph.mp4"
+ },
+ "animacao.kurzgesagt": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.low-poly": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.map-route": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "Artem Novitckii · novitckii.com",
+  "fonte": "https://novitckii.com/lib/animation-skills/map-route.mp4"
+ },
+ "animacao.minecraft": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.minimalistic-graphics": {
+  "formato": "9:16",
+  "duracao": 3.8,
+  "credito": "Artem Novitckii · novitckii.com",
+  "fonte": "https://novitckii.com/lib/animation-skills/minimalistic-graphics.mp4"
+ },
+ "animacao.ps2": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.roblox": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.sims": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.stick-figure": {
+  "formato": "9:16",
+  "duracao": 5.0,
+  "credito": "Artem Novitckii · novitckii.com",
+  "fonte": "https://novitckii.com/lib/animation-skills/stick-figure.mp4"
+ },
+ "animacao.vox": {
+  "formato": "9:16",
+  "duracao": 4.0,
+  "credito": "artemnovitckii/claude-animation-skills · MIT",
+  "fonte": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/e225238a715e5533c0c8f1579eb159a2b849760a/docs/all-styles.gif"
+ },
+ "animacao.zach-d-films": {
+  "formato": "9:16",
+  "duracao": 3.6,
+  "credito": "Artem Novitckii · novitckii.com",
+  "fonte": "https://novitckii.com/lib/animation-skills/zach-d-films.mp4"
+ },
+ "cinematic.film": {
+  "formato": "16:9",
+  "duracao": 10.96,
+  "credito": "Moh4696/cinematic-skill · MIT",
+  "fonte": "https://raw.githubusercontent.com/moh4696/cinematic-skill/bf435561c6203f90f971300efe952b68b5ec3417/examples/film-cold-open.webp"
+ },
+ "arte.cave": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.egypt": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.greek": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.roman": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.gothic": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.renaissance": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.impressionism": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.postimp": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.nouveau": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.cubism": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.bauhaus": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.pop": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.8bit": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.raytrace": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.2026": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.ink": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.klimt": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.munch": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.dunhuang": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.kusama": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.constructivism": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.dali": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.hopper": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.ghibli": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.vaporwave": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.kirby": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.monet": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.seurat": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.matisse": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.haring": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.rembrandt": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.rubberhose": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.shadowpuppet": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.shinkai": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.picasso_blue": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/releases/download/v1.0.0/art-motion-35-styles.mp4"
+ },
+ "arte.rick_morty": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/reference_films/rick_morty",
+  "gravada": true
+ },
+ "arte.giotto": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/38_giotto.js",
+  "gravada": true
+ },
+ "arte.piero": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/39_piero.js",
+  "gravada": true
+ },
+ "arte.raphael": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/40_raphael.js",
+  "gravada": true
+ },
+ "arte.michelangelo": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/41_michelangelo.js",
+  "gravada": true
+ },
+ "arte.guardi": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/42_guardi.js",
+  "gravada": true
+ },
+ "arte.lorenzetti": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/43_lorenzetti.js",
+  "gravada": true
+ },
+ "arte.cortona": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/44_cortona.js",
+  "gravada": true
+ },
+ "arte.renoir": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/45_renoir.js",
+  "gravada": true
+ },
+ "arte.pissarro": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/46_pissarro.js",
+  "gravada": true
+ },
+ "arte.gauguin": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/48_gauguin.js",
+  "gravada": true
+ },
+ "arte.ma_yuan": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/50_ma_yuan.js",
+  "gravada": true
+ },
+ "arte.persian_miniature": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/51_persian_miniature.js",
+  "gravada": true
+ },
+ "arte.south_park": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/52_south_park.js",
+  "gravada": true
+ },
+ "arte.pixar": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/53_pixar.js",
+  "gravada": true
+ },
+ "arte.norte-dunhuang": {
+  "formato": "16:9",
+  "duracao": 5.0,
+  "credito": "alchaincyf/huashu-art-motion · MIT",
+  "fonte": "https://github.com/alchaincyf/huashu-art-motion/tree/d67c6abf5228f6f589a9a72b56d6ca3de952ed4f/scripts/engine/scenes/55_dunhuang.js",
+  "gravada": true
+ },
+ "cinetic.drafting": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.blockprint": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.nightdesk": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.ember": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.gallery": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.quiet": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cream": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.folio": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pixel": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.sketchbook": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cobalt": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.frost": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tray": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.shout": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.hairline-grid": {
+  "formato": "16:9",
+  "duracao": 3.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tech-grid": {
+  "formato": "16:9",
+  "duracao": 3.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-lattice": {
+  "formato": "16:9",
+  "duracao": 3.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.halftone-field": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.planet-rim": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.orbit-lines": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cobalt-arcs": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.photo-plate": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cutting-mat": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.ghost-word": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.four-up": {
+  "formato": "16:9",
+  "duracao": 4.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.caret-cam": {
+  "formato": "16:9",
+  "duracao": 4.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pull-reveal": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.depth-field": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.floor-tilt": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pull-tilt": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.rack-focus": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.exposure-ramp": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tilt-scroll": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.row-track": {
+  "formato": "16:9",
+  "duracao": 4.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.fractal-pull": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-reveal": {
+  "formato": "16:9",
+  "duracao": 6.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.block-burst": {
+  "formato": "16:9",
+  "duracao": 4.67,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.grow-iris": {
+  "formato": "16:9",
+  "duracao": 4.23,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dive-into": {
+  "formato": "16:9",
+  "duracao": 3.63,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.whip-gate": {
+  "formato": "16:9",
+  "duracao": 2.97,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.shove": {
+  "formato": "16:9",
+  "duracao": 3.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.shape-match": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.glitch-cut": {
+  "formato": "16:9",
+  "duracao": 2.77,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.window-open": {
+  "formato": "16:9",
+  "duracao": 3.07,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-iris": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.chip-bloom": {
+  "formato": "16:9",
+  "duracao": 3.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.face-dive": {
+  "formato": "16:9",
+  "duracao": 3.23,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.velocity-cut": {
+  "formato": "16:9",
+  "duracao": 2.9,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.frame-collapse": {
+  "formato": "16:9",
+  "duracao": 3.2,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.lens-iris": {
+  "formato": "16:9",
+  "duracao": 3.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tilt-lift": {
+  "formato": "16:9",
+  "duracao": 3.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cross-fall": {
+  "formato": "16:9",
+  "duracao": 2.9,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pixel-stair": {
+  "formato": "16:9",
+  "duracao": 5.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tile-flood": {
+  "formato": "16:9",
+  "duracao": 2.97,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.interleave": {
+  "formato": "16:9",
+  "duracao": 2.77,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.stamp-hop": {
+  "formato": "16:9",
+  "duracao": 2.57,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.collapse-pill": {
+  "formato": "16:9",
+  "duracao": 2.8,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.step-tear": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.light-sweep": {
+  "formato": "16:9",
+  "duracao": 2.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.bloom": {
+  "formato": "16:9",
+  "duracao": 2.63,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.track-overlay": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-screen": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.chroma-hit": {
+  "formato": "16:9",
+  "duracao": 2.9,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.morph-box": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.grade-resolve": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.stepped": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.shimmer-text": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.glyph-sheen": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pen-marks": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.lens-bulge": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.glow-bars": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.blob-knock": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.corner-hunt": {
+  "formato": "16:9",
+  "duracao": 2.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.step-scan": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.frost-edge": {
+  "formato": "16:9",
+  "duracao": 2.63,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.drift-field": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.ring-burst": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.backdrop-focus": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.slice-shift": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.weight-line": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.bar-stack": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.scale-jump": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.block-out": {
+  "formato": "16:9",
+  "duracao": 2.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.rise-line": {
+  "formato": "16:9",
+  "duracao": 3.57,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.mark-phrase": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.blur-sweep": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.roll-type": {
+  "formato": "16:9",
+  "duracao": 2.57,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tile-word": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-word": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-dive": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.host-type": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.drop-word": {
+  "formato": "16:9",
+  "duracao": 3.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.arc-toss": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.push-apart": {
+  "formato": "16:9",
+  "duracao": 3.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.ink-line": {
+  "formato": "16:9",
+  "duracao": 8.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.scramble-type": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.face-cycle": {
+  "formato": "16:9",
+  "duracao": 2.63,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.corner-line": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cut-away": {
+  "formato": "16:9",
+  "duracao": 1.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.gradient-pass": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.type-head": {
+  "formato": "16:9",
+  "duracao": 2.37,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.caret-follow": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.inline-chip": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.echo-stack": {
+  "formato": "16:9",
+  "duracao": 1.93,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tag-slap": {
+  "formato": "16:9",
+  "duracao": 2.63,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.gather-line": {
+  "formato": "16:9",
+  "duracao": 2.37,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.light-streak": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.clip-exit": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.split-word": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.hinge-word": {
+  "formato": "16:9",
+  "duracao": 3.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.step-whip": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.part-stack": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.slide-off": {
+  "formato": "16:9",
+  "duracao": 1.57,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.eat-squares": {
+  "formato": "16:9",
+  "duracao": 1.97,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.outline-fill": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.word-ticker": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.random-fill": {
+  "formato": "16:9",
+  "duracao": 1.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.letter-rewrite": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.token-blocks": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.giant-truck": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tile-pop": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dealt-stack": {
+  "formato": "16:9",
+  "duracao": 1.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.blob-merge": {
+  "formato": "16:9",
+  "duracao": 2.1,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.lockup-type": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cube-split": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.square-tunnel": {
+  "formato": "16:9",
+  "duracao": 2.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pixel-mark": {
+  "formato": "16:9",
+  "duracao": 1.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.tumble-lockup": {
+  "formato": "16:9",
+  "duracao": 1.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-ring": {
+  "formato": "16:9",
+  "duracao": 2.57,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.curl-ring": {
+  "formato": "16:9",
+  "duracao": 3.1,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pill-burst": {
+  "formato": "16:9",
+  "duracao": 2.9,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cell-stack": {
+  "formato": "16:9",
+  "duracao": 1.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.diagonal-stream": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.block-print": {
+  "formato": "16:9",
+  "duracao": 1.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.mark-dolly": {
+  "formato": "16:9",
+  "duracao": 1.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pixelate-portrait": {
+  "formato": "16:9",
+  "duracao": 1.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.plate-squeeze": {
+  "formato": "16:9",
+  "duracao": 1.37,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pixel-iris": {
+  "formato": "16:9",
+  "duracao": 1.37,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.construct-type": {
+  "formato": "16:9",
+  "duracao": 1.63,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.mark-condense": {
+  "formato": "16:9",
+  "duracao": 1.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-wave": {
+  "formato": "16:9",
+  "duracao": 2.23,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.orbit-ring": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.wire-tetra": {
+  "formato": "16:9",
+  "duracao": 3.03,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.spiral-fan": {
+  "formato": "16:9",
+  "duracao": 1.97,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.slot-swap": {
+  "formato": "16:9",
+  "duracao": 2.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.card-drift": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.notice-pile": {
+  "formato": "16:9",
+  "duracao": 6.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.card-fan": {
+  "formato": "16:9",
+  "duracao": 4.23,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.banner-pop": {
+  "formato": "16:9",
+  "duracao": 3.3,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.row-expand": {
+  "formato": "16:9",
+  "duracao": 5.7,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pick-list": {
+  "formato": "16:9",
+  "duracao": 4.23,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.board-drag": {
+  "formato": "16:9",
+  "duracao": 4.9,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.step-list": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.task-run": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.action-morph": {
+  "formato": "16:9",
+  "duracao": 5.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.pointer": {
+  "formato": "16:9",
+  "duracao": 2.8,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.prompt-answer": {
+  "formato": "16:9",
+  "duracao": 6.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.chat-thread": {
+  "formato": "16:9",
+  "duracao": 7.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.settings-card": {
+  "formato": "16:9",
+  "duracao": 5.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.toggle-switch": {
+  "formato": "16:9",
+  "duracao": 1.53,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.value-slider": {
+  "formato": "16:9",
+  "duracao": 1.87,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.calendar-wave": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.phone-drop": {
+  "formato": "16:9",
+  "duracao": 5.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.select-frame": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.hub-pill": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.ghost-fill": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.feed-rush": {
+  "formato": "16:9",
+  "duracao": 4.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.stat-count": {
+  "formato": "16:9",
+  "duracao": 3.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.handle-gather": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-caret": {
+  "formato": "16:9",
+  "duracao": 3.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.chip-roll": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.link-panel": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.bento-fly": {
+  "formato": "16:9",
+  "duracao": 1.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.send-launch": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.file-drop": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.cursor3-d": {
+  "formato": "16:9",
+  "duracao": 2.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.backdrop-swap": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.flood-away": {
+  "formato": "16:9",
+  "duracao": 2.5,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.sticky-type": {
+  "formato": "16:9",
+  "duracao": 2.0,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.row-cool": {
+  "formato": "16:9",
+  "duracao": 3.33,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.skeleton-sweep": {
+  "formato": "16:9",
+  "duracao": 2.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.git-hub-issue-column": {
+  "formato": "16:9",
+  "duracao": 4.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.git-hub-issue-card": {
+  "formato": "16:9",
+  "duracao": 1.87,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.git-hub-pull-request": {
+  "formato": "16:9",
+  "duracao": 5.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.vscode-window": {
+  "formato": "16:9",
+  "duracao": 7.17,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.vscode-notice": {
+  "formato": "16:9",
+  "duracao": 2.33,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.canvas-chrome": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic.dot-canvas": {
+  "formato": "16:9",
+  "duracao": 3.83,
+  "credito": "Leonxlnx/cinetic · MIT · photos: NASA",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic/kit",
+  "gravada": true
+ },
+ "cinetic-studio.resolution-cut": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.advancing-matte": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.open-a-seam": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.moving-bands": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.ink-transfer": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.passing-images": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.focus": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ },
+ "cinetic-studio.light-on-contact": {
+  "formato": "16:9",
+  "duracao": 3.47,
+  "credito": "Leonxlnx/cinetic · MIT",
+  "fonte": "https://github.com/Leonxlnx/cinetic/tree/ba59853731b5c1a8053fcdc979120f62921ce040/skills/cinetic-studio/scripts/fx_preview.py",
+  "gravada": true
+ }
+}

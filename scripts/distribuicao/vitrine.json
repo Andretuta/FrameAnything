@@ -1,0 +1,23 @@
+{
+  "grupo-pov": {"formato": "9:16"},
+  "demo-sistema": {"formato": "9:16"},
+  "curiosidade": {"formato": "9:16"},
+  "grupo-dividido": {"formato": "9:16"},
+  "dados-3d": {"formato": "9:16"},
+  "produto-3d": {"formato": "9:16"},
+  "grupo-direto": {"formato": "9:16", "som": true},
+  "sistema-tour": {"formato": "9:16"},
+  "produto-jornal": {"formato": "9:16"},
+  "esquete": {"formato": "9:16"},
+  "documentario": {"formato": "9:16"},
+  "grupo-narrado": {"formato": "9:16", "som": true},
+  "produto-motion": {"formato": "9:16"},
+  "colagem": {"formato": "16:9"},
+  "grupo-meme": {"formato": "9:16"},
+  "gameplay": {"formato": "9:16"},
+  "tinta": {"formato": "9:16"},
+  "quadro-live": {"formato": "9:16"},
+  "cartaz": {"formato": "9:16"},
+  "dublagem": {"formato": "9:16", "som": true},
+  "cortes": {"formato": "9:16"}
+}
