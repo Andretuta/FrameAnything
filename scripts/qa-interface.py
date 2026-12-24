@@ -78,13 +78,14 @@ def abrir(pag, rota):
 
 def auditar(pag):
     expect(pag.locator("#st-conversa")).to_have_count(1)
-    assert pag.evaluate("""() => {
+    # Ao mudar de largura, a conversa só se ajusta no quadro seguinte. Reprova o que continuar transbordando.
+    pag.wait_for_function("""() => {
         const ids = Array.from(document.querySelectorAll('[id]'), el => el.id);
         return document.documentElement.scrollWidth <= innerWidth &&
           new Set(ids).size === ids.length &&
           Array.from(document.querySelectorAll('main, header.studio-topbar, .st-conversa, dialog[open]'))
             .every(el => el.scrollWidth <= el.clientWidth + 1);
-    }"""), pag.url
+    }""")
     if not pag.evaluate("() => !!window.axe"):
         pag.add_script_tag(path="node_modules/axe-core/axe.min.js")
     falhas = pag.evaluate("""async () => {

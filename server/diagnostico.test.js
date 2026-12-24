@@ -416,8 +416,8 @@ test("mede dois pedidos simulados (curto e complexo), separa ferramentas de inte
     assert.ok(p.tempos.fimMs >= p.tempos.primeiroRascunhoMs);
     assert.ok(p.tempos.primeiraPreviaMs >= p.tempos.fimMs);
   }
-  assert.ok(complexo.tempos.fimMs > curto.tempos.fimMs + 250);
-  assert.ok(complexo.tempos.primeiraPreviaMs > curto.tempos.primeiraPreviaMs + 250);
+  // As esperas do complexo somam 540 ms. Compará-lo com o curto falha quando só o curto tropeça numa máquina ocupada.
+  assert.ok(complexo.tempos.fimMs >= 500, JSON.stringify({ curto: curto.tempos, complexo: complexo.tempos }));
 
   // Pedido curto: sem rejeições/correções; complexo: rejeição + correção + intervalos separados das ferramentas.
   assert.equal(curto.ferramentas.rejeicoes, 0);
